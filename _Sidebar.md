@@ -5,7 +5,7 @@
 ### [[Micro Sprint 2]]
 **Selected Problems**
 * [[Los Andes Parking app]]
-* [[Uniandes Support for Students]]
+* [[Uniandes Support for Students|UniCompass: Support App for University Students]]
 * [[MeetingAndes App]]
 * [[Marketplace Uniandino]]
 
