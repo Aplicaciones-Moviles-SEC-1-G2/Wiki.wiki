@@ -144,6 +144,11 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 | **Complete situation 3 Interview 1** | **Entering and Finding a Spot** | The user enters the building and tries to find a specific parking slot. | A worker manually checks availability. Users struggle to find the last spots; no automated guidance. | Manual processes are inefficient. Users want faster parking without confusion. |
 | **Complete situation 4 Interview 1** | **Leaving or Avoiding the System** | The user decides whether to use the SD parking in the future or go elsewhere. | Users stop attempting to park there after negative experiences. They use unsafe alternatives. | Repeated frustration discourages usage. Users prioritize predictability and safety. |
 
+
+[4 Situations Interview 1](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQDBbYuytUTgSqVqnwdZUNR0AWYgHtVW_bWZBxpgXMn1wPo?e=GuCkAe)
+
 # Journey Map
 <img alt="image" src="https://github.com/user-attachments/assets/fcac3dc6-6128-41b4-a759-96d3c218633d" />
-[SD.Journey.Map.Brainstorm.pdf](https://github.com/user-attachments/files/24945607/SD.Journey.Map.Brainstorm.pdf)
+
+[PDF version:
+](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQDyGs9JxhRnS4hQ6jlF4KL-ATXC7Ajlx3PH3WFKFgoV4Zo?e=ezIBvm)
