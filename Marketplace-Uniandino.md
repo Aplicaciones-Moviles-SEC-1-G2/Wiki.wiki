@@ -113,19 +113,19 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 
 # Interview
 ## Interview Summary
-1. Students are highly price-sensitive
+**1. Students are highly price-sensitive**
 
 University students actively look for second-hand items, especially textbooks, because new ones are expensive and usually used for a short period of time.
 
 Insight: Saving money is a strong motivator for peer-to-peer transactions among students.
 
-2. Lack of a dedicated student-only platform
+**2. Lack of a dedicated student-only platform**
 
 Users want a centralized marketplace restricted to verified university students.
 
 Insight: Exclusivity (verified students) increases trust and perceived safety.
 
-3. Current platforms are fast but poorly organized
+**3. Current platforms are fast but poorly organized**
 
 WhatsApp groups are commonly used because they are where students already are, but they lack structure, searchability, and organization.
 
