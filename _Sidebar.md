@@ -2,7 +2,7 @@
 
 ---
 
-### 🚀 Micro Sprint 2
+### [[Micro Sprint 2]]
 **Selected Problems**
 * [[Los Andes Parking app]]
 * [[Uniandes Support for Students]]
