@@ -51,8 +51,8 @@
 * Entrevista  6:
 ***
 ## Journey maps:
-* Los Andes Parking app Interview 1: [SD Journey Map Brainstorm.pdf](https://github.com/user-attachments/files/24944964/SD.Journey.Map.Brainstorm.pdf)
-
+* Los Andes Parking app Interview 1: 
+<img width="1920" height="1080" alt="SD Journey Map Brainstorm" src="https://github.com/user-attachments/assets/73062528-cc1e-4912-adfa-6b563a997c59" />
 * Uniandes Support for Students 1 :
 * MeetingAndes App 1: 
 * Marketplace Uniandino 1: 
