@@ -2,7 +2,7 @@
 
 # Table of Contents
 - [Problem Description](#problem-description)
-  - [Problem Title](#problem-title)
+  - [Problem Title](#the-operational-paralysis-of-blind-parking-access)
 - [Interview Structure](#interview-structure)
   - [I. Introduction](#i-introduction-2-3-minutes)
   - [II. Phase 1: General Curiosity](#ii-phase-1-general-curiosity-5-minutes)
