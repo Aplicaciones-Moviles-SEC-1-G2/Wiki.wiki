@@ -41,7 +41,9 @@
 
 ***
 ## 4 complete situations for each interview:
-* Los Andes Parking app Interview 1:
+
+* Los Andes Parking app Interview 1: [4 COMPLETE SITUATIONS -SD PARKING.pdf](https://github.com/user-attachments/files/24944623/4.COMPLETE.SITUATIONS.-SD.PARKING.pdf)
+
 * Uniandes Support for Students 1 :
 * MeetingAndes App 1: 
 * Marketplace Uniandino 1: 
