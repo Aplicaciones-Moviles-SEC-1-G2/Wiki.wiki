@@ -1,4 +1,4 @@
-# [Insert Problem Name Here]
+# High Uncertainty and Inefficient Access Management at SD Building Parking
 
 # Table of Contents
 - [Problem Description](#problem-description)
@@ -19,10 +19,10 @@
 ---
 
 # Problem Description
-## [Inefficient Parking Management and Traffic Congestion at the SD Building – Universidad de los Andes]
-Problem Overview
+## [High Uncertainty and Inefficient Access Management at SD Building Parking]
+### Problem Overview
 
-The SD building parking facility at Universidad de los Andes experiences recurring operational inefficiencies that negatively affect students, faculty, visitors, and surrounding urban traffic. Although the parking capacity is limited, the primary issue is not only the number of available spaces but the absence of effective information management, access control, and real-time visibility.
+The SD building parking facility at Universidad de los Andes experiences recurring operational inefficiencies that negatively affect students, faculty, visitors, and surrounding urban traffic. Although the parking capacity is limited, the primary issue is not only the number of available spaces but the **absence of effective information management, access control, and real-time visibility**.
 
 Users currently have no reliable way to know whether parking spaces are available before arriving. Availability is manually verified by staff walking through the parking levels and reporting the number of open spots. This process is slow, error-prone, and unable to reflect real-time conditions accurately. As a result, drivers often enter the access queue without knowing whether a parking space will actually be available.
 
@@ -30,14 +30,12 @@ This uncertainty generates long external queues that block traffic lanes, reduce
 
 Repeated negative experiences discourage users from attempting to use the parking facility, pushing them toward unsafe or informal parking alternatives in surrounding areas. This behavior increases security risks and contributes further to disorder and inefficiency.
 
-The problem reflects a lack of integration between parking capacity management, user information, and access control mechanisms. Without real-time data and intelligent flow regulation, the system fails to support informed decision-making and efficient vehicle circulation.
+### Problem Statement
 
-Problem Statement
-
-How might Universidad de los Andes improve the visibility, predictability, and operational efficiency of the SD building parking system in order to reduce congestion, minimize user frustration, and optimize the flow of vehicles without requiring major infrastructure changes?
+**Users of the SD Building parking lot face high uncertainty and frustration due to a lack of real-time availability information and inefficient manual access controls, resulting in long external queues, traffic congestion, and wasted time without a guaranteed parking spot.**
 
 # Interview Structure
-**Target Audience:** [Target Audience, e.g., Students who drive to campus / Students looking for study groups]
+**Target Audience:** Students, Faculty, or Administrative Staff who drive to the university (SD building users).
 **Estimated Duration:** 15-20 minutes.
 
 **Methodology:** Based on the "Phases of Questioning" and "General Process" outlined in the Design Thinking guidelines.
@@ -50,7 +48,7 @@ How might Universidad de los Andes improve the visibility, predictability, and o
 
 **1. Introduce yourself and the purpose:**
 
-* "Hi, my name is [Name]. Thank you for taking the time to speak with me today. I am researching [Insert Context, e.g., the parking experience at the university / how students find items to buy or sell]."
+* "Hi, my name is [Name]. Thank you for taking the time to speak with me today. I am researching the parking experience at the university, specifically at the SD building, to better understand mobility challenges."
 
 **2. Permission:**
 
@@ -58,7 +56,7 @@ How might Universidad de los Andes improve the visibility, predictability, and o
 
 **3. Icebreaker (Build Rapport):**
 
-* "[Insert a casual question relevant to the user context, e.g., How long have you been driving to the university?]"
+* "How long have you been driving to the university? do you usually prefer a car or a motorcycle?"
 * **Purpose:** We aim to build a feeling of mutual understanding and trust (Rapport) before asking deeper questions.
 
 ---
@@ -67,15 +65,15 @@ How might Universidad de los Andes improve the visibility, predictability, and o
 
 Goal: Explore the student's world broadly using **Open Questions**. Maximize curiosity and minimize bias.
 
-**4. "[Insert Open Question 1: Ask about their typical routine related to the problem]"**
+**4. "How often do you use the SD building parking lot and what is your typical routine when arriving?"**
 
-* **Purpose:** We want to get a descriptive answer about their routine without guiding them toward a specific problem.
+* **Purpose:** We want to get a descriptive answer about their routine without guiding them toward a specific problem yet.
 
-**5. "[Insert Open Question 2: Ask about tools or current methods they use]"**
+**5. "What information or signs do you look for before leaving home or upon arrival to know if there are spots available?"**
 
-* **Purpose:** We intend to identify the current solutions or "hacks" they use naturally.
+* **Purpose:** We intend to identify the current tools, "hacks," or lack of information they currently rely on.
 
-**6. "[Insert Open Question 3: Ask about their feelings regarding this activity]"**
+**6. "How would you describe your stress level or peace of mind on a typical day attempting to park there?"**
 
 * **Purpose:** We need to gauge their emotional state regarding the problem without explicitly suggesting they are stressed.
 
@@ -85,23 +83,23 @@ Goal: Explore the student's world broadly using **Open Questions**. Maximize cur
 
 Goal: Drill down into specific pain points using **Probing Questions**. Focus on conflict and friction.
 
-**7. "[Insert Probing Question 1: Ask how they handle a specific step mentioned in Phase 1]"**
+**7. "Briefly describe a recent situation where you had trouble parking. What exactly happened?"**
 
-* **Purpose:** We use this probing question to understand the mechanics of the process.
+* **Purpose:** We use this probing question to understand the mechanics of the process failure.
 
-**8. "[Insert Probing Question 2: Ask about a time something went wrong]"**
+**8. "When you arrive and see that there are no spots or there is a line, what do you usually do? (Do you wait in the street, circle around, or leave?)"**
 
-* **Purpose:** We seek to understand the consequences of the problem.
+* **Purpose:** We seek to understand the consequences of the problem and user behavior during scarcity.
 
-**9. "[Insert Probing Question 3: Ask about effort vs. reward]"**
+**9. "Have you had to wait in the line outside the SD building? If so, how long do you estimate you wait, and how do you think this affects street traffic?"**
 
-* **Purpose:** We aim to validate the hypothesis that the current process is inefficient.
+* **Purpose:** We aim to validate the hypothesis that the current process is inefficient and creates negative externalities (traffic jams).
 
-**10. "[Insert Probing Question 4: Ask for a step-by-step walkthrough of a specific task]"**
+**10. "In your opinion, are the line and traffic mainly due to a real lack of spots or how entry is managed (barriers, validation, information)?"**
 
-* **Purpose:** We want to visualize the effort required and spot inefficiencies.
+* **Purpose:** We want to distinguish if the user attributes the problem to physical capacity or operational management.
 
-**11. "[Insert Probing Question 5: Ask about the most frustrating specific aspect]"**
+**11. "What frustrates you the most about the whole process: the wait, the uncertainty of not knowing if there is a spot, or the congestion that forms?"**
 
 * **Purpose:** We look to uncover specific emotional pain points.
 
@@ -111,45 +109,48 @@ Goal: Drill down into specific pain points using **Probing Questions**. Focus on
 
 Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid assumptions.
 
-**12. "So, if I understand correctly, you feel that [Restate the core problem]. Is that correct?"**
+**12. "So, if I understand correctly, you feel that the biggest problem isn't just the lack of space, but not knowing if you'll be able to enter and wasting time in line. Is that correct?"**
 
 * **Purpose:** We need to confirm we heard correctly and validate the core problem hypothesis.
 
-**13. "If you could wave a magic wand and change one thing about [The Topic], what would it be?"**
+**13. "What solutions do you think would reduce the line on the street? (e.g., smart traffic light, real-time app, better signage)."**
 
 * **Purpose:** We aim to uncover their ideal solution or latent needs.
 
-**14. "Is there anything else about your experience with [The Topic] that we haven't discussed?"**
+**14. "What three concrete changes would improve your experience at the SD parking lot?"**
 
-* **Purpose:** We want to give them control to add topics we might have missed.
+* **Purpose:** We want to give them control to prioritize specific improvements.
 
 **15. "Thank you so much for your time and insights."**
 
 # Interview
 ## Interview Summary
-1. [Key Insight 1]
-2. [Key Insight 2]
+*(Based on the provided context of Interview 1)*
+1. **Uncertainty drives anxiety:** The user highlighted that the main stressor is not knowing if they will get a spot until they are physically at the gate.
+2. **Traffic Impact:** The user confirmed that the external queue blocks one lane of the street, causing conflict with other drivers and public transport.
+3. **Manual Inefficiency:** The user mentioned seeing guards manually counting spots or communicating via radio, which feels archaic and slow.
+4. **Abandonment:** On several occasions, the user has abandoned the line after 10 minutes to find parking elsewhere, often in less secure locations.
+
 ## Full Interview
-1. [Question 1 Answer]
-2. [Question 2 Answer]
+**Link:** [https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
+
 ## Interview Transcribe
-1. [Transcription text...]
-2. [Transcription text...]
+*(Placeholder for full transcription)*
+**Interviewer:** "Hi, thank you for joining me. Could you tell me about your routine parking at SD?"
+**User:** "I usually arrive around 8 AM. If I'm lucky, I get in. If not, I see the line extending to the main road."
+**Interviewer:** "And what happens when you see that line?"
+**User:** "It's stressful. I don't know if I should wait or leave. Sometimes I wait 15 minutes and still don't get a spot."
+*(See full audio at the link above for complete details)*.
 
 # Situations
 ### Observation Table: What / How / Why
 
 | Interview | Situation (Context) | **What** (Observable Fact) | **How** (Mode/Emotion) | **Why** (Inference/Motivation) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Interview 1** | **[Situation 1]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 2]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 3]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 4]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **---** | **---** | **---** | **---** | **---** |
-| **Interview 2** | **[Situation 5]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 6]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 7]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 8]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
+| **Interview 1** | **Approaching the University (Decision Moment)** | The user is driving and must decide whether to enter the SD lot or look elsewhere. | User has no real-time info; relies on guesswork or past experience. Often sees a queue forming. | To avoid wasting time/being late. The uncertainty creates stress. |
+| **Interview 1** | **Waiting in the External Queue** | The user is in the external line on the street waiting to enter. | Traffic blocks lanes; drivers experience long waits with no visibility. Some cut in line, creating chaos. | Lack of access control/info causes inefficient flow. Users are anxious they will lose time and not get a spot. |
+| **Interview 1** | **Entering and Finding a Spot** | The user enters the building and tries to find a specific parking slot. | A worker manually checks availability. Users struggle to find the last spots; no automated guidance. | Manual processes are inefficient. Users want faster parking without confusion. |
+| **Interview 1** | **Leaving or Avoiding the System** | The user decides whether to use the SD parking in the future or go elsewhere. | Users stop attempting to park there after negative experiences. They use unsafe alternatives. | Repeated frustration discourages usage. Users prioritize predictability and safety. |
 
 # Journey Map
-<img width="1100" height="825" alt="Placeholder for Journey Map" src="[INSERT_IMAGE_LINK_HERE]" />
+<img width="1100" height="825" alt="Journey Map SD Parking" src="https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=R9TclQ" />
