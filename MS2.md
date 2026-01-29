@@ -18,3 +18,37 @@
 * Marketplace Uniandino 1: 
 * Entrevista  5:
 * Entrevista  6:
+
+
+***
+## Interviews summary:
+* Los Andes Parking app Interview 1:
+* Uniandes Support for Students 1 :
+* MeetingAndes App 1: 
+* Marketplace Uniandino 1: 
+* Entrevista  5:
+* Entrevista  6:
+
+***
+## 4 complete situations for each interview:
+* Los Andes Parking app Interview 1:
+* Uniandes Support for Students 1 :
+* MeetingAndes App 1: 
+* Marketplace Uniandino 1: 
+* Entrevista  5:
+* Entrevista  6:
+***
+## Journey maps:
+* Los Andes Parking app Interview 1:
+* Uniandes Support for Students 1 :
+* MeetingAndes App 1: 
+* Marketplace Uniandino 1: 
+* Entrevista  5:
+* Entrevista  6:
+
+***
+## Brainstorming process and solutions :
+
+***
+
+## Video of the solution prototype (blueprint)
