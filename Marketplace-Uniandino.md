@@ -135,8 +135,7 @@ Insight: Speed and familiarity are valued, but the lack of organization creates 
 ## Full Interview
 https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Full%20interview%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=w9Xdws
 ## Interview Transcribe
-1. [Transcription text...]
-2. [Transcription text...]
+https://uniandes-my.sharepoint.com/:w:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Interview%20David%20Hernandez%20transcription.docx?d=w9530cda01a59483fb24050712bea17b5&csf=1&web=1&e=dX2M85
 
 # Situations
 ### Observation Table: What / How / Why
