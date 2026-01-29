@@ -145,6 +145,5 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 | **Interview 1** | **Leaving or Avoiding the System** | The user decides whether to use the SD parking in the future or go elsewhere. | Users stop attempting to park there after negative experiences. They use unsafe alternatives. | Repeated frustration discourages usage. Users prioritize predictability and safety. |
 
 # Journey Map
-<img width="1648" height="914" alt="image" src="https://github.com/user-attachments/assets/fcac3dc6-6128-41b4-a759-96d3c218633d" />
-
+<img alt="image" src="https://github.com/user-attachments/assets/fcac3dc6-6128-41b4-a759-96d3c218633d" />
 [SD.Journey.Map.Brainstorm.pdf](https://github.com/user-attachments/files/24945607/SD.Journey.Map.Brainstorm.pdf)
