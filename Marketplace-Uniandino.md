@@ -23,7 +23,7 @@
 _[Insert a brief description of the problem here. Describe the specific pain points, the user's struggle, and the barrier it creates (e.g., The difficulty of finding parking spots leads to lateness and stress...).]_
 
 # Interview Structure
-**Target Audience:** [Target Audience, e.g., Students who drive to campus / Students looking for study groups]
+**Target Audience:** Students of Uniandes who usually buy or sell second-hand stuff in the university.
 **Estimated Duration:** 15-20 minutes.
 
 **Methodology:** Based on the "Phases of Questioning" and "General Process" outlined in the Design Thinking guidelines.
@@ -36,7 +36,7 @@ _[Insert a brief description of the problem here. Describe the specific pain poi
 
 **1. Introduce yourself and the purpose:**
 
-* "Hi, my name is [Name]. Thank you for taking the time to speak with me today. I am researching [Insert Context, e.g., the parking experience at the university / how students find items to buy or sell]."
+* "Hi, my name is Mateo. Thank you for taking the time to speak with me today. I am researching the way students at Uniandes sell or buy their stuff, including university related materials or any type of item. 
 
 **2. Permission:**
 
@@ -53,15 +53,15 @@ _[Insert a brief description of the problem here. Describe the specific pain poi
 
 Goal: Explore the student's world broadly using **Open Questions**. Maximize curiosity and minimize bias.
 
-**4. "[Insert Open Question 1: Ask about their typical routine related to the problem]"**
+**4. "What are you currently studying and what year are you in?"**
 
 * **Purpose:** We want to get a descriptive answer about their routine without guiding them toward a specific problem.
 
-**5. "[Insert Open Question 2: Ask about tools or current methods they use]"**
+**5. "How would you describe your daily life as a university student?"**
 
-* **Purpose:** We intend to identify the current solutions or "hacks" they use naturally.
+* **Purpose:** We intend to identify the context and daily life of the student.
 
-**6. "[Insert Open Question 3: Ask about their feelings regarding this activity]"**
+**6. "Have you ever bought or sold an item to another university student?"**
 
 * **Purpose:** We need to gauge their emotional state regarding the problem without explicitly suggesting they are stressed.
 
@@ -71,25 +71,25 @@ Goal: Explore the student's world broadly using **Open Questions**. Maximize cur
 
 Goal: Drill down into specific pain points using **Probing Questions**. Focus on conflict and friction.
 
-**7. "[Insert Probing Question 1: Ask how they handle a specific step mentioned in Phase 1]"**
+**7. "What was the last item you bought or sold?"**
 
 * **Purpose:** We use this probing question to understand the mechanics of the process.
 
-**8. "[Insert Probing Question 2: Ask about a time something went wrong]"**
+**8. "How often do you buy or sell items within the university context?"**
 
-* **Purpose:** We seek to understand the consequences of the problem.
+* **Purpose:** We seek to understand the regularity of the process.
 
-**9. "[Insert Probing Question 3: Ask about effort vs. reward]"**
+**9. "Where did you buy or sell this item? (e.g., WhatsApp groups, Facebook Marketplace, friends, others)"**
 
-* **Purpose:** We aim to validate the hypothesis that the current process is inefficient.
+* **Purpose:** We aim to undestand how the process is done.
 
 **10. "[Insert Probing Question 4: Ask for a step-by-step walkthrough of a specific task]"**
 
 * **Purpose:** We want to visualize the effort required and spot inefficiencies.
 
-**11. "[Insert Probing Question 5: Ask about the most frustrating specific aspect]"**
+**11. "Why did you choose that platform or method?"**
 
-* **Purpose:** We look to uncover specific emotional pain points.
+* **Purpose:** We look to uncover the reasons behind the choices the student makes.
 
 ---
 
@@ -97,15 +97,15 @@ Goal: Drill down into specific pain points using **Probing Questions**. Focus on
 
 Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid assumptions.
 
-**12. "So, if I understand correctly, you feel that [Restate the core problem]. Is that correct?"**
+**12. "What was the most frustrating part of this experience?"**
 
-* **Purpose:** We need to confirm we heard correctly and validate the core problem hypothesis.
+* **Purpose:** We need to confirm what is the "pain" the student is experiencing.
 
-**13. "If you could wave a magic wand and change one thing about [The Topic], what would it be?"**
+**13. "In an ideal scenario, how should buying and selling between students work?"**
 
 * **Purpose:** We aim to uncover their ideal solution or latent needs.
 
-**14. "Is there anything else about your experience with [The Topic] that we haven't discussed?"**
+**14. "Is there anything else about your experience that we did not discuss but you consider important?"**
 
 * **Purpose:** We want to give them control to add topics we might have missed.
 
