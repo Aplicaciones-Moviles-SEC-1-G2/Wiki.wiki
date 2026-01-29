@@ -11,3 +11,5 @@
 ***
 
 ## Interview structure : 
+Los Andes Parking app Interview 1:
+[MODELO DE ENTREVISTA.pdf](https://github.com/user-attachments/files/24941894/MODELO.DE.ENTREVISTA.pdf)
