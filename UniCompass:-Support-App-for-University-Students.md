@@ -1,3 +1,20 @@
+# Table of Contents
+- [Problem Description](#problem-description)
+  - [The Cognitive Burden of Fragmented Academic Information](#the-cognitive-burden-of-fragmented-academic-information)
+- [Interview Structure: The Student's Organizational Struggle](#interview-structure-the-students-organizational-struggle)
+  - [I. Introduction (2-3 Minutes)](#i-introduction-2-3-minutes)
+  - [II. Phase 1: General Curiosity (5 Minutes)](#ii-phase-1-general-curiosity-5-minutes)
+  - [III. Phase 2: Focused Curiosity (7-10 Minutes)](#iii-phase-2-focused-curiosity-7-10-minutes)
+  - [IV. Phase 3: Checking & Closing (3-5 Minutes)](#iv-phase-3-checking--closing-3-5-minutes)
+- [Interview](#interview)
+  - [Interview Summary](#interview-summary)
+  - [Full Interview](#full-interview)
+  - [Interview Transcribe](#interview-transcribe)
+- [Situations](#situations)
+  - [Observation Table: What / How / Why](#observation-table-what--how--why)
+- [Journey Map](#journey-map)
+
+---
 
 # Problem Description
 ## The Cognitive Burden of Fragmented Academic Information
