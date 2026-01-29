@@ -131,16 +131,19 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 3. **Manual Inefficiency:** The user mentioned seeing guards manually counting spots or communicating via radio, which feels archaic and slow.
 4. **Abandonment:** On several occasions, the user has abandoned the line after 10 minutes to find parking elsewhere, often in less secure locations.
 
-## Full Interview
-**Link:** [https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
 
+# Interview
+## Interview Summary
+1. [First Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=R9TclQ)
+2. 
+## Full Interview
+1. [First Interview] (https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
+2. 
 ## Interview Transcribe
-*(Placeholder for full transcription)*
-**Interviewer:** "Hi, thank you for joining me. Could you tell me about your routine parking at SD?"
-**User:** "I usually arrive around 8 AM. If I'm lucky, I get in. If not, I see the line extending to the main road."
-**Interviewer:** "And what happens when you see that line?"
-**User:** "It's stressful. I don't know if I should wait or leave. Sometimes I wait 15 minutes and still don't get a spot."
-*(See full audio at the link above for complete details)*.
+1. 
+2. 
+
+
 
 # Situations
 ### Observation Table: What / How / Why
