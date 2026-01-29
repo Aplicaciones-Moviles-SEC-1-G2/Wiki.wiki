@@ -141,17 +141,15 @@ Insight: Speed and familiarity are valued, but the lack of organization creates 
 # Situations
 ### Observation Table: What / How / Why
 
-| Interview | Situation (Context) | **What** (Observable Fact) | **How** (Mode/Emotion) | **Why** (Inference/Motivation) |
+# Situations
+### Observation Table: What / How / Why
+
+| Interview | Situation (Context) | **What** (Observable Fact) | **How** (Mode / Emotion) | **Why** (Inference / Motivation) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Interview 1** | **[Situation 1]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 2]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 3]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 4]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **---** | **---** | **---** | **---** | **---** |
-| **Interview 2** | **[Situation 5]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 6]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 7]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 8]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
+| **Interview 1** | **Buying a second-hand textbook before classes start** | The student bought a used statistics textbook from another university student. | Carefully and price-conscious, comparing options and asking for details. | To save money and avoid paying for an expensive new textbook needed only for one semester. |
+| **Interview 1** | **Searching for items through WhatsApp groups** | The student used WhatsApp groups from their academic program to find items for sale. | Quickly but with frustration due to message overload and lack of organization. | Because most students are already on WhatsApp and it is the fastest way to reach peers. |
+| **Interview 1** | **Waiting for seller responses during a transaction** | The student experienced delayed or missing replies from sellers. | Anxiously and repeatedly checking messages. | Because the item was time-sensitive and the platform provides no response guarantees. |
+| **Interview 1** | **Deciding whether to trust a seller** | The student checked if the seller was in the same program and requested photos of the item. | Cautiously and selectively before committing to the transaction. | To reduce the risk of being scammed or receiving an item in poor condition. |
 
 # Journey Map
 <img width="1100" height="825" alt="Placeholder for Journey Map" src="[INSERT_IMAGE_LINK_HERE]" />
