@@ -4,7 +4,7 @@
 Below is the list of problems selected by the team for analysis during this sprint:
 
 * [[Los Andes Parking app]]
-* [[UniCompass: Support App for University Students|Uniandes Support for Students]]
+* [[Uniandes Support for Students|UniCompass: Support App for University Students]]
 * [[MeetingAndes App]]
 * [[Marketplace Uniandino]]
 
