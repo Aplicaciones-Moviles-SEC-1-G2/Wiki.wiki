@@ -172,3 +172,19 @@ The proposed system avoids physical infrastructure modifications while leveragin
 [**▶️ Watch the Solution Prototype Video**](LINK_TO_YOUR_VIDEO)
 
 > **Description:** This video demonstrates the prototype for [Selected Solution], addressing the core problem of [Problem Description].
+
+
+***
+
+**Disclaimer**
+
+The information contained in this documentation has been properly embedded and organized in its designated locations throughout this project. However, to ensure full accessibility and avoid any potential technical issues, a complete backup of all source files is available.
+
+All original materials — including audio recordings, transcripts, documents, and related files — have been compiled and stored in a secure OneDrive folder. This folder is accessible to any individual who meets the following criteria:
+
+1. **Possesses the direct access link**, and  
+2. **Signs in with an official University of the Andes email account** (@uniandes.edu.co or equivalent domain).
+
+This measure is intended to facilitate verification, reference, and academic use while maintaining data security and institutional integrity. 
+
+[ONE DRIVE](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgBycr9I6IJeS5Vdvukou8ylAVgXiIbnzpkiwasqQ-QHem0?e=ZPgyEz)
