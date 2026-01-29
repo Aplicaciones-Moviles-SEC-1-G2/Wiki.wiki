@@ -150,5 +150,5 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 # Journey Map
 <img alt="image" src="https://github.com/user-attachments/assets/fcac3dc6-6128-41b4-a759-96d3c218633d" />
 
-[PDF version:
+[PDF version
 ](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQDyGs9JxhRnS4hQ6jlF4KL-ATXC7Ajlx3PH3WFKFgoV4Zo?e=ezIBvm)
