@@ -115,11 +115,11 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 3. **Inefficiency of Current Channels:** Information on WhatsApp or Instagram is often "diffuse" or "incomplete," leading to abandonment of the campus (up to 3 times a week) when immediate friends are unavailable.
 
 ## Full Interview
-1. [Interview Highlights](https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%203%20-%20MeetingAndes%20App/Interview/[interviewHighlights.m4a](https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%203%20-%20MeetingAndes%20App/Interview/interviewHighlights.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=n8amZR)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=n8amZR)
+1. [Interview Highlights](https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%203%20-%20MeetingAndes%20App/Interview/interviewHighlights.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=n8amZR)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=n8amZR)
 
 2. [Question 2 Answer]
 ## Interview Transcribe
-1. [Transcription text...]
+1. [Interview Transcription](https://uniandes-my.sharepoint.com/:t:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%203%20-%20MeetingAndes%20App/Interview/Interview.txt?csf=1&web=1&e=TvqOJ4)?csf=1&web=1&e=TvqOJ4)
 2. [Transcription text...]
 
 # Situations
