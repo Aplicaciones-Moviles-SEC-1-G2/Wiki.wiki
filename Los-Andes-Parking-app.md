@@ -99,7 +99,7 @@ Goal: Drill down into specific pain points using **Probing Questions**. Focus on
 
 ---
 
-## IV. Phase 3: Checking & Closing (3-5 Minutes)
+## III. Phase 3: Checking & Closing (3-5 Minutes)
 
 Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid assumptions.
 
