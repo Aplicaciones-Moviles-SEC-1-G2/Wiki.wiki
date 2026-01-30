@@ -11,6 +11,12 @@ Below is the list of problems selected by the team for analysis during this spri
 ## Brainstorming Process
 Project: Smart Parking System – SD Building, Universidad de los Andes
 
+![WhatsApp Image 2026-01-30 at 07 48 57](https://github.com/user-attachments/assets/45b14e0d-d005-4452-8d01-f4cbab245ea7)
+![WhatsApp Image 2026-01-30 at 07 48 56](https://github.com/user-attachments/assets/8b3197a7-42f3-4276-9d63-db27f36b3c24)
+
+
+
+
 ### 1. Problem Understanding (Input Analysis)
 
 The brainstorming process began by analyzing qualitative data collected from an interview with a former student and daily driver. The interview revealed consistent pain points related to parking usage at the SD building.
