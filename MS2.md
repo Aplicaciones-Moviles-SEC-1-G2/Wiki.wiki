@@ -162,7 +162,7 @@ The proposed system avoids physical infrastructure modifications while leveragin
 
 * Data-driven management improvements.
 
-## # Solution Overview
+## Solution Overview
 
 Based on the four identified situations derived from the What–How–Why analysis and the brainstorming process, the team proposes a Smart Parking Management System centered around a mobile application.
 The solution focuses on information visibility, access regulation, and user decision support, rather than increasing physical parking capacity.
