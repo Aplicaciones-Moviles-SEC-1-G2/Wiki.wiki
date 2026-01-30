@@ -125,19 +125,15 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 
 
 # Situations
+
 ### Observation Table: What / How / Why
 
-| Interview | Situation (Context) | **What** (Observable Fact) | **How** (Mode/Emotion) | **Why** (Inference/Motivation) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Interview 1** | **[Situation 1]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 2]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 3]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 1** | **[Situation 4]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **---** | **---** | **---** | **---** | **---** |
-| **Interview 2** | **[Situation 5]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 6]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 7]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
-| **Interview 2** | **[Situation 8]** | [What happened?] | [How did they do it?] | [Why did they do it?] |
+| **Interview**               | **Situation (Context)**                                  | **What (Observable Fact)**                                                                          | **How (Mode/Emotion)**                                                                                       | **Why (Inference/Motivation)**                                                                                         |
+| --------------------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| **Situation 1 Interview 1** | **Empty Gaps Between Classes (Decision Moment)**<br><br> | The user has a long break and must decide whether to stay on campus or go home.<br><br>             | Relies on the availability of her close circle of friends; if they are busy, she feels bored and "isolated." | To avoid being alone. The lack of a "natural" way to connect with others leads to early departure.                     |
+| **Situation 2 Interview 1** | **Information Filtering (WhatsApp/IG)**<br><br>          | The user receives diffuse or incomplete information through massive groups.<br><br>                 | Information feels "noisy" or buried; she lacks specific details about the activity or organizers.<br><br>    | Current channels are inefficient. The user wants centralized, clear information to reduce the "search effort."<br><br> |
+| **Situation 3 Interview 1** | **Evaluating New "Parches" (Trust Barrier)**<br><br>     | The user sees an interesting plan but hesitates to join because participants are strangers.<br><br> | Experiences distrust and insecurity; requires verified data (age/ID) to feel safe.<br><br>                   | Safety is the primary filter. Fear of unverified strangers outweighs the desire for the activity itself.<br><br>       |
+| **Situation 4 Interview 1** | **Potential Hosting (Personalized Action)**              | The user considers starting her own activity but lacks a platform to reach specific people.         | Wants to control the "vibe," the number of people, and the specific interests of attendees.                  | Users want agency. Beyond just attending, they want to create "niches" that match their exact profile.                 |
 
 # Journey Map
 <img width="1100" height="825" alt="Placeholder for Journey Map" src="[INSERT_IMAGE_LINK_HERE]" />
