@@ -126,10 +126,10 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 1. [First Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=R9TclQ)
 2. 
 ## Full Interview
-1. [First Interview] (https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
+1. [First Interview](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
 2. 
 ## Interview Transcribe
-1. [[Transcribe SD parking Emilio ](url)](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCOKStqrgk5QJr2IOL1vWMTAY69JzmDK2apljCNsMD7-3I?e=nZ4moE)
+1. [Transcribe SD parking Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCOKStqrgk5QJr2IOL1vWMTAY69JzmDK2apljCNsMD7-3I?e=nZ4moE)
 2. 
 
 
