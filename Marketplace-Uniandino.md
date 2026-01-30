@@ -138,7 +138,7 @@ Insight: Speed and familiarity are valued, but the lack of organization creates 
 [Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQDb0ny_alpTSIXdTMbhWfsmAXQmriKSnGzLQf4-070WfOg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ynJ5gz)
 
 ## Interview Transcribe
-[Transcript](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCulslnu8OERYz4GP3J0FsqAf9CY_sIedYiFa2ev4MSeBU?e=2o8UM2)
+[Transcript][(https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCulslnu8OERYz4GP3J0FsqAf9CY_sIedYiFa2ev4MSeBU?e=2o8UM2)](https://uniandes-my.sharepoint.com/:b:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%202%20-%20%20Marketplace%20Uniandino/Interview%20Mateo%20Rinc%C3%B3n/Interview%20David%20Hernandez%20transcription.pdf?csf=1&web=1&e=NniRRz)
 
 
 
