@@ -215,10 +215,10 @@ Goal: Confirm understanding and wrap up.
 2. 
 ## Full Interview
 1. [First Interview](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
-2. 
-## Interview Transcribe
-1. [Transcribe SD parking Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCOKStqrgk5QJr2IOL1vWMTAY69JzmDK2apljCNsMD7-3I?e=nZ4moE)
-2. 
+2. [Second Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQAStMo_bfXUTJPXrUvCLQ8mAZXtt4uRW-SCvnjkj4WT6W0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QvdDeJ)
+## Interview Transcript
+1. [Transcript SD parking Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCOKStqrgk5QJr2IOL1vWMTAY69JzmDK2apljCNsMD7-3I?e=nZ4moE)
+2. [Transcript SD parking Juanes](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCf_mSjOYk4TqLbeanmL9LpAXgOSHNx6cz0QUq7Cx3betg?e=FXplbs)
 
 
 
