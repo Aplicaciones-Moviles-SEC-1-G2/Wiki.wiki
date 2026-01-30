@@ -3,12 +3,12 @@
 # Table of Contents
 - [Problem Description](#problem-description)
   - [Problem Title](#the-operational-paralysis-of-blind-parking-access)
-- [Interview Structure](#interview-structure)
+- [Interview Structure 1](#interview-structure-1)
   - [I. Introduction](#i-introduction-2-3-minutes)
   - [II. Phase 1: General Curiosity](#ii-phase-1-general-curiosity-5-minutes)
   - [III. Phase 2: Focused Curiosity](#iii-phase-2-focused-curiosity-7-10-minutes)
   - [IV. Phase 3: Checking & Closing](#iv-phase-3-checking--closing-3-5-minutes)
-- [Interview](#interview)
+- [Interviews](#interviews)
   - [Interview Summary](#interview-summary)
   - [Full Interview](#full-interview)
   - [Interview Transcribe](#interview-transcribe)
@@ -23,7 +23,7 @@
 ## The Operational Paralysis of Blind Parking Access
 
 *University drivers struggle with the chronic uncertainty and inefficiency of securing a space in the SD building. The absence of real-time availability data and reliance on manual access controls create a physical bottleneck that spills into urban traffic, forcing the community to endure stress and delays rather than ensuring a seamless arrival for their academic obligations.*
-# Interview Structure
+# Interview Structure 1
 **Target Audience:** Students, Faculty, or Administrative Staff who drive to the university (SD building users).
 **Estimated Duration:** 15-20 minutes.
 
@@ -112,7 +112,88 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 
 **15. "Thank you so much for your time and insights."**
 
-# Interview
+# Interview Structure 2
+**Target Audience:** Students, Faculty, or Administrative Staff who drive to the university (SD building users).
+**Estimated Duration:** 9-15 minutes.
+
+**Methodology:** Based on the "Phases of Questioning" and "General Process" outlined in the Design Thinking guidelines.
+
+---
+
+## II. Phase 1: Breaking the Ice and Context (The “Profile”) (2-5 Minutes)
+
+Goal: Build **trust** and cover the demographic section without sounding like a police interrogation.
+
+**1. How to start:**
+
+* "Hi, thanks for helping me out. We're researching the parking chaos in SD to see if we can propose a digital solution. I promise it will be brief and more like a chat."
+
+**2. Permission:**
+
+* "Do I have your permission to record this conversation? It will only be used for research purposes to ensure I don't miss any details."
+
+**3. Icebreaker (Build Rapport):**
+
+* “To start, tell me a little about your routine. Do you come to the university every day? Do you always bring your car/motorcycle or do you alternate?”"
+* **Purpose:** We aim to build a feeling of mutual understanding and trust (Rapport) before asking deeper questions.
+
+**4. "How often do you use the SD building parking lot?"**
+
+* **Purpose:** We want to get a descriptive answer about their routine without guiding them toward a specific problem yet.
+
+---
+
+## III. Phase 2: Focused Curiosity (3-5 Minutes)
+
+Goal: Drill down into specific pain points using **Probing Questions**. Focus on conflict and friction.
+
+**5. "Briefly describe a recent situation where you had trouble parking. What exactly happened?"**
+
+* **Purpose:** We use this probing question to understand the mechanics of the process failure.
+
+**6. "When you arrive and see that there are no spots or there is a line, what do you usually do? (Do you wait in the street, circle around, or leave?)"**
+
+* **Purpose:** We seek to understand the consequences of the problem and user behavior during scarcity.
+
+**7. "Have you had to wait in the line outside the SD building? If so, how long do you estimate you wait?**
+
+* **Purpose:** We aim to validate the hypothesis that the current process is inefficient and creates negative externalities (traffic jams).
+
+**8. “When you're standing there in line, watching the clock... what goes through your mind? Stress, resignation, anger?”**
+
+* **Purpose:** To understand the emotional burden. An app not only saves time, it reduces anxiety.
+
+---
+
+## III. Phase 3: Traffic Chaos (2-4 Minutes)
+
+Goal: To understand how users perceive the problem externally (externalities). Covers the section on “Impact on External Mobility.”
+
+**9. "Speaking of that line outside... honestly, how serious do you think it is for traffic in the area? Have you seen fights or honking, or do you feel that people are exaggerating?"**
+
+* **Purpose:** We aim to validate the hypothesis that the current process is inefficient and creates negative externalities (traffic jams).
+
+**10. "In your opinion, are the line and traffic mainly due to a real lack of spots or how entry is managed (barriers, validation, information)?"**
+
+* **Purpose:** We want to distinguish if the user attributes the problem to physical capacity or operational management.
+
+**11. "What frustrates you the most about the whole process: the wait, the uncertainty of not knowing if there is a spot, or the congestion that forms?"**
+
+* **Purpose:** We look to uncover specific emotional pain points.
+
+---
+
+## IV. Phase 4: Checking & Closing (3-5 Minutes)
+
+Goal: Confirm understanding and wrap up.
+
+**12. “Is there anything else about the parking lot that bothers you or works well that I haven't asked you about? Any final thoughts?”**
+
+* **Purpose:** We need to cover aspects not taking into account and closing.
+
+**13. "Thank you so much for your time and insights."**
+
+# Interviews
 ## Interview Summary
 *(Based on the provided context of Interview 1)*
 1. **Uncertainty drives anxiety:** The user highlighted that the main stressor is not knowing if they will get a spot until they are physically at the gate.
