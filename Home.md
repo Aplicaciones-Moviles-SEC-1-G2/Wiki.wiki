@@ -14,7 +14,7 @@ Welcome to our project wiki. Here you will find all documentation, design proces
 
 ## Sprint 1
 
-* **[[Micro Sprint 1|MS1]]**
+* **[[MS1]]**
 * **[[MS2]]** 
-* **[[Micro Sprint 3|MS3]]** 
-* **[[Micro Sprint 4|MS4]]**
+* **[[MS3]]** 
+* **[[MS4]]**
