@@ -13,7 +13,7 @@ Project: Smart Parking System – SD Building, Universidad de los Andes
 
 ### 1. Problem Understanding (Input Analysis)
 
-The brainstorming process began by analyzing qualitative data collected from an interview with a former student and daily driver (Emilio Duque). The interview revealed consistent pain points related to parking usage at the SD building.
+The brainstorming process began by analyzing qualitative data collected from an interview with a former student and daily driver. The interview revealed consistent pain points related to parking usage at the SD building.
 
 Key Observations
 
@@ -162,6 +162,12 @@ The proposed system avoids physical infrastructure modifications while leveragin
 
 * Data-driven management improvements.
 
+## # Solution Overview
+
+Based on the four identified situations derived from the What–How–Why analysis and the brainstorming process, the team proposes a Smart Parking Management System centered around a mobile application.
+The solution focuses on information visibility, access regulation, and user decision support, rather than increasing physical parking capacity.
+
+The proposed solution directly addresses the root causes of congestion, uncertainty, and inefficiency identified during the interview and journey mapping stages.
 
 ***
 
