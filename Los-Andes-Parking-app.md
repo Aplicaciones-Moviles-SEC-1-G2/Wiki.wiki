@@ -8,6 +8,10 @@
   - [II. Phase 1: General Curiosity](#ii-phase-1-general-curiosity-5-minutes)
   - [III. Phase 2: Focused Curiosity](#iii-phase-2-focused-curiosity-7-10-minutes)
   - [IV. Phase 3: Checking & Closing](#iv-phase-3-checking--closing-3-5-minutes)
+- [Interview Structure 2](#interview-structure-2)
+  - [I. Phase 1: Breaking the Ice and Context (2-5 Minutes)](#i-phase-1-Breaking-the-Ice-and-Context-2-5-minutes)
+  - [II. Phase 2: Focused Curiosity](#iii-phase-2-focused-curiosity-7-10-minutes)
+  - [IV. Phase 3: Checking & Closing](#iv-phase-3-checking--closing-3-5-minutes)
 - [Interviews](#interviews)
   - [Interview Summary](#interview-summary)
   - [Full Interview](#full-interview)
@@ -120,7 +124,7 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 
 ---
 
-## II. Phase 1: Breaking the Ice and Context (The “Profile”) (2-5 Minutes)
+## I. Phase 1: Breaking the Ice and Context (2-5 Minutes)
 
 Goal: Build **trust** and cover the demographic section without sounding like a police interrogation.
 
@@ -143,7 +147,7 @@ Goal: Build **trust** and cover the demographic section without sounding like a 
 
 ---
 
-## III. Phase 2: Focused Curiosity (3-5 Minutes)
+## II. Phase 2: Focused Curiosity (3-5 Minutes)
 
 Goal: Drill down into specific pain points using **Probing Questions**. Focus on conflict and friction.
 
