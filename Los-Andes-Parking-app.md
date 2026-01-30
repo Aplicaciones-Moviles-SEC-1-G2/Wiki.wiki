@@ -9,9 +9,10 @@
   - [III. Phase 2: Focused Curiosity](#iii-phase-2-focused-curiosity-7-10-minutes)
   - [IV. Phase 3: Checking & Closing](#iv-phase-3-checking--closing-3-5-minutes)
 - [Interview Structure 2](#interview-structure-2)
-  - [I. Phase 1: Breaking the Ice and Context (2-5 Minutes)](#i-phase-1-Breaking-the-Ice-and-Context-2-5-minutes)
-  - [II. Phase 2: Focused Curiosity](#iii-phase-2-focused-curiosity-7-10-minutes)
-  - [IV. Phase 3: Checking & Closing](#iv-phase-3-checking--closing-3-5-minutes)
+  - [I. Phase 1: Breaking the Ice and Context](#i-phase-1-Breaking-the-Ice-and-Context-2-5-minutes)
+  - [II. Phase 2: Focused Curiosity](#ii-phase-2-focused-curiosity-3-5-minutes)
+  - [IV. Phase 3: Traffic Chaos](#iii-phase-3-traffic-chaos-2-4-minutes)
+  - [IV. Phase 4: Checking & Closing](#iv-phase-4-checking--closing-1-3-minutes)
 - [Interviews](#interviews)
   - [Interview Summary](#interview-summary)
   - [Full Interview](#full-interview)
@@ -187,7 +188,7 @@ Goal: To understand how users perceive the problem externally (externalities). C
 
 ---
 
-## IV. Phase 4: Checking & Closing (3-5 Minutes)
+## IV. Phase 4: Checking & Closing (1-3 Minutes)
 
 Goal: Confirm understanding and wrap up.
 
