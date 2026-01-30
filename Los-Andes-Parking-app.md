@@ -212,7 +212,7 @@ Goal: Confirm understanding and wrap up.
 # Interview
 ## Interview Summary
 1. [First Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=R9TclQ)
-2. [First Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQDlTl59vmCCSKXbh1fKZWzfAVsNVegOXGGwLU5yI0Sjibs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IjR63Z)
+2. [Second Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQDlTl59vmCCSKXbh1fKZWzfAVsNVegOXGGwLU5yI0Sjibs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IjR63Z)
 ## Full Interview
 1. [First Interview](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
 2. [Second Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQAStMo_bfXUTJPXrUvCLQ8mAZXtt4uRW-SCvnjkj4WT6W0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QvdDeJ)
