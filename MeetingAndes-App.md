@@ -19,8 +19,8 @@
 ---
 
 # Problem Description
-## [Insert Specific Problem Title Here]
-_[Insert a brief description of the problem here. Describe the specific pain points, the user's struggle, and the barrier it creates (e.g., The difficulty of finding parking spots leads to lateness and stress...).]_
+## [**Social Isolation due to Information Gap and Trust Barriers**]
+_[University students experience a fragmentation of social and academic life due to the lack of a centralized activity channel. The invisibility of spontaneous "plans" (parches) and the fear of interacting with unverified strangers create a barrier that limits community building. This forces students into solitude or a "home-study" routine due to a lack of safety and visibility]_
 
 # Interview Structure
 **Target Audience:** [Target Audience, e.g., Students who drive to campus / Students looking for study groups]
