@@ -1,3 +1,7 @@
+# The Cognitive Burden of Fragmented Academic Information
+
+---
+
 # Table of Contents
 - [Problem Description](#problem-description)
   - [The Cognitive Burden of Fragmented Academic Information](#the-cognitive-burden-of-fragmented-academic-information)
