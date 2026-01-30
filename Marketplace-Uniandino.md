@@ -19,8 +19,8 @@
 ---
 
 # Problem Description
-## [Insert Specific Problem Title Here]
-_[Insert a brief description of the problem here. Describe the specific pain points, the user's struggle, and the barrier it creates (e.g., The difficulty of finding parking spots leads to lateness and stress...).]_
+## Second-hand trading in uniandes
+University students rely on informal platforms like WhatsApp to buy and sell items, but these channels are disorganized, unreliable, and lack trust. This leads to wasted time, missed opportunities, and hesitation to complete transactions.
 
 # Interview Structure
 **Target Audience:** Students of Uniandes who usually buy or sell second-hand stuff in the university.
@@ -113,7 +113,7 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 
 # Interview
 ## Interview Summary
-https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Interview%20Highlights%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cGPo6I
+https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%202%20-%20%20Marketplace%20Uniandino/Interview%20Mateo%20Rinc%C3%B3n/Interview%20Highlights%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nEkuO2
 **1. Students are highly price-sensitive**
 
 University students actively look for second-hand items, especially textbooks, because new ones are expensive and usually used for a short period of time.
@@ -133,12 +133,12 @@ WhatsApp groups are commonly used because they are where students already are, b
 Insight: Speed and familiarity are valued, but the lack of organization creates frustration.
 
 ## Full Interview
-https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Full%20interview%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=w9Xdws
-## Interview Transcribe
-https://uniandes-my.sharepoint.com/:w:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Interview%20David%20Hernandez%20transcription.docx?d=w9530cda01a59483fb24050712bea17b5&csf=1&web=1&e=dX2M85
+[https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Full%20interview%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=w9Xdws
 
-# Situations
-### Observation Table: What / How / Why
+## Interview Transcribe
+https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%202%20-%20%20Marketplace%20Uniandino/Interview%20Mateo%20Rinc%C3%B3n/Interview%20Highlights%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XkcRbk
+
+
 
 # Situations
 ### Observation Table: What / How / Why
