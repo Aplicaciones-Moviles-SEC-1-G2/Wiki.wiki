@@ -19,12 +19,12 @@
 ---
 
 # Problem Description
-## [**Social Isolation due to Information Gap and Trust Barriers**]
-_[University students experience a fragmentation of social and academic life due to the lack of a centralized activity channel. The invisibility of spontaneous "plans" (parches) and the fear of interacting with unverified strangers create a barrier that limits community building. This forces students into solitude or a "home-study" routine due to a lack of safety and visibility]_
+## **Social Isolation due to Information Gap and Trust Barriers**
+_University students experience a fragmentation of social and academic life due to the lack of a centralized activity channel. The invisibility of spontaneous "plans" (parches) and the fear of interacting with unverified strangers create a barrier that limits community building. This forces students into solitude or a "home-study" routine due to a lack of safety and visibility_
 
 # Interview Structure
-**Target Audience:** [Target Audience, e.g., Students who drive to campus / Students looking for study groups]
-**Estimated Duration:** 15-20 minutes.
+**Target Audience:** Undergraduate or Graduate Students. **Estimated Duration:** 10–15 Minutes.
+**Estimated Duration:** 10-15 minutes.
 
 **Methodology:** Based on the "Phases of Questioning" and "General Process" outlined in the Design Thinking guidelines.
 
@@ -32,64 +32,56 @@ _[University students experience a fragmentation of social and academic life due
 
 ## I. Introduction (2-3 Minutes)
 
-*Goal: Set the stage, build rapport, and ensure ethical guidelines are met.*
+**Goal:** Set the stage, build rapport, and ensure ethical guidelines are met.
 
-**1. Introduce yourself and the purpose:**
+1. **Introduction:** "Hi, my name is Santiago. I am researching how students manage their social and academic life on campus to better understand community integration challenges."
+    
+2. **Permission:** "Do I have your permission to record this conversation? It is only for research purposes to ensure I don’t miss any important details."
+    
+3. **Icebreaker (Rapport):** "What semester are you in? Do you usually spend much time at the university between classes, or do you prefer to leave as soon as you finish?"
 
-* "Hi, my name is [Name]. Thank you for taking the time to speak with me today. I am researching [Insert Context, e.g., the parking experience at the university / how students find items to buy or sell]."
-
-**2. Permission:**
-
-* "Do I have your permission to record this conversation? It will only be used for research purposes to ensure I don't miss any details."
-
-**3. Icebreaker (Build Rapport):**
-
-* "[Insert a casual question relevant to the user context, e.g., How long have you been driving to the university?]"
-* **Purpose:** We aim to build a feeling of mutual understanding and trust (Rapport) before asking deeper questions.
+    - **Purpose:** To understand the user’s level of belonging and time spent on campus.
 
 ---
 
 ## II. Phase 1: General Curiosity (5 Minutes)
 
-Goal: Explore the student's world broadly using **Open Questions**. Maximize curiosity and minimize bias.
+**Goal:** Explore the student's world broadly and without bias. 
 
-**4. "[Insert Open Question 1: Ask about their typical routine related to the problem]"**
+4. **"How do you normally find out about plans, events, or study groups happening at the university?"**
 
-* **Purpose:** We want to get a descriptive answer about their routine without guiding them toward a specific problem.
-
-**5. "[Insert Open Question 2: Ask about tools or current methods they use]"**
-
-* **Purpose:** We intend to identify the current solutions or "hacks" they use naturally.
-
-**6. "[Insert Open Question 3: Ask about their feelings regarding this activity]"**
-
-* **Purpose:** We need to gauge their emotional state regarding the problem without explicitly suggesting they are stressed.
+	- **Purpose:** To identify current channels (WhatsApp, Instagram, word of mouth) and their efficiency.
+    
+5. **"What do you do when you have a long break and don’t have an organized plan?"**
+    
+    - **Purpose:** To detect if the student is proactive or if the lack of information leads to inactivity.
+        
+6. **"How easy or difficult is it for you to connect with people outside your close circle of friends?"**
+    
+    - **Purpose:** To measure social openness and the perception of "bubbles" on campus.
 
 ---
 
 ## III. Phase 2: Focused Curiosity (7-10 Minutes)
 
-Goal: Drill down into specific pain points using **Probing Questions**. Focus on conflict and friction.
+**Goal:** Drill down into specific pain points: Visibility and Mistrust.
 
-**7. "[Insert Probing Question 1: Ask how they handle a specific step mentioned in Phase 1]"**
+7. **"Tell me about a time you wanted to do something (sports, studying, going out) but couldn’t find anyone to do it with. What did you end up doing?"**
 
-* **Purpose:** We use this probing question to understand the mechanics of the process.
+	- **Purpose:** To understand the consequence of the problem (abandoning the plan).
+    
 
-**8. "[Insert Probing Question 2: Ask about a time something went wrong]"**
-
-* **Purpose:** We seek to understand the consequences of the problem.
-
-**9. "[Insert Probing Question 3: Ask about effort vs. reward]"**
-
-* **Purpose:** We aim to validate the hypothesis that the current process is inefficient.
-
-**10. "[Insert Probing Question 4: Ask for a step-by-step walkthrough of a specific task]"**
-
-* **Purpose:** We want to visualize the effort required and spot inefficiencies.
-
-**11. "[Insert Probing Question 5: Ask about the most frustrating specific aspect]"**
-
-* **Purpose:** We look to uncover specific emotional pain points.
+8. **"If you see a post on an open social network for a 'parche,' what makes you hesitate to attend?"**
+    
+    - **Purpose:** To validate the fear of strangers and the need for identity verification.
+        
+9. **"What is the minimum information you would need to know about someone to feel comfortable accepting a spontaneous plan?"**
+    
+    - **Purpose:** To identify the user's security and trust criteria.
+        
+10. **"What frustrates you more: not knowing what is happening or not being sure about who is going?"**
+    
+    - **Purpose:** To prioritize which of the two problems is more critical for the student.
 
 ---
 
@@ -97,24 +89,31 @@ Goal: Drill down into specific pain points using **Probing Questions**. Focus on
 
 Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid assumptions.
 
-**12. "So, if I understand correctly, you feel that [Restate the core problem]. Is that correct?"**
+12. "So, if I understand correctly, you feel that the biggest problem isn't just the lack of info, but the insecurity of meeting strangers without verified data. Is that correct?"
 
-* **Purpose:** We need to confirm we heard correctly and validate the core problem hypothesis.
+	- **Purpose:** We need to confirm we heard correctly and validate the core problem hypothesis.
+    
 
-**13. "If you could wave a magic wand and change one thing about [The Topic], what would it be?"**
+13. "If you could wave a magic wand and change three things about how you find and join activities, what would they be?"
 
-* **Purpose:** We aim to uncover their ideal solution or latent needs.
+	- **Purpose:** We aim to uncover their ideal solution (centralization, verification, and hosting).
+    
 
-**14. "Is there anything else about your experience with [The Topic] that we haven't discussed?"**
+14. "Is there anything else about your experience connecting with others on campus that we haven't discussed?"
 
-* **Purpose:** We want to give them control to add topics we might have missed.
+	- **Purpose:** We want to give them control to add topics we might have missed.
+    
 
-**15. "Thank you so much for your time and insights."**
+15. "Thank you so much for your time and insights."
 
 # Interview
 ## Interview Summary
-1. [Key Insight 1]
-2. [Key Insight 2]
+1. **Security Trumps Visibility:** The user explicitly prioritizes safety over the activity itself, stating that not knowing who is attending causes more frustration than not finding a plan at all.
+    
+2. **Identity Requirements:** Trust is built on specific data; the user requires a name, age, and a direct contact method (phone number) to feel comfortable meeting new people.
+    
+3. **Inefficiency of Current Channels:** Information on WhatsApp or Instagram is often "diffuse" or "incomplete," leading to abandonment of the campus (up to 3 times a week) when immediate friends are unavailable.
+
 ## Full Interview
 1. [Question 1 Answer]
 2. [Question 2 Answer]
