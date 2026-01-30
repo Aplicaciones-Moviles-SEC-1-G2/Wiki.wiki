@@ -220,7 +220,7 @@ Goal: Confirm understanding and wrap up.
 
 
 
-# Situations
+# Situations Interview 1
 ### Observation Table: What / How / Why
 
 | Interview | Situation (Context) | **What** (Observable Fact) | **How** (Mode/Emotion) | **Why** (Inference/Motivation) |
@@ -232,6 +232,16 @@ Goal: Confirm understanding and wrap up.
 
 
 [4 Situations Interview 1](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQDBbYuytUTgSqVqnwdZUNR0AWYgHtVW_bWZBxpgXMn1wPo?e=GuCkAe)
+
+# Situations Interview 2
+### Observation Table: What / How / Why
+
+| Interview | Situation (Context) | **What** (Observable Fact) | **How** (Mode/Emotion) | **Why** (Inference/Motivation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Complete situation 1 Interview 1** | **Approaching the University (Decision Moment)** | The user is driving and must decide whether to enter the SD lot or look elsewhere. | User has no real-time info; relies on guesswork or past experience. Often sees a queue forming. | To avoid wasting time/being late. The uncertainty creates stress. |
+| **Complete situation 2 Interview 1** | **Waiting in the External Queue** | The user is in the external line on the street waiting to enter. | Traffic blocks lanes; drivers experience long waits with no visibility. Some cut in line, creating chaos. | Lack of access control/info causes inefficient flow. Users are anxious they will lose time and not get a spot. |
+| **Complete situation 3 Interview 1** | **Entering and Finding a Spot** | The user enters the building and tries to find a specific parking slot. | A worker manually checks availability. Users struggle to find the last spots; no automated guidance. | Manual processes are inefficient. Users want faster parking without confusion. |
+| **Complete situation 4 Interview 1** | **Leaving or Avoiding the System** | The user decides whether to use the SD parking in the future or go elsewhere. | Users stop attempting to park there after negative experiences. They use unsafe alternatives. | Repeated frustration discourages usage. Users prioritize predictability and safety. |
 
 # Journey Map
 <img alt="SD Journey Map Brainstorm (1)" src="https://github.com/user-attachments/assets/6c65ab20-45e5-4f1c-8300-2d04f53c9848" />
