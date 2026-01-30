@@ -148,7 +148,7 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 [4 Situations Interview 1](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQDBbYuytUTgSqVqnwdZUNR0AWYgHtVW_bWZBxpgXMn1wPo?e=GuCkAe)
 
 # Journey Map
-<img alt="image" src="https://github.com/user-attachments/assets/fcac3dc6-6128-41b4-a759-96d3c218633d" />
+<img alt="SD Journey Map Brainstorm (1)" src="https://github.com/user-attachments/assets/6c65ab20-45e5-4f1c-8300-2d04f53c9848" />
 
 [PDF version
-](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQDyGs9JxhRnS4hQ6jlF4KL-ATXC7Ajlx3PH3WFKFgoV4Zo?e=ezIBvm)
+](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQBW955Rg0pkSa76mbkB-C0YAXwXtwG4znRTOT9Zhg7eXMw?e=I6kz3R)
