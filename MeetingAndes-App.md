@@ -23,7 +23,7 @@
 _University students experience a fragmentation of social and academic life due to the lack of a centralized activity channel. The invisibility of spontaneous "plans" (parches) and the fear of interacting with unverified strangers create a barrier that limits community building. This forces students into solitude or a "home-study" routine due to a lack of safety and visibility_
 
 # Interview Structure
-**Target Audience:** Undergraduate or Graduate Students. **Estimated Duration:** 10–15 Minutes.
+**Target Audience:** Undergraduate or Graduate Students. 
 **Estimated Duration:** 10-15 minutes.
 
 **Methodology:** Based on the "Phases of Questioning" and "General Process" outlined in the Design Thinking guidelines.
