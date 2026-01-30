@@ -133,7 +133,7 @@ WhatsApp groups are commonly used because they are where students already are, b
 Insight: Speed and familiarity are valued, but the lack of organization creates frustration.
 
 ## Full Interview
-[https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Full%20interview%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=w9Xdws
+https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%201%20-%20Parqueadero%20SD/Interview%20Juan%20Jimenez/Full%20interview%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=w9Xdws
 
 ## Interview Transcribe
 https://uniandes-my.sharepoint.com/:u:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%202%20-%20%20Marketplace%20Uniandino/Interview%20Mateo%20Rinc%C3%B3n/Interview%20Highlights%20David%20Herna%CC%81ndez.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XkcRbk
