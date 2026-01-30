@@ -115,7 +115,7 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 1. 
 2. 
 ## Full Interview
-1. 
+1. [clic aqui](https://uniandes-my.sharepoint.com/my?id=%2Fpersonal%2Fj%5Froncancioc%5Funiandes%5Fedu%5Fco%2FDocuments%2FConstrucci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles%2FMS2%2FIssue%204%20%2D%20Support%20App&viewid=13590754%2De471%2D4a99%2Da855%2D0a674be33bb7)
 2. 
 ## Interview Transcribe
 1.
