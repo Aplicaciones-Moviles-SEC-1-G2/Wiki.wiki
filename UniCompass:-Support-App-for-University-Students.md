@@ -139,5 +139,6 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 | **Interview 2** | **8. Missed Deadline** | The student mentions they missed a deadline because the professor only said it orally in class and it wasn't on the LMS. | With resignation and anger, blaming the lack of standardization among professors. | They perceive the lack of consistency in communication channels as an unfairness that affects their performance. |
 
 # Journey Map
-<img width="1100" height="825" alt="image" src="https://github.com/user-attachments/assets/e06cef59-b6ab-461c-b99d-0ef895ed2693" />
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/55b7b2c0-2ccc-47ca-a51c-2cebbb2f1e4b" />
+
 
