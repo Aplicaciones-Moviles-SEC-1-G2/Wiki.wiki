@@ -155,5 +155,3 @@ Insight: Speed and familiarity are valued, but the lack of organization creates 
 # Journey Map
 <img width="1393" height="752" alt="Screenshot 2026-01-30 200224" src="https://github.com/user-attachments/assets/c1fa44a6-9be3-402c-8a8f-9e6b28314796" />
 
-<img width="1100" height="825" alt="Placeholder for Journey Map" src="[INSERT_IMAGE_LINK_HERE]" />
-![alt](url)
