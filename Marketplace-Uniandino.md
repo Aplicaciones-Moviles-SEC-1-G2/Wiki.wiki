@@ -1,4 +1,4 @@
-![alt](url)# Marketplace Uniandino
+# Marketplace Uniandino
 
 # Table of Contents
 - [Problem Description](#problem-description)
