@@ -179,9 +179,9 @@ The proposed solution directly addresses the root causes of congestion, uncertai
 
 
 ## Video of the Solution Prototype
-*(https://uniandes-my.sharepoint.com/:v:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/MS2%20Video%20prototype.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1bng35)*
+*()*
 
-[**▶️ Watch the Solution Prototype Video**](LINK_TO_YOUR_VIDEO)
+[**▶️ Watch the Solution Prototype Video**](https://uniandes-my.sharepoint.com/:v:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/MS2%20Video%20prototype.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1bng35)
 
 > **Description:** This video demonstrates the prototype for [Selected Solution], addressing the core problem of [Problem Description].
 
