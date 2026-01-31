@@ -211,13 +211,13 @@ Goal: Confirm understanding and wrap up.
 
 # Interview
 ## Interview Summary
-1. [First Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=R9TclQ)
+1. [First Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQDyyxN-FuD-RaJ6OzPAG3lAAUcq9LrpC1gJxQSJ55hvyiA?e=2zdaix&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 2. [Second Interview Summary/Highlights](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQDlTl59vmCCSKXbh1fKZWzfAVsNVegOXGGwLU5yI0Sjibs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IjR63Z)
 ## Full Interview
-1. [First Interview](https://uniandes-my.sharepoint.com/:f:/g/personal/j_roncancioc_uniandes_edu_co/IgD1sXaaKt8XRJXSv45DsLabAfzzs9C7946xeeKwKb-f3u8?e=gcRWzE)
+1. [First Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQAWaMMxn8uDTYKyiBAUQhV7AWq8b1nY4s1FEvrRfaWG3Es?e=7eyZxr&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 2. [Second Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/j_roncancioc_uniandes_edu_co/IQAStMo_bfXUTJPXrUvCLQ8mAZXtt4uRW-SCvnjkj4WT6W0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QvdDeJ)
 ## Interview Transcript
-1. [Transcript SD parking Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCOKStqrgk5QJr2IOL1vWMTAY69JzmDK2apljCNsMD7-3I?e=nZ4moE)
+1. [Transcript SD parking Emilio](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCOKStqrgk5QJr2IOL1vWMTAY69JzmDK2apljCNsMD7-3I?e=WTECSP)
 2. [Transcript SD parking Juanes](https://uniandes-my.sharepoint.com/:w:/g/personal/j_roncancioc_uniandes_edu_co/IQCf_mSjOYk4TqLbeanmL9LpAXgOSHNx6cz0QUq7Cx3betg?e=FXplbs)
 
 
