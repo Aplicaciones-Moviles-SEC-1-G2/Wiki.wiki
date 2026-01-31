@@ -184,6 +184,7 @@ The proposed solution directly addresses the root causes of congestion, uncertai
 
 > **Description:** This video demonstrates the prototype for Los Andes Parking App , addressing the core problem of parking in the SD building.
 
+[Prototype](https://scrub-owl-07634827.figma.site)
 
 ***
 
