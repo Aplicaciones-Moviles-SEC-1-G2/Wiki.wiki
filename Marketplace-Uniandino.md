@@ -141,6 +141,117 @@ Insight: Speed and familiarity are valued, but the lack of organization creates 
 
 [Transcript](https://uniandes-my.sharepoint.com/:b:/r/personal/j_roncancioc_uniandes_edu_co/Documents/Construcci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles/MS2/Issue%202%20-%20%20Marketplace%20Uniandino/Interview%20Mateo%20Rinc%C3%B3n/Interview%20David%20Hernandez%20transcription.pdf?csf=1&web=1&e=NniRRz)
 
+Disclaimer: This transcription is a clear version of the interview, filler words have
+been deleted, and AI has been used to identify the speakers and to clean the
+transcript.
+Interviewer:
+So, in advance, thank you for your time. I will be doing an interview for my mobile apps
+class. First, I would like you to introduce yourself and tell me a little about you.
+Interviewee:
+No worries, my pleasure. Hi, my name is David.
+Interviewer:
+So, tell me a little about how you would describe your daily life as a university student.
+Interviewee:
+I’m actually pretty busy. Between classes, assignments, and activities, I’m always
+trying to be efficient and save money whenever possible.
+Interviewer:
+Yeah, I totally agree.
+So, starting with the interview, I want to ask: have you ever bought or sold something to
+another university student?
+Interviewee:
+Yes.
+Interviewer:
+Can you tell me about the most recent item you bought or sold?
+Interviewee:
+The most recent item I bought was a second-hand statistics textbook.
+Interviewer:
+Why did you decide to buy it instead of buying a new one?
+Interviewee:
+Mostly because of the price. New textbooks are very expensive, and you usually only
+need them for one semester, so buying a new one feels unnecessary.
+Interviewer:
+How many times do you buy or sell something from another student?
+Interviewee:
+I’d say around two or three times per semester. It depends, but usually around that.
+Interviewer:
+Where did you find the person who sold you the textbook?
+Interviewee:
+Usually through a WhatsApp group for people in my program, or sometimes just by
+asking around.
+Interviewer:
+What made you choose WhatsApp over other options, like Facebook Marketplace?
+Interviewee:
+That’s where most students are. It’s fast, but it’s messy.
+Interviewer:
+Can you explain what “messy” means to you?
+Interviewee:
+There are too many messages. People post random things, and important offers get
+lost very quickly. It’s hard to search for what you need.
+Interviewer:
+What is the most frustrating part of that experience?
+Interviewee:
+The time it takes. You have to constantly check the chat so you don’t miss anything.
+Interviewer:
+Did you face any communication issues with the seller?
+Interviewee:
+Yes. Sometimes they take hours to respond or stop replying altogether.
+Interviewer:
+How did that affect you?
+Interviewee:
+Because I needed the book before classes started, so it was stressful.
+Interviewer:
+Did you ever feel unsafe or uncertain during a transaction?
+Interviewee:
+Yes. You never really know if the person will show up or if the item will be in good
+condition.
+Interviewer:
+How did you decide whether you could trust the seller?
+Interviewee:
+before buying it.
+I checked if they were actually in my program, and I asked for pictures of the book
+Interviewer:
+So you didn’t really have any guarantees from the platform itself, right?
+Interviewee:
+Exactly. If I don’t trust the person, I usually don’t go through with the transaction.
+Interviewer:
+On a scale from 1 to 10, how serious is this problem for you?
+Interviewee:
+I’d say around 7 or 8.
+Interviewer:
+Why did you choose that number?
+Interviewee:
+Because even though it’s not a life-or-death issue, it wastes a lot of time and energy.
+Interviewer:
+Have you ever decided not to buy or sell something because of these difficulties?
+Interviewee:
+Yes, many times. Sometimes it just feels easier not to deal with it.
+Interviewer:
+What would be your ideal scenario?
+Interviewee:
+An organized platform only for students at the University of Illinois, with categories and
+filters like program or major.
+Interviewer:
+What features would be most important to you?
+Interviewee:
+Verified student profiles, clear prices, and a way to see if the other person is reliable.
+Interviewer:
+How would this change your behavior?
+Interviewee:
+I would probably buy and sell more often if it felt easier and safer.
+Interviewer:
+important?
+Is there anything else about your experience that we haven’t discussed but you think is
+Interviewee:
+Having everything in one place would make a huge difference.
+Interviewer:
+Would you be interested in a solution that tries to solve these issues in the future?
+Interviewee:
+Yes, definitely.
+Interviewer:
+Thank you, David. That would be all.
+Interviewee:
+Thank you very much. It was my pleasure.
+
 
 # Situations
 ### Observation Table: What / How / Why
