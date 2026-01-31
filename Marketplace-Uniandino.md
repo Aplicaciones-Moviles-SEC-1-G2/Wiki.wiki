@@ -1,4 +1,4 @@
-# Marketplace Uniandino
+![alt](url)# Marketplace Uniandino
 
 # Table of Contents
 - [Problem Description](#problem-description)
@@ -153,4 +153,7 @@ Insight: Speed and familiarity are valued, but the lack of organization creates 
 | **Interview 1** | **Deciding whether to trust a seller** | The student checked if the seller was in the same program and requested photos of the item. | Cautiously and selectively before committing to the transaction. | To reduce the risk of being scammed or receiving an item in poor condition. |
 
 # Journey Map
+<img width="1393" height="752" alt="Screenshot 2026-01-30 200224" src="https://github.com/user-attachments/assets/c1fa44a6-9be3-402c-8a8f-9e6b28314796" />
+
 <img width="1100" height="825" alt="Placeholder for Journey Map" src="[INSERT_IMAGE_LINK_HERE]" />
+![alt](url)
