@@ -139,6 +139,6 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 | **Interview 2** | **8. Missed Deadline** | The student mentions they missed a deadline because the professor only said it orally in class and it wasn't on the LMS. | With resignation and anger, blaming the lack of standardization among professors. | They perceive the lack of consistency in communication channels as an unfairness that affects their performance. |
 
 # Journey Map
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/55b7b2c0-2ccc-47ca-a51c-2cebbb2f1e4b" />
+<img alt="SD Journey Map Brainstorm (1)" src="https://github.com/user-attachments/assets/55b7b2c0-2ccc-47ca-a51c-2cebbb2f1e4b" />
 [PDF Version](https://uniandes-my.sharepoint.com/my?viewid=13590754%2De471%2D4a99%2Da855%2D0a674be33bb7&id=%2Fpersonal%2Fj%5Froncancioc%5Funiandes%5Fedu%5Fco%2FDocuments%2FConstrucci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles%2FMS2%2FIssue%204%20%2D%20Support%20App%2FInterview%201%2FSupport%20App%20Journey%20Map%20Brainstorm%2Epdf&parent=%2Fpersonal%2Fj%5Froncancioc%5Funiandes%5Fedu%5Fco%2FDocuments%2FConstrucci%C3%B3n%20de%20Aplicaciones%20M%C3%B3viles%2FMS2%2FIssue%204%20%2D%20Support%20App%2FInterview%201)
 
