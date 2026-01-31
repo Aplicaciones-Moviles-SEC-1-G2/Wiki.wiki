@@ -140,5 +140,4 @@ Goal: Confirm understanding and wrap up. Use **Checking Questions** to avoid ass
 
 # Journey Map
 <img alt="SD Journey Map Brainstorm (1)" src="https://github.com/user-attachments/assets/55b7b2c0-2ccc-47ca-a51c-2cebbb2f1e4b" />
-[PDF version](https://uniandes-my.sharepoint.com/:b:/g/personal/j_roncancioc_uniandes_edu_co/IQBW955Rg0pkSa76mbkB-C0YAXwXtwG4znRTOT9Zhg7eXMw?e=I6kz3R)
 
