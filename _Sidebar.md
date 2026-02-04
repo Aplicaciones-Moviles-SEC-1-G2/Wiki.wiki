@@ -10,8 +10,8 @@
 * [[Marketplace Uniandino]]
 
 **Deliverables**
-* [[Brainstorming process]]
-* [[Video of the solution prototype]]
+* [[Brainstorming process|MS2#brainstorming-process]]
+* [[Video of the solution prototype|MS2#video-of-the-solution-prototype]]
 
 ---
 
