@@ -1,160 +1,250 @@
-# Micro Sprint 3
+# Part 1 – Brainstorming Process
 
-## 1. Brainstorming Process & Evidence
+## Brainstorming Process 
 
-### 1.1 Methodology Used
+## 1. Objective of the Brainstorming Phase
 
-The brainstorming process followed the Design Thinking framework taught in class:
+The purpose of the brainstorming phase was to explore multiple possible solutions to the parking congestion and uncertainty problem at the SD building, while applying the Design Thinking principles taught in class.
 
-* Empathize
+This phase focused on:
 
-* Define
+- Understanding real user problems  
+- Generating a wide range of ideas  
+- Structuring insights  
+- Selecting promising solutions  
 
-* Ideate
+The process followed the **Design Thinking cycle**:
 
-* Prototype
+1. Empathize  
+2. Define  
+3. Ideate  
+4. Prototype  
 
-This approach focuses on understanding users and validating hypotheses continuously through observation and experimentation. 
+This approach emphasizes user-centered problem solving and iterative exploration.
 
+---
 
-The initial hypotheses were based on:
+## 2. Empathize Phase – Information Gathering
 
-* Interviews
+The brainstorming process began with collecting qualitative data to understand user behavior and pain points through user interviews during the MS2 [Interviews](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Los-Andes-Parking-app#interviews)
 
-* Observations
+### 2.1 Interview and Context Analysis
 
-* Situations
+A semi-structured interview was conducted with  university members who frequently drive to campus and uses the SD parking facility.
 
-* Journey maps
+The interview aimed to identify:
 
-* Empathy maps
+- Behaviors  
+- Pain points  
+- Decision-making patterns  
+- Emotional reactions  
 
-These artifacts are recommended as part of the empathize stage that we were thought in class.
+From this process, the following observations were identified:
 
+- Drivers do not know parking availability before arriving.
+- Long queues form outside the parking entrance.
+- Parking availability is managed manually.
+- Users experience stress and uncertainty.
+- Users sometimes abandon the parking attempt.
+- Predictability and efficiency are highly valued.
 
+These insights were documented and later validated through empathy maps and journey mapping [Journey Map](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Los-Andes-Parking-app#journey-map)
 
-### 1.2 Empathize – Understanding the Problem
+<img alt="image" src="https://github.com/user-attachments/assets/2412d601-8c36-4179-af9f-488478c72459" />
 
-The team conducted an interviews with a former Uniandes student/users who frequently used the SD parking lot.
+---
 
-Key findings:
+## 3. Situation Analysis (What–How–Why)
 
-* Drivers do not know parking availability before arriving.
+The team structured the observations using the **What–How–Why method**, which helps transform observations into actionable insights.
 
-* External queues create heavy congestion.
+Example:
 
-* Parking management is manual and inefficient.
+**WHAT:**  
+Drivers wait in long queues outside the SD parking lot.
 
-* Users feel stress and uncertainty.
+**HOW:**  
+Users arrive without knowing availability and must wait at the entrance.
 
-* Some users stop trying to park there.
+**WHY:**  
+There is no real-time visibility of available spaces.
 
-Users value:
+This method helped identify root causes instead of only symptoms.
 
-* Predictability
+---
 
-* Safety
+## 4. Journey Map Analysis
 
-* Proximity
+A journey map was created to understand the user experience across stages:
 
-* Time efficiency
+1. Planning the trip  
+2. Arriving at campus  
+3. Entering the parking  
+4. Searching for a space  
+5. Parking or leaving  
 
-###  Evidence:
+Pain points were identified at:
 
-1. Interview transcript 
+- Arrival stage  
+- Queue stage  
+- Decision stage  
 
-2. Journey Map
+This helped identify opportunity areas for intervention.
 
-3. Situations (What–How–Why)
+**Evidence**
 
-4. Empathy Maps
+<img src="https://github.com/user-attachments/assets/9faaa33c-49a1-432f-8f08-4ec08eec9d4e" />
 
 
+---
 
-### 1.3 Define – Problem Framing
+## 5. Define Phase – Problem Framing
 
-Using the PAS structure from class:
+Based on insights gathered, the team defined the core problem:
 
-****Problems****
+**How might we enable drivers to make informed decisions before entering the SD parking lot in order to reduce congestion, wasted time, and uncertainty?**
 
-*  Lack of real-time information
+This framing focuses on:
 
-*  Long queues outside the parking
+- Decision-making  
+- Information availability  
+- Behavioral improvement  
 
-*  Uncertainty when arriving
+<img src="https://github.com/user-attachments/assets/dffda989-1194-421d-a191-5790850eb8ab" />
 
-*  Wasted time
 
-*  Alternatives currently used
+---
 
-*  Searching informal parking
+## 6. Ideation Phase – Divergent Thinking
 
-*  Arriving very early
+To maximize creativity, the team conducted a brainstorming session using **divergent thinking**, meaning all ideas were accepted without early filtering.
 
-*  Avoiding the SD parking completely
+Guidelines used during brainstorming:
 
-****Solution hypothesis****
-A smart parking mobile system that provides visibility, reservation, and guidance.
+- No criticism during idea generation  
+- Encourage unconventional ideas  
+- Focus on quantity first  
+- Build on others’ ideas  
 
-This approach aligns with identifying pain points and alternatives to discover opportunities. 
+This method helped expand the solution space.
 
+---
 
+## 7. Ideas Generated
 
-### 1.4 Ideate – Divergence Phase
+The following ideas were generated during brainstorming:
 
-We applied a divergent brainstorming strategy, generating ideas without filtering.
+### Infrastructure-Oriented Ideas
+- Real-time LED availability counters  
+- Digital signage across campus  
+- Sensor-based parking detection  
+- Smart access barriers  
 
-Ideas generated:
+### Software-Oriented Ideas
+- Mobile app showing real-time availability  
+- Reservation system  
+- Parking guidance system  
+- Notifications about peak hours  
 
-* Real-time availability counters
+### Operational Ideas
+- Improved staff coordination  
+- Entry regulation policies  
+- Predictive demand analytics  
 
-* Mobile app
+**Evidence**
 
-* Parking reservation
+<img alt="image" src="https://github.com/user-attachments/assets/d632b7f8-0387-43a2-95e5-e30e27980355" />
 
-* Smart barriers
 
-* License plate recognition
+---
 
-* Sensors in parking spaces
+## 8. Convergent Thinking – Idea Selection
 
-* Predictive analytics
+After generating ideas, the team applied **convergent thinking** to evaluate alternatives.
 
-* Digital signage
+Evaluation criteria used:
 
-* Manual process improvements
+- Feasibility  
+- Impact  
+- Scalability  
+- Implementation complexity  
+- User adoption potential  
 
-### 1.5 Convergence Phase
+An evaluation matrix was used to compare ideas.
 
-Ideas were evaluated using:
+**Evidence**
+<img alt="Captura de pantalla 2026-02-06 a la(s) 5 38 58 p m" src="https://github.com/user-attachments/assets/e9cf3ac9-ff3a-4b45-bef4-11ba27c7cde5" />
 
-*  Feasibility
 
-*  Impact
+---
 
-* Scalability
+## 9. Selected Idea
 
-* Adoption potential
+The selected solution was:
 
-****Selected solution:****
+**Smart Parking Mobile System** with:
 
-****__Smart Parking Mobile System__****
+- Real-time availability  
+- Optional reservations  
+- Entry control integration  
+- Internal guidance  
+- Administrative analytics dashboard  
 
-This process follows the diverge → converge model taught in class. 
+### Reasons for selection
 
+1. Addresses root causes rather than symptoms  
+2. High feasibility using existing infrastructure  
+3. Scalable to other parking facilities  
+4. High usability and adoption potential  
 
-### 1.6 Evidence of Brainstorming
+---
 
+## 10. Validation Against User Needs
 
-*  Idea boards
+Each component of the proposed solution was validated against interview insights:
 
-*  Journey maps
+| User Need | Solution Component |
+|--------|--------|
+| Know availability before arriving | Real-time data |
+| Reduce waiting time | Reservation system |
+| Reduce stress | Predictability |
+| Improve parking search | Internal guidance |
 
-*  Situation analysis
 
-* Sketches of prototype
+---
 
-##  2. [Decision Process](#decision-process)
+## 11. Application of Concepts Taught in Class
+
+The brainstorming process explicitly applied the following course concepts:
+
+- Empathy-driven design  
+- Problem framing using insights  
+- Divergent and convergent thinking  
+- Ideation techniques  
+- User journey mapping  
+- Evidence-based decision making  
+
+These concepts guided both idea generation and idea selection.
+
+---
+
+## 12. Conclusion
+
+The brainstorming process was structured, evidence-driven, and user-centered.  
+Instead of jumping directly to a solution, the team:
+
+1. Understood the user  
+2. Identified root causes  
+3. Generated multiple alternatives  
+4. Evaluated ideas systematically  
+5. Selected a solution aligned with real needs  
+
+This ensured that the proposed Smart Parking System addresses real user problems and has a strong foundation for prototyping and validation.
+
+---
+
+
+##  2. [Decision Process]
 ### Selection Methodology:
 Technique Used: Evaluation Matrix
 
