@@ -252,7 +252,7 @@ Each idea was evaluated based on:
 
 <img alt="Captura de pantalla 2026-02-06 a la(s) 7 08 34 a m" src="https://github.com/user-attachments/assets/837b9603-bb70-4322-a5e2-a652f57ddcc3" />
 
-### ### Reason for selection:
+### Reason for selection:
 
 * Solves root cause (lack of information)
 
