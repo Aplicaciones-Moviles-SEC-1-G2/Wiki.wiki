@@ -1,7 +1,5 @@
 # Micro Sprint 3
 
-## Index
-
 ## 1. [Brainstorming Process & Evidence]
 
 ### 1.1 Methodology Used
@@ -183,96 +181,34 @@ Each idea was evaluated based on:
    - [Persona 2](#persona-2)
    - [Persona 3](#persona-3)
 5. [Solution Description](#solution-description)
-   - [Problem Statement](#problem-statement)
-   - [Proposed Solution](#proposed-solution)
-   - [Implementation Overview](#implementation-overview)
 
----
+_**Proposed Solution: Smart Parking SD**_
 
-## Brainstorming Process & Evidence
+A mobile application integrated with parking infrastructure that provides:
 
-### Process Description
-<!-- Describe your brainstorming process here -->
+* Real-time availability
 
-### Ideas Generated
-<!-- List all ideas derived from the brainstorming process -->
+* Reservation system
 
-### Evidence
-<!-- Include screenshots and apply concepts taught in class -->
+* Estimated waiting time
 
----
+* Entry control integration
 
-## Decision Process
+* Internal guidance
 
-### Selection Methodology
-<!-- Explain the decision process based on converge and diverge strategies -->
+* Analytics dashboard for administrators
 
-### Applied Technique
-<!-- Clearly describe which technique taught in class was used to select the idea -->
+How It Solves the Problem
 
-### Justification
-<!-- Explain why this idea was chosen for the semester -->
+The system addresses root causes:
+<img alt="Captura de pantalla 2026-02-06 a la(s) 7 11 30 a m" src="https://github.com/user-attachments/assets/b5e5e3bd-61c9-4033-9138-b7cdde6f389f" />
 
----
+### Expected Impact :
 
-## Empathy Maps
+* Reduced congestion
 
-<!-- You must deliver XY empathy maps depending on your group size:
-- Groups of 5 or 6: At least 5 empathy maps
-- Groups of 4: At least 4 empathy maps
-- Groups of 3: At least 3 empathy maps
+* Improved user satisfaction
 
-Each empathy map must correspond to a different prospective user.
-Use the template provided by the course. -->
+* Better parking utilization
 
-### Empathy Map 1
-<!-- User type: -->
-<!-- Complete using course template -->
-
-### Empathy Map 2
-<!-- User type: -->
-<!-- Complete using course template -->
-
-### Empathy Map 3
-<!-- User type: -->
-<!-- Complete using course template -->
-
-### Empathy Map 4
-<!-- User type: -->
-<!-- Complete using course template (if applicable) -->
-
-### Empathy Map 5
-<!-- User type: -->
-<!-- Complete using course template (if applicable) -->
-
----
-
-## User Personas
-
-<!-- You must identify YX personas following C2 workshop guidelines:
-- Groups of 6: At least 3 personas
-- Groups of 5, 4, and 3: At least 2 personas
-
-Use the template provided by the course. -->
-
-### Persona 1
-<!-- Complete using course template -->
-
-### Persona 2
-<!-- Complete using course template -->
-
-### Persona 3
-<!-- Complete using course template (if applicable) -->
-
----
-
-## Solution Description
-
-### Problem Statement
-<!-- Describe the selected problem -->
-
-### Proposed Solution
-<!-- Explain in a general way how the problem would be solved -->
-
-### Implementation Overview
-<!-- Provide general description of the solution approach -->
+* Faster decision making
