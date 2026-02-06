@@ -1,4 +1,4 @@
-# Part 1 – Brainstorming Process
+# Point 1 – Brainstorming Process
 
 ## Brainstorming Process 
 
@@ -244,7 +244,7 @@ This ensured that the proposed Smart Parking System addresses real user problems
 ---
 
 
-##  2. [Decision Process]
+##  Point 2. Decision Process
 ### Selection Methodology:
 Technique Used: Evaluation Matrix
 
@@ -260,17 +260,17 @@ Each idea was evaluated based on:
 
 * High user adoption potential
 
-3. [Empathy Maps](#empathy-maps)
+Point 3. Empathy Maps
    - [Empathy Map 1](#empathy-map-1)
    - [Empathy Map 2](#empathy-map-2)
    - [Empathy Map 3](#empathy-map-3)
    - [Empathy Map 4](#empathy-map-4)
    - [Empathy Map 5](#empathy-map-5)
-4. [User Personas](#user-personas)
+Point 4. User Personas
    - [Persona 1](#persona-1)
    - [Persona 2](#persona-2)
    - [Persona 3](#persona-3)
-5. Solution Description
+Point 1 5. Solution Description
 ## Solution Description: Predictive Parking Management System
 
 ### General Description
