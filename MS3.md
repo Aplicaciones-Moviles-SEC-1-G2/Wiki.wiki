@@ -182,7 +182,8 @@ Each idea was evaluated based on:
    - [Persona 3](#persona-3)
 5. Solution Description
 ## Solution Description: Predictive Parking Management System
-
+### General Description
+The Predictive Parking Management System eliminates the guesswork from university parking by providing real-time availability forecasts before drivers leave home. By combining toll barrier sensors with anonymous, trip-based telemetry from user devices, the system delivers actionable intelligence: current spot availability, estimated queue times, and probability of securing parking based on time of arrival. Users make informed decisions—whether to leave now, wait 20 minutes, or choose an alternative lot—rather than gambling on availability and wasting time in unpredictable queues. The system operates passively during active trips, requires no manual reporting, and preserves privacy through anonymous data aggregation. Unlike static signage or manual check systems, this solution learns from behavioral patterns and adapts predictions in real-time as demand shifts, transforming parking from a frustrating lottery into a predictable, data-driven experience.
 ### Core Mechanism
 
 Mobile app combining **toll barrier entry/exit counter** with **anonymous trip-based GPS/accelerometer data** to predict parking availability and queue times.
@@ -199,21 +200,26 @@ Mobile app combining **toll barrier entry/exit counter** with **anonymous trip-b
 
 ```mermaid
 graph TD
-    A[User starts trip to SD] --> B[GPS tracking begins]
-    B --> C{Approaching parking?}
-    C -->|Yes| D[Show prediction:<br/>- Available spots<br/>- Queue estimate<br/>- Success probability<br/>- Estimated wait time]
-    D --> E{User decision}
-    E -->|Still going| F[Update demand forecast]
-    E -->|Looking elsewhere| G[Remove from queue count]
-    F --> H[User arrives at location]
-    G --> H
-    H --> I{Stationary + in geofence?}
-    I -->|Yes| J[Add to queue count]
-    I -->|No| K[Continue monitoring]
-    J --> L[Push notification:<br/>Did you get a spot?]
-    K --> L
-    L --> M[Feedback to model]
-    M --> N[Update predictions for other users]
+    A[User opens app] --> B[Show current prediction:<br/>- Available spots<br/>- Queue estimate<br/>- Success probability<br/>- Estimated arrival wait time]
+    B --> C{User decision}
+    C -->|Start trip to SD| D[GPS tracking begins]
+    C -->|Look elsewhere| E[End]
+    D --> F[Update demand forecast<br/>User added to active trips]
+    F --> G{Approaching parking?}
+    G -->|Yes| H[Update prediction with<br/>current distance/time]
+    G -->|No| I[Continue monitoring]
+    H --> J{Still going?}
+    J -->|Yes| K[User arrives at location]
+    J -->|Looking elsewhere| L[Remove from demand count]
+    I --> K
+    K --> M{Stationary + in geofence?}
+    M -->|Yes| N[Add to queue count]
+    M -->|No| O[Continue monitoring]
+    N --> P[Push notification:<br/>Did you get a spot?]
+    O --> P
+    P --> Q[Feedback to model]
+    Q --> R[Update predictions for other users]
+    L --> R
 ```
 
 ### Prediction Model
@@ -221,7 +227,6 @@ graph TD
 - **Type**: Time series forecasting on historical arrival/departure patterns
 - **Features**: Time of day, day of week, current occupancy, queue length, weather, academic calendar
 - **Labels**: User feedback (got spot / didn't get spot) + barrier count validation
-
 
 ### Failure Handling
 
