@@ -260,17 +260,17 @@ Each idea was evaluated based on:
 
 * High user adoption potential
 
-Point 3. Empathy Maps
+# Point 3. Empathy Maps
    - [Empathy Map 1](#empathy-map-1)
    - [Empathy Map 2](#empathy-map-2)
    - [Empathy Map 3](#empathy-map-3)
    - [Empathy Map 4](#empathy-map-4)
    - [Empathy Map 5](#empathy-map-5)
-Point 4. User Personas
+# Point 4. User Personas
    - [Persona 1](#persona-1)
    - [Persona 2](#persona-2)
    - [Persona 3](#persona-3)
-Point 1 5. Solution Description
+# Point  5. Solution Description
 ## Solution Description: Predictive Parking Management System
 
 ### General Description
