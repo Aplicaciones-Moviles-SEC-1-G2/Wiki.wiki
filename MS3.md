@@ -1,6 +1,6 @@
 # Micro Sprint 3
 
-## 1. [Brainstorming Process & Evidence]
+## 1. Brainstorming Process & Evidence
 
 ### 1.1 Methodology Used
 
@@ -180,7 +180,7 @@ Each idea was evaluated based on:
    - [Persona 1](#persona-1)
    - [Persona 2](#persona-2)
    - [Persona 3](#persona-3)
-5. [Solution Description](#solution-description)
+5. Solution Description
 
 _**Proposed Solution: Smart Parking SD**_
 
