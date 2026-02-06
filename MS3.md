@@ -181,87 +181,60 @@ Each idea was evaluated based on:
    - [Persona 2](#persona-2)
    - [Persona 3](#persona-3)
 5. Solution Description
-
-_**Proposed Solution: Smart Parking SD**_
-
-A mobile application integrated with parking infrastructure that provides:
-
-* Real-time availability
-
-* Reservation system
-
-* Estimated waiting time
-
-* Entry control integration
-
-* Internal guidance
-
-* Analytics dashboard for administrators
-
-How It Solves the Problem
-
-The system addresses root causes:
-<img alt="Captura de pantalla 2026-02-06 a la(s) 7 11 30 a m" src="https://github.com/user-attachments/assets/b5e5e3bd-61c9-4033-9138-b7cdde6f389f" />
-
-### Expected Impact :
-
-* Reduced congestion
-
-* Improved user satisfaction
-
-* Better parking utilization
-
-* Faster decision making
-
-
-## Solution Description Predictive Parking Management System
+## Solution Description: Predictive Parking Management System
 
 ### Core Mechanism
 
-A mobile application that combines **physical sensor data** from the SD building's toll barrier with **anonymous, trip-based user telemetry** (GPS + accelerometer) to provide real-time availability predictions and queue estimates.
+Mobile app combining **toll barrier entry/exit counter** with **anonymous trip-based GPS/accelerometer data** to predict parking availability and queue times.
 
-### How It Works
+### Data Sources
 
-#### Data Collection
-- **Toll barrier sensors**: Track entry/exit events to maintain accurate spot count
-- **User devices**: Collect GPS/accelerometer data only during active trips to university (geofenced area)
-- **Data pipeline**: Anonymous telemetry uploaded to central system, no persistent user identification
+1. **Barrier counter**: Tracks entries/exits → real-time spot availability
+2. **Active trips**: Users who started trip to SD building = demand tracking
+3. **Queue detection**: Users with intent + at parking location + stationary (low accelerometer activity) = actual queue
+4. **Trip telemetry**: GPS distance, movement patterns, arrival times (collected only during active trips)
+5. **User intent signals**: "Still going" / "Looking elsewhere" buttons → real-time demand adjustment
 
-#### Queue Detection
-- **Geofenced monitoring**: When users enter defined perimeter around parking entrance, movement patterns (speed, clustering, stop-start behavior) infer queue presence and length
-- **No manual reporting**: Purely passive detection based on aggregate movement signatures
+### System Flow
 
-#### Predictive Intelligence
-Users receive:
-- Current available spots (from barrier sensor)
-- Estimated queue wait time (from geofenced movement analysis)
-- Probability of securing spot given current distance and time (ML model trained on historical patterns)
-- Demand forecast based on time of day, academic calendar, historical turnover rates
-
-#### Failure Handling
-- **Local cache**: App stores recent predictions for offline functionality
-- **Physical sensor redundancy**: Barrier data serves as ground truth when telemetry is sparse
-- **Historical fallback**: System defaults to time-based averages when real-time data is insufficient
-- **Network resilience**: Last known state displayed with staleness indicator
-
-### Technical Architecture
-
-```
-Toll Barrier → Spot Counter → Central Database
-                                    ↓
-User Devices → GPS/Accel → Geofence Filter → Queue Detector → ML Models → Predictions
-                                    ↓
-                              Historical Store
+```mermaid
+graph TD
+    A[User starts trip to SD] --> B[GPS tracking begins]
+    B --> C{Approaching parking?}
+    C -->|Yes| D[Show prediction:<br/>- Available spots<br/>- Queue estimate<br/>- Success probability<br/>- Estimated wait time]
+    D --> E{User decision}
+    E -->|Still going| F[Update demand forecast]
+    E -->|Looking elsewhere| G[Remove from queue count]
+    F --> H[User arrives at location]
+    G --> H
+    H --> I{Stationary + in geofence?}
+    I -->|Yes| J[Add to queue count]
+    I -->|No| K[Continue monitoring]
+    J --> L[Push notification:<br/>Did you get a spot?]
+    K --> L
+    L --> M[Feedback to model]
+    M --> N[Update predictions for other users]
 ```
 
-### Value Proposition
+### Prediction Model
 
-**Current state**: Arrive early, hope for the best, no information, waste time in queue  
-**With system**: Know before you arrive, data-driven decisions, reduced uncertainty
+- **Type**: Time series forecasting on historical arrival/departure patterns
+- **Features**: Time of day, day of week, current occupancy, queue length, weather, academic calendar
+- **Labels**: User feedback (got spot / didn't get spot) + barrier count validation
 
-### Deployment Strategy
 
-**Phase 1 (MVP)**: Barrier sensor integration + manual check-in for data bootstrapping  
-**Phase 2**: Passive detection layer once baseline established  
-**Phase 3**: Predictive models after sufficient training data (est. 4-6 weeks)
+### Failure Handling
+
+- Sparse data (low adoption): Predictions include confidence intervals and error margins
+- Network loss: Cached predictions with staleness timestamp
+- GPS drift: Geofence boundaries have tolerance buffer
+- Model uncertainty: Falls back to historical averages
+
+### Privacy Model
+
+- No persistent user IDs
+- Data collected only during active trips
+- Geolocation discarded after queue inference
+- Aggregated patterns stored, not individual trajectories
+
 
