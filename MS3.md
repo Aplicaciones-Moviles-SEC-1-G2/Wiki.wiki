@@ -212,3 +212,56 @@ The system addresses root causes:
 * Better parking utilization
 
 * Faster decision making
+
+
+## Solution Description Predictive Parking Management System
+
+### Core Mechanism
+
+A mobile application that combines **physical sensor data** from the SD building's toll barrier with **anonymous, trip-based user telemetry** (GPS + accelerometer) to provide real-time availability predictions and queue estimates.
+
+### How It Works
+
+#### Data Collection
+- **Toll barrier sensors**: Track entry/exit events to maintain accurate spot count
+- **User devices**: Collect GPS/accelerometer data only during active trips to university (geofenced area)
+- **Data pipeline**: Anonymous telemetry uploaded to central system, no persistent user identification
+
+#### Queue Detection
+- **Geofenced monitoring**: When users enter defined perimeter around parking entrance, movement patterns (speed, clustering, stop-start behavior) infer queue presence and length
+- **No manual reporting**: Purely passive detection based on aggregate movement signatures
+
+#### Predictive Intelligence
+Users receive:
+- Current available spots (from barrier sensor)
+- Estimated queue wait time (from geofenced movement analysis)
+- Probability of securing spot given current distance and time (ML model trained on historical patterns)
+- Demand forecast based on time of day, academic calendar, historical turnover rates
+
+#### Failure Handling
+- **Local cache**: App stores recent predictions for offline functionality
+- **Physical sensor redundancy**: Barrier data serves as ground truth when telemetry is sparse
+- **Historical fallback**: System defaults to time-based averages when real-time data is insufficient
+- **Network resilience**: Last known state displayed with staleness indicator
+
+### Technical Architecture
+
+```
+Toll Barrier → Spot Counter → Central Database
+                                    ↓
+User Devices → GPS/Accel → Geofence Filter → Queue Detector → ML Models → Predictions
+                                    ↓
+                              Historical Store
+```
+
+### Value Proposition
+
+**Current state**: Arrive early, hope for the best, no information, waste time in queue  
+**With system**: Know before you arrive, data-driven decisions, reduced uncertainty
+
+### Deployment Strategy
+
+**Phase 1 (MVP)**: Barrier sensor integration + manual check-in for data bootstrapping  
+**Phase 2**: Passive detection layer once baseline established  
+**Phase 3**: Predictive models after sufficient training data (est. 4-6 weeks)
+
