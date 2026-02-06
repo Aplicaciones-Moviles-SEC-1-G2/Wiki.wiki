@@ -182,19 +182,25 @@ Each idea was evaluated based on:
    - [Persona 3](#persona-3)
 5. Solution Description
 ## Solution Description: Predictive Parking Management System
+
 ### General Description
-The Predictive Parking Management System eliminates the guesswork from university parking by providing real-time availability forecasts before drivers leave home. By combining toll barrier sensors with anonymous, trip-based telemetry from user devices, the system delivers actionable intelligence: current spot availability, estimated queue times, and probability of securing parking based on time of arrival. Users make informed decisions—whether to leave now, wait 20 minutes, or choose an alternative lot—rather than gambling on availability and wasting time in unpredictable queues. The system operates passively during active trips, requires no manual reporting, and preserves privacy through anonymous data aggregation. Unlike static signage or manual check systems, this solution learns from behavioral patterns and adapts predictions in real-time as demand shifts, transforming parking from a frustrating lottery into a predictable, data-driven experience.
+
+The Predictive Parking Management System eliminates the guesswork from university parking by providing real-time availability forecasts before drivers leave home. By combining toll barrier sensors, university ID access controls, and license plate recognition with anonymous trip-based telemetry from user devices, the system delivers actionable intelligence: current spot availability, estimated queue times, and probability of securing parking based on time of arrival. Users make informed decisions—whether to leave now, wait 20 minutes, or choose an alternative lot—rather than gambling on availability and wasting time in unpredictable queues. The system operates passively during active trips, requires no manual reporting, and preserves privacy through anonymous data aggregation. Unlike static signage or manual check systems, this solution learns from behavioral patterns and adapts predictions in real-time as demand shifts, transforming parking from a frustrating lottery into a predictable, data-driven experience.
+
 ### Core Mechanism
 
-Mobile app combining **toll barrier entry/exit counter** with **anonymous trip-based GPS/accelerometer data** to predict parking availability and queue times.
+Mobile app combining **university ID access controls**, **license plate recognition**, and **toll barrier counters** with **anonymous trip-based GPS/accelerometer data** to predict parking availability, queue times, and enable frictionless payment.
 
 ### Data Sources
 
-1. **Barrier counter**: Tracks entries/exits → real-time spot availability
-2. **Active trips**: Users who started trip to SD building = demand tracking
-3. **Queue detection**: Users with intent + at parking location + stationary (low accelerometer activity) = actual queue
-4. **Trip telemetry**: GPS distance, movement patterns, arrival times (collected only during active trips)
-5. **User intent signals**: "Still going" / "Looking elsewhere" buttons → real-time demand adjustment
+1. **University ID access system**: Authenticates entry/exit, tracks spot availability, enables identity-based features
+2. **License plate reader**: Validates vehicle access, calculates availability, enables automatic payment for non-ID users
+3. **Barrier counter**: Redundant availability tracking (validates ID/LPR data)
+4. **Active trips**: Users who started trip to SD building = demand tracking
+5. **Queue detection**: Users with intent + at parking location + stationary (low accelerometer activity) = actual queue
+6. **Trip telemetry**: GPS distance, movement patterns, arrival times (collected only during active trips)
+7. **User intent signals**: "Still going" / "Looking elsewhere" buttons → real-time demand adjustment
+8. **QR code scans**: Location markers for parking spot memory
 
 ### System Flow
 
@@ -215,18 +221,34 @@ graph TD
     K --> M{Stationary + in geofence?}
     M -->|Yes| N[Add to queue count]
     M -->|No| O[Continue monitoring]
-    N --> P[Push notification:<br/>Did you get a spot?]
+    N --> P[University ID/LPR validates entry<br/>Automatic payment processed]
     O --> P
-    P --> Q[Feedback to model]
-    Q --> R[Update predictions for other users]
-    L --> R
+    P --> Q[User scans QR code to save spot location]
+    Q --> R[Push notification:<br/>Did you get a spot?]
+    R --> S[Feedback to model]
+    S --> T[Update predictions for other users]
+    L --> T
 ```
+
+### Smart Features
+
+**Frictionless Access & Payment**
+- **University ID integration**: Students use institutional ID for barrier access—system automatically debits parking tariff from in-app wallet balance
+- **License plate recognition**: Alternative access method for users without ID cards—automatic payment processing and vehicle validation
+- **In-app wallet**: Pre-loaded balance enables seamless exit without manual payment interactions
+
+**Enhanced User Experience**
+- **QR code parking markers**: Each spot displays scannable code—users record location in app for easy vehicle retrieval
+- **Spot finder**: Navigate back to parked vehicle using saved QR location data
+
+**Data Triangulation**
+- Cross-validation between university ID logs, license plate detections, and barrier counts ensures accurate availability calculations and reduces sensor failure impact
 
 ### Prediction Model
 
 - **Type**: Time series forecasting on historical arrival/departure patterns
-- **Features**: Time of day, day of week, current occupancy, queue length, weather, academic calendar
-- **Labels**: User feedback (got spot / didn't get spot) + barrier count validation
+- **Features**: Time of day, day of week, current occupancy, queue length, weather, academic calendar, university ID entry/exit logs
+- **Labels**: User feedback (got spot / didn't get spot) + university ID/LPR validation + barrier count confirmation
 
 ### Failure Handling
 
@@ -234,12 +256,13 @@ graph TD
 - Network loss: Cached predictions with staleness timestamp
 - GPS drift: Geofence boundaries have tolerance buffer
 - Model uncertainty: Falls back to historical averages
+- Sensor redundancy: University ID, LPR, and barrier counter provide overlapping availability data
 
 ### Privacy Model
 
-- No persistent user IDs
+- No persistent user IDs in telemetry data
 - Data collected only during active trips
 - Geolocation discarded after queue inference
 - Aggregated patterns stored, not individual trajectories
-
-
+- University ID and license plate data handled per institutional data policies (separate from anonymous telemetry system)
+- Payment records follow standard financial data retention requirements
