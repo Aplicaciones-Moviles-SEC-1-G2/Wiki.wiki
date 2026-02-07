@@ -310,6 +310,8 @@ Each idea was evaluated based on:
 <img width="938" height="846" alt="image" src="https://github.com/user-attachments/assets/8aab6c85-4e4a-4a3e-bd93-16373c510bb3" />
 
 ## 3.5 Empathy Map 5
+![Empathy map](https://github.com/user-attachments/assets/5313d9fa-504e-46fc-aff4-704f880aa2e6)
+
 
 # Point 4. User Personas
 ## 4.1 User Persona 1
