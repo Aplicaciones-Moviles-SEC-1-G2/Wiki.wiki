@@ -1,5 +1,4 @@
 # Index
-# Index
 - [Point 1 – Brainstorming Process](#point-1--brainstorming-process)
   - [1. Objective of the Brainstorming Phase](#1-objective-of-the-brainstorming-phase)
   - [2. Empathize Phase – Information Gathering](#2-empathize-phase--information-gathering)
