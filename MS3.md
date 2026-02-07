@@ -265,8 +265,14 @@ Each idea was evaluated based on:
 <img width="911" height="721" alt="image" src="https://github.com/user-attachments/assets/3f5e82a1-a0bc-4468-8960-b79cfff9c36e" />
 
    - [Empathy Map 2](#empathy-map-2)
+<img width="1600" height="1361" alt="image" src="https://github.com/user-attachments/assets/baabbb7c-f50d-44db-a0c4-9906bfb36228" />
+
    - [Empathy Map 3](#empathy-map-3)
+<img width="1130" height="923" alt="image" src="https://github.com/user-attachments/assets/4896c228-47d2-4184-a57b-a18f9f1aa37a" />
+
    - [Empathy Map 4](#empathy-map-4)
+<img width="938" height="846" alt="image" src="https://github.com/user-attachments/assets/8aab6c85-4e4a-4a3e-bd93-16373c510bb3" />
+
    - [Empathy Map 5](#empathy-map-5)
 # Point 4. User Personas
    - [Persona 1](#persona-1)
