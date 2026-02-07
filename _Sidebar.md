@@ -13,11 +13,11 @@
 ---
 ### [[Micro Sprint 3|MS3]]
 **Deliverables**
-* [[Brainstorming Process & Evidence|MS3#brainstorming-process--evidence]]
-* [[Decision Process|MS3#decision-process]]
-* [[Empathy Maps|MS3#empathy-maps]]
-* [[User Personas|MS3#user-personas]]
-* [[Solution Description|MS3#solution-description]]
+* [[Brainstorming Process & Evidence|MS3#point-1--brainstorming-process]]
+* [[Decision Process|MS3#point-2-decision-process]]
+* [[Empathy Maps|MS3#point-3-empathy-maps]]
+* [[User Personas|MS3#point-4-user-personas]]
+* [[Solution Description|MS3#point-5-solution-description]]
 ---
 ### 🔮 Future Sprints
 * [[Micro Sprint 4]] _(Coming soon)_
