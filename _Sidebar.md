@@ -12,6 +12,7 @@
 * [[Video of the solution prototype|MS2#video-of-the-solution-prototype]]
 ---
 ### [[Micro Sprint 3|MS3]]
+* [[Index|MS3#index]]
 **Deliverables**
 * [[Brainstorming Process & Evidence|MS3#point-1--brainstorming-process]]
 * [[Decision Process|MS3#point-2-decision-process]]
