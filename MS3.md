@@ -271,6 +271,7 @@ Each idea was evaluated based on:
 # Point 4. User Personas
    - [Persona 1](#persona-1)
 <img width="1521" height="1636" alt="Persona Profesor drawio" src="https://github.com/user-attachments/assets/c087a569-e732-45ae-9dd6-3d6b429163bb" />
+
    - [Persona 2](#persona-2)
    - [Persona 3](#persona-3)
 # Point  5. Solution Description
