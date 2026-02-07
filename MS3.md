@@ -20,6 +20,8 @@
   - [3.3 Empathy Map 3](#33-empathy-map-3)
   - [3.4 Empathy Map 4](#34-empathy-map-4)
   - [3.5 Empathy Map 5](#35-empathy-map-5)
+  - [3.6 Empathy Map 6](#36-empathy-map-6)
+
 - [Point 4. User Personas](#point-4-user-personas)
   - [4.1 User Persona 1](#41-user-persona-1)
   - [4.2 User Persona 2](#42-user-persona-2)
@@ -298,30 +300,34 @@ Each idea was evaluated based on:
 
 # Point 3. Empathy Maps
 ## 3.1 Empathy Map 1
-<img width="911" height="721" alt="image" src="https://github.com/user-attachments/assets/3f5e82a1-a0bc-4468-8960-b79cfff9c36e" />
+<img  alt="image" src="https://github.com/user-attachments/assets/3f5e82a1-a0bc-4468-8960-b79cfff9c36e" />
 
 ## 3.2 Empathy Map 2
-<img width="1600" height="1361" alt="image" src="https://github.com/user-attachments/assets/baabbb7c-f50d-44db-a0c4-9906bfb36228" />
+<img  height="1361" alt="image" src="https://github.com/user-attachments/assets/baabbb7c-f50d-44db-a0c4-9906bfb36228" />
 
 ## 3.3 Empathy Map 3
-<img width="1130" height="923" alt="image" src="https://github.com/user-attachments/assets/4896c228-47d2-4184-a57b-a18f9f1aa37a" />
+<img  alt="image" src="https://github.com/user-attachments/assets/4896c228-47d2-4184-a57b-a18f9f1aa37a" />
 
 ## 3.4 Empathy Map 4
-<img width="938" height="846" alt="image" src="https://github.com/user-attachments/assets/8aab6c85-4e4a-4a3e-bd93-16373c510bb3" />
+<img  alt="image" src="https://github.com/user-attachments/assets/8aab6c85-4e4a-4a3e-bd93-16373c510bb3" />
 
 ## 3.5 Empathy Map 5
 ![Empathy map](https://github.com/user-attachments/assets/5313d9fa-504e-46fc-aff4-704f880aa2e6)
 
+## 3.6 Empathy Map 6
+<img  alt="Captura de pantalla 2026-02-06 a la(s) 9 40 33 p m" src="https://github.com/user-attachments/assets/0c645d6e-b878-421e-99c5-d8c53c999893" />
+
+
 
 # Point 4. User Personas
 ## 4.1 User Persona 1
-<img width="1521" height="1636" alt="Persona Profesor drawio" src="https://github.com/user-attachments/assets/c087a569-e732-45ae-9dd6-3d6b429163bb" />
+<img alt="Persona Profesor drawio" src="https://github.com/user-attachments/assets/c087a569-e732-45ae-9dd6-3d6b429163bb" />
 
 ## 4.2 User Persona 2
-<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/0620c5a0-3b01-4ac2-af52-689c114f0709" />
+<img alt="image" src="https://github.com/user-attachments/assets/0620c5a0-3b01-4ac2-af52-689c114f0709" />
 
 ## 4.3 User Persona 3
-<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/5fc15e83-0a19-4098-b474-1f99955584ca" />
+<img  src="https://github.com/user-attachments/assets/5fc15e83-0a19-4098-b474-1f99955584ca" />
 
 
 # Point 5. Solution Description
