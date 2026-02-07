@@ -324,7 +324,7 @@ Each idea was evaluated based on:
 <img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/5fc15e83-0a19-4098-b474-1f99955584ca" />
 
 
-# Point  5. Solution Description
+# Point 5. Solution Description
 ## Solution Description: Predictive Parking Management System
 
 ### General Description
