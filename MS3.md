@@ -263,6 +263,7 @@ Each idea was evaluated based on:
 # Point 3. Empathy Maps
    - [Empathy Map 1](#empathy-map-1)
 <img width="911" height="721" alt="image" src="https://github.com/user-attachments/assets/3f5e82a1-a0bc-4468-8960-b79cfff9c36e" />
+
    - [Empathy Map 2](#empathy-map-2)
    - [Empathy Map 3](#empathy-map-3)
    - [Empathy Map 4](#empathy-map-4)
