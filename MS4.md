@@ -43,6 +43,15 @@ The diagram must meet the minimum number of items according to the group size:
 | 5 people        | 10                |
 | 6 people        | 12                |
 
+
+| Scenario | Persona / Focus | Problem | Alternatives | Solution |
+|-----------|----------------|----------|--------------|-----------|
+| 1. The Predictive Professional | Javier (Student with tight schedule) | Needs to know if a parking spot will be available at 2:00 PM after an external meeting to avoid being late to class. | Cuts meetings short to arrive early “just in case” or calls security to ask about the queue status. | Predictive occupancy tool using historical data to forecast availability for specific future time slots. |
+| 2. The Real-Time Commuter | Students (Daily drivers) | Drivers arrive at the SD entrance and find it full, causing bottlenecks and preventing timely access to alternative lots. | Check informal WhatsApp groups or rely on Waze traffic colors to estimate congestion. | Live status dashboard with real-time spot counter and “Full” push notifications before reaching the congestion zone. |
+| 3. The Flow Optimizer | Security / Operations | Manual verification of IDs and permits at the gate creates entry bottlenecks and spills traffic into public roads. | Guards manually check stickers or digital IDs, resulting in stop-and-go entry flow. | Automated access system using License Plate Recognition (LPR) or high-speed QR scanning for seamless entry. |
+| 4. The Rerouting Strategy | Urban Mobility / City Impact | No organized redirection when SD lot is full, increasing congestion in nearby streets. | Drivers circle blocks repeatedly or park illegally, risking fines or towing. | “Overflow Integration” feature suggesting nearby partner lots with pre-negotiated university rates. |
+
+
 <!-- 
 - Follow the conventions seen in class/book.
 - Insert the image with alt text and, if possible, include a link to the source file (draw.io, Lucidchart, etc.).
