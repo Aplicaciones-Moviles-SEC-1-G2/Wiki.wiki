@@ -11,25 +11,9 @@ A mobile application that shows real-time parking availability on campus, recomm
 ---
 
 ## 2. Personas
-We must include **one additional persona** of **analytics type** (different from an end user).  
-The persona must follow the guidelines specified in Chapter 3 of the book.
-
 ### 2.1 New Analytics Persona
-<!-- 
-Include: name, role, demographics, goals, frustrations, 
-behaviors related to data/analytics, and a representative photo (optional but recommended). 
-Use the same persona format you have used in previous deliverables.
--->
+![Analytics Persona drawio](https://github.com/user-attachments/assets/8f55c246-4791-4b5d-9403-d72165e319c2)
 
-**Name:**  
-**Age:**  
-**Occupation:**  
-**Analytical Profile:** (e.g., “Needs to visualize usage trends to make business decisions”)  
-**Goals:**  
-**Frustrations:**  
-**Tools they use:**  
-
-<!-- If you have other personas from the previous sprint, you can briefly list them or link to them. -->
 
 ---
 
