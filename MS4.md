@@ -64,38 +64,31 @@ The diagram must meet the minimum number of items according to the group size:
 ---
 
 ## 5. Business Questions
-Deliver **10 business questions** distributed as follows:
 
-| Type | Required Quantity | # Question |
-|------|-------------------|------------|
-| 1    | 1                 | 1          |
-| 2    | 4                 | 4          |
-| 3    | 3                 | 3          |
-| 4    | 1                 | 1          |
-| 5    | 1                 | 1          |
-| **Total** | **10**        |            |
+### Type 1 - App's Telemetry (1 question)
+1. **Q1:** What is the average retrieval time for available spots data from the sensor layer to the prediction engine, and does it exceed our 1.5-second threshold during peak hours?
 
-<!-- 
-- Write each question clearly and specifically.
-- Explicitly indicate the type (1 to 5) according to the course classification.
-- Prepare these questions so they can later be mapped in the VD Map.
--->
+### Type 2 - Direct User Experience Improvement (4 questions)
+2. **Q2:** Based on current occupancy rates and historical patterns, what is the probability that a user departing now will secure a parking spot within 10 minutes of arrival at SD building?
 
-| #   | Type | Business Question                                                                     |
-|-----|------|---------------------------------------------------------------------------------------|
-| 1   | 1    | <!-- What is the overall user behavior in the last week? -->                          |
-| 2   | 2    | <!-- Which app features generate the highest retention? -->                           |
-| 3   | 2    | <!-- ... -->                                                                          |
-| 4   | 2    | <!-- ... -->                                                                          |
-| 5   | 2    | <!-- ... -->                                                                          |
-| 6   | 3    | <!-- ... -->                                                                          |
-| 7   | 3    | <!-- ... -->                                                                          |
-| 8   | 3    | <!-- ... -->                                                                          |
-| 9   | 4    | <!-- How does time spent in the app correlate with in-app purchases? -->             |
-| 10  | 5    | <!-- What impact would a change in the interface have on user satisfaction? -->      |
+3. **Q3:** For users who frequently arrive between 7:00-9:00 AM, what is the optimal departure time window that maximizes their likelihood of finding available parking without excessive waiting?
 
-<!-- *Note: Adjust the questions according to your problem and solution.* -->
+4. **Q4:** When the predicted queue time exceeds 15 minutes, at what threshold of predicted failure probability should the system recommend users to desist from attempting SD building parking lot?
 
+5. **Q5:** When queue length or predicted waiting time changes drastically (increases by >50% within 5 minutes) for users already in active trips, at what distance threshold from SD building should the system notify them to desist?
+
+### Type 3 - Features Analysis (3 questions)
+6. **Q6:** What percentage of users check parking availability predictions but do not actively use the trip-based telemetry feature, and would removing the passive tracking requirement increase adoption rates?
+
+7. **Q7:** Among users who receive "high congestion" warnings for SD building parking lot, what proportion desist from their trip versus proceeding anyway, and what is their actual success rate in securing parking compared to the prediction?
+
+8. **Q8:** Which UI elements in the prediction dashboard (current availability, queue estimate, probability forecast, desist recommendations) receive the least engagement, indicating candidates for redesign or removal?
+
+### Type 4 - Benefits from Data (1 question)
+9. **Q9:** What are the peak demand patterns and capacity utilization rates across all university parking facilities that could be monetized by selling anonymized parking behavior insights to urban planning consultants or smart city infrastructure companies?
+
+### Type* - Multiple Types (1 question)
+10. **Q10:** What percentage of users who receive accurate "desist" notifications (when predicted availability falls below 20%) actually follow the recommendation versus ignoring it, and could gamifying compliance (rewards points, fee discounts) both improve prediction model accuracy through better feedback loops and generate revenue through partnership with campus merchants?
 ---
 
 ## 6. VD Map (Value Discovery Map)
