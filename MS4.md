@@ -112,3 +112,4 @@ The data sources must be **obtainable through the designed solution** or be **pu
 ![VD Map - Brief Description](path/to/your/vd-map.png "Value Discovery Map")
 
 ---
+![index](https://github.com/user-attachments/assets/1efda14f-da26-427a-982e-995ab10d29da)
