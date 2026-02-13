@@ -21,5 +21,13 @@
 * [[User Personas|MS3#point-4-user-personas]]
 * [[Solution Description|MS3#point-5-solution-description]]
 ---
-### 🔮 Future Sprints
-* [[Micro Sprint 4]] _(Coming soon)_
+### [[Micro Sprint 4|MS4]]
+* [[Index|MS4#index]]
+
+**Deliverables**
+* [[Problem Description and Proposed Solution|MS4#1-problem-description-and-proposed-solution]]
+* [[Personas|MS4#2-personas]]
+* [[PAS Diagram|MS4#3-pas-diagram-problems--alternatives--solutions]]
+* [[Context Canvas|MS4#4-context-canvas]]
+* [[Business Questions|MS4#5-business-questions]]
+* [[VD Map (Value Discovery Map)|MS4#6-vd-map-value-discovery-map]]
