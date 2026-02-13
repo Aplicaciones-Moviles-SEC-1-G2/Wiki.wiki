@@ -109,8 +109,6 @@ Deliver **10 business questions** distributed as follows:
 
 ---
 
-**Methodology:** The diagram follows the VD map approach with four component types flowing left-to-right:
-
 1. **Databases (Cylinders)** - 8 consolidated data sources including Sensor Logs, Trips, Users, Historical Patterns, Prediction Model, Config, Feedback, and External Partners. Dotted cylinders represent future/external sources not yet implemented.
 
 2. **Aggregation Nodes (Circles)** - Processing logic that transforms raw data through calculations, filtering, ML models, and statistical operations (e.g., "ML probability 10-min forecast", "Avg retrieval time vs 1.5s threshold").
