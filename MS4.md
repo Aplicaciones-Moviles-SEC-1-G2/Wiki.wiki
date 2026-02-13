@@ -63,15 +63,10 @@ The diagram must meet the minimum number of items according to the group size:
 ---
 
 ## 4. Context Canvas
-The context canvas must reflect the selected problem, with all the required blocks (user, environment, infrastructure, etc.) as covered in class.
 
-<!-- 
-- Use the standard Context Canvas format.
-- Include a clear and legible image.
-- You can attach the editable file in the wiki or leave it in the repository.
--->
+<img  alt="Context Canvas drawio" src="https://github.com/user-attachments/assets/523d4b4e-287c-4068-9bb9-df9bcb1cc998" />
 
-![Context Canvas - Brief Description](path/to/your/context-canvas.png "Context Canvas")
+
 
 ---
 
