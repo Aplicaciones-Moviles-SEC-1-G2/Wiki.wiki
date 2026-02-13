@@ -1,4 +1,18 @@
-# MS4 – Team 12
+# Index
+- [1. Problem Description and Proposed Solution](#1-problem-description-and-proposed-solution)
+  - [1.1 Selected Problem](#11-selected-problem)
+  - [1.2 Proposed Solution](#12-proposed-solution)
+- [2. Personas](#2-personas)
+  - [2.1 New Analytics Persona](#21-new-analytics-persona)
+- [3. PAS Diagram (Problems – Alternatives – Solutions)](#3-pas-diagram-problems--alternatives--solutions)
+- [4. Context Canvas](#4-context-canvas)
+- [5. Business Questions](#5-business-questions)
+  - [Type 1 - App's Telemetry (1 question)](#type-1---apps-telemetry-1-question)
+  - [Type 2 - Direct User Experience Improvement (4 questions)](#type-2---direct-user-experience-improvement-4-questions)
+  - [Type 3 - Features Analysis (3 questions)](#type-3---features-analysis-3-questions)
+  - [Type 4 - Benefits from Data (1 question)](#type-4---benefits-from-data-1-question)
+  - [Type* - Multiple Types (1 question)](#type---multiple-types-1-question)
+- [6. VD Map (Value Discovery Map)](#6-vd-map-value-discovery-map)
 
 
 ## 1. Problem Description and Proposed Solution
