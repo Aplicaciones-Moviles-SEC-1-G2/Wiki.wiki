@@ -34,6 +34,15 @@ The diagram must meet the minimum number of items according to the group size:
 | 2. The Real-Time Commuter | Students (Daily drivers) | Drivers arrive at the SD entrance and find it full, causing bottlenecks and preventing timely access to alternative lots. | Check informal WhatsApp groups or rely on Waze traffic colors to estimate congestion. | Live status dashboard with real-time spot counter and “Full” push notifications before reaching the congestion zone. |
 | 3. The Flow Optimizer | Security / Operations | Manual verification of IDs and permits at the gate creates entry bottlenecks and spills traffic into public roads. | Guards manually check stickers or digital IDs, resulting in stop-and-go entry flow. | Automated access system using License Plate Recognition (LPR) or high-speed QR scanning for seamless entry. |
 | 4. The Rerouting Strategy | Urban Mobility / City Impact | No organized redirection when SD lot is full, increasing congestion in nearby streets. | Drivers circle blocks repeatedly or park illegally, risking fines or towing. | “Overflow Integration” feature suggesting nearby partner lots with pre-negotiated university rates. |
+| 5. The Reservation Seeker | Laura (Student during exam week) | Needs to guarantee a parking spot during high-demand hours like midterms or finals. | Arrives extremely early or risks not finding parking at all. | Smart reservation system allowing students to book specific spots within a defined time window. |
+| 6. The Spot Hunter | New Students / Visitors | Visitors are unfamiliar with the parking layout and waste time locating open spaces. | Follow other cars hoping they leave or drive randomly through floors. | Interactive parking map guiding users to specific available spots in real time. |
+| 7. The Exit Efficiency Manager | Administration / Finance | Long exit queues caused by manual payment verification slow down vehicle flow. | Staff manually verify tickets or implement physical payment booths. | Automatic billing through License Plate Recognition with digital payment integration. |
+| 8. The Data-Driven Planner | University Administration | Lack of historical data on parking usage prevents strategic infrastructure planning. | Manual counting or periodic physical audits of parking lots. | Analytics dashboard with occupancy trends, peak-hour heatmaps, and predictive demand reports. |
+| 9. The Sustainability Advocate | Sustainability Office | Excess vehicle circulation increases emissions and contradicts sustainability goals. | Promote carpooling without accurate parking usage data. | Real-time spot guidance reducing internal circulation and supporting eco-efficiency metrics. |
+| 10. The Queue Analyzer | Daily Drivers | Drivers cannot estimate how long they will wait before entering the parking lot. | Call friends inside campus or guess based on visible traffic. | Real-time queue length visualization with estimated waiting time indicators. |
+| 11. The Security Controller | Campus Security | No precise vehicle entry/exit logs in case of incidents or investigations. | Review manual logs or camera footage after incidents occur. | Centralized digital log system with automated plate tracking and searchable history. |
+| 12. The Peak-Hour Strategist | Commuting Students | Students are unaware of the least congested times to arrive on campus. | Trial-and-error arrival times based on past experiences. | Predictive congestion analytics suggesting optimal arrival windows based on historical patterns. |
+
 
 
 <!-- 
@@ -42,7 +51,7 @@ The diagram must meet the minimum number of items according to the group size:
 - Ensure the image is sharp (not pixelated).
 -->
 
-![PAS Diagram - Brief Description](path/to/your/image.png "PAS Diagram")
+
 
 ---
 
