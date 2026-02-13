@@ -8,6 +8,7 @@ Students and teachers who drive to campus often have difficulty finding availabl
 
 ### 1.2 Proposed Solution
 A mobile application that shows real-time parking availability on campus, recommends the closest available parking areas, and helps users navigate to them so they can park faster and plan their arrival more efficiently.
+
 ---
 
 ## 2. Personas
