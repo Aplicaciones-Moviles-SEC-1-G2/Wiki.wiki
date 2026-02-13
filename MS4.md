@@ -99,17 +99,29 @@ Deliver **10 business questions** distributed as follows:
 ---
 
 ## 6. VD Map (Value Discovery Map)
-The map must **explicitly show the 10 business questions** defined above and the data sources needed to answer them.  
-The data sources must be **obtainable through the designed solution** or be **publicly accessible**.
 
-<!-- 
-- Use the standard VD Map notation (boxes, arrows, relationships).
-- Ensure each question is visible within the map.
-- Insert a high-resolution image.
-- You may include a brief explanation below the image.
--->
+![index](https://github.com/user-attachments/assets/1efda14f-da26-427a-982e-995ab10d29da)
+## Visualization-Data Map: Predictive Parking Management System
 
-![VD Map - Brief Description](path/to/your/vd-map.png "Value Discovery Map")
+**Business Objective:** This VD map defines the data architecture required to transform university parking from a frustrating uncertainty into a predictable, data-driven experience. By systematically mapping how each business question is answered—from real-time availability predictions to revenue generation opportunities—the diagram ensures technical implementation aligns with strategic goals: reducing user stress, optimizing facility utilization, and creating monetizable insights.
+
+**Business Importance:** The VD map serves as a blueprint for prioritizing development resources and measuring ROI across four strategic dimensions: (1) operational excellence through telemetry monitoring, (2) user retention through predictive notifications, (3) product optimization through feature analytics, and (4) revenue diversification through data partnerships. By consolidating 8 databases to serve 10 distinct business needs, the architecture demonstrates cost-efficient data reuse while maintaining the flexibility to answer evolving stakeholder questions without rebuilding infrastructure.
 
 ---
-![index](https://github.com/user-attachments/assets/1efda14f-da26-427a-982e-995ab10d29da)
+
+**Methodology:** The diagram follows the VD map approach with four component types flowing left-to-right:
+
+1. **Databases (Cylinders)** - 8 consolidated data sources including Sensor Logs, Trips, Users, Historical Patterns, Prediction Model, Config, Feedback, and External Partners. Dotted cylinders represent future/external sources not yet implemented.
+
+2. **Aggregation Nodes (Circles)** - Processing logic that transforms raw data through calculations, filtering, ML models, and statistical operations (e.g., "ML probability 10-min forecast", "Avg retrieval time vs 1.5s threshold").
+
+3. **Visualizations (Rectangles)** - Output formats presenting processed data to stakeholders: dashboards, charts, push notifications, in-app banners, and BI reports.
+
+4. **Questions (Colored Ovals)** - Business objectives answered by the visualizations, color-coded by type:
+   - Orange (Type 1): System telemetry
+   - Blue (Type 2): Direct user experience improvements  
+   - Green (Type 3): Feature analysis for product decisions
+   - Brown (Type 4): Data monetization opportunities
+   - Purple (Type*): Multi-purpose hybrid questions
+
+**Key Insight:** The architecture demonstrates efficient data reuse—shared databases feed multiple processing pipelines, enabling diverse business intelligence from consolidated data sources while maintaining separation of concerns between operational, analytical, and external data systems.
