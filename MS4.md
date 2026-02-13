@@ -119,17 +119,3 @@ The data sources must be **obtainable through the designed solution** or be **pu
 ![VD Map - Brief Description](path/to/your/vd-map.png "Value Discovery Map")
 
 ---
-
-## Format and Quality
-According to the course guidelines, the report must meet the following:
-
-- [ ] **Clear images**: nothing pixelated or illegible.
-- [ ] **Organization**: consistent format (headings, tables, image styles) across all sections.
-- [ ] **Implementation**: follow the criteria learned in class, labs, and the book.
-
-*Check that there are no edits after the deadline (GMT-5) and that the repository link is correctly uploaded to BrightSpace.*
-
----
-
-**Last edit of this page:** <!-- Date and time in GMT-5 -->  
-**Team members:** <!-- Names and IDs -->
