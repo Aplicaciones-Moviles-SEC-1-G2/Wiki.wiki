@@ -5,7 +5,7 @@ Welcome to our project wiki. Here you will find all documentation, design proces
 ---
 ## 👥 Team Members
 * Juan Esteban Jimenez Benavides
-* Juan Esteban Quiroga Roncancio
+* Juan David Roncancio Camacho
 * Santiago Gomez
 * Lex Marcus Betancourt Estupiñan 
 * Mateo Rincon
