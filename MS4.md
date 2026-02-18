@@ -83,27 +83,39 @@ The diagram must meet the minimum number of items according to the group size:
 ### Type 1 - App's Telemetry (1 question)
 1. **Q1:** What is the average retrieval time for available spots data from the sensor layer to the prediction engine, and does it exceed our 1.5-second threshold during peak hours?
 
+2. **Q2:** Which are the features or specific screens were the app can get crashed, and what is triggering that crash?
+
 ### Type 2 - Direct User Experience Improvement (4 questions)
-2. **Q2:** Based on current occupancy rates and historical patterns, what is the probability that a user departing now will secure a parking spot within 10 minutes of arrival at SD building?
+3. **Q3:** Based on current occupancy rates and historical patterns, what is the probability that a user departing now will secure a parking spot within 10 minutes of arrival at SD building?
 
-3. **Q3:** For users who frequently arrive between 7:00-9:00 AM, what is the optimal departure time window that maximizes their likelihood of finding available parking without excessive waiting?
+4. **Q4:** For users who frequently arrive between 7:00-9:00 AM, what is the optimal departure time window that maximizes their likelihood of finding available parking without excessive waiting?
 
-4. **Q4:** When the predicted queue time exceeds 15 minutes, at what threshold of predicted failure probability should the system recommend users to desist from attempting SD building parking lot?
+5. **Q5:** When the predicted queue time exceeds 15 minutes, at what threshold of predicted failure probability should the system recommend users to desist from attempting SD building parking lot?
 
-5. **Q5:** When queue length or predicted waiting time changes drastically (increases by >50% within 5 minutes) for users already in active trips, at what distance threshold from SD building should the system notify them to desist?
+6. **Q6:** When queue length or predicted waiting time changes drastically (increases by >50% within 5 minutes) for users already in active trips, at what distance threshold from SD building should the system notify them to desist?
 
 ### Type 3 - Features Analysis (3 questions)
-6. **Q6:** What percentage of users check parking availability predictions but do not actively use the trip-based telemetry feature, and would removing the passive tracking requirement increase adoption rates?
+7. **Q7:** What percentage of users check parking availability predictions but do not actively use the trip-based telemetry feature, and would removing the passive tracking requirement increase adoption rates?
 
-7. **Q7:** Among users who receive "high congestion" warnings for SD building parking lot, what proportion desist from their trip versus proceeding anyway, and what is their actual success rate in securing parking compared to the prediction?
+8. **Q8:** Among users who receive "high congestion" warnings for SD building parking lot, what proportion desist from their trip versus proceeding anyway, and what is their actual success rate in securing parking compared to the prediction?
 
-8. **Q8:** Which UI elements in the prediction dashboard (current availability, queue estimate, probability forecast, desist recommendations) receive the least engagement, indicating candidates for redesign or removal?
+9. **Q9:** Which UI elements in the prediction dashboard (current availability, queue estimate, probability forecast, desist recommendations) receive the least engagement, indicating candidates for redesign or removal?
+
+10. **Q10:** Which are the most used and less used screens of the app in terms of the mean amount of time that the user takes in each of the screens?
+
+
 
 ### Type 4 - Benefits from Data (1 question)
-9. **Q9:** What are the peak demand patterns and capacity utilization rates across all university parking facilities that could be monetized by selling anonymized parking behavior insights to urban planning consultants or smart city infrastructure companies?
+11. **Q11:** What are the peak demand patterns and capacity utilization rates across all university parking facilities that could be monetized by selling anonymized parking behavior insights to urban planning consultants or smart city infrastructure companies?
+
+12. **Q12:** What are the specifics moments of the day where the parking capacity of the SD building gets fully occupied? We can monetize this by selling advertising of other nearby parkings through notifications to users who need to park near the university.
 
 ### Type* - Multiple Types (1 question)
-10. **Q10:** What percentage of users who receive accurate "desist" notifications (when predicted availability falls below 20%) actually follow the recommendation versus ignoring it, and could gamifying compliance (rewards points, fee discounts) both improve prediction model accuracy through better feedback loops and generate revenue through partnership with campus merchants?
+13. **Q13:** What percentage of users who receive accurate "desist" notifications (when predicted availability falls below 20%) actually follow the recommendation versus ignoring it, and could gamifying compliance (rewards points, fee discounts) both improve prediction model accuracy through better feedback loops and generate revenue through partnership with campus merchants?
+
+14. **Q14:** Are the users receiving an accurate number of available spots and cars in the queue all the time? 
+**Description:** Type 2, because it can give us feedback about the user experience, and Type 3, because it give us clues about the functioning of the available spots and queue prediction functionalities, so we can decide if we need to update them.
+
 ---
 
 ## 6. VD Map (Value Discovery Map)
