@@ -1026,53 +1026,76 @@ When parking reaches full capacity or high demand levels.
 
 ---
 
-### 9.3 Scenario 3: [Title]
+### 9.3 Scenario 3: Scalability
 
 <img width="1919" src="https://github.com/user-attachments/assets/23688390-20aa-4172-9747-5b7b501a66fa" />
 <img width="1919" src="https://github.com/user-attachments/assets/2bf7b48c-890f-4f7f-bd2c-3466c4724b3a" />
 
+---
+
+### 9.4 Scenario 4: Usability
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
-### 9.4 Scenario 4: [Title]
+### 9.5 Scenario 5: Reliability
 
-**Scenario Name:** [Full descriptive name]
-
-**Quality Attribute:** [Performance/Reliability/Usability/Security/Maintainability/Scalability/Availability/Modifiability/Other]
-
-**Trigger/Stimulus:**
-
-[What triggers this scenario? Describe the event or condition that initiates this quality concern]
-
-**System Environment/Context:**
-
-[Describe the current state of the system:
-- User load
-- Network conditions
-- Data volume
-- Hardware resources
-- Other relevant factors]
-
-**Expected Behavior:**
-
-[Describe how the system should respond and behave under these conditions]
-
-**Measurable Response:**
-
-[Describe measurable criteria for success:
-- Response time (latency)
-- Throughput
-- Error rate
-- Data accuracy
-- User satisfaction
-- Recovery time
-- Other relevant metrics]
-
-**Comments:**
-
-[Additional notes, rationale, or implementation considerations]
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
+
+### 9.6 Scenario 6: Security
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
+### 9.7 Scenario 7: Maintainability
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
+### 9.8 Scenario 8: Modifiability
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
+### 9.9 Scenario 9: Interoperability
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
+### 9.10 Scenario 10: Accuracy
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
+### 9.11 Scenario 11: Accesibility
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
+### 9.12 Scenario 12: Efficiency
+
+<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+
+---
+
 
 ## 10. Business Model and Value Proposition
 
