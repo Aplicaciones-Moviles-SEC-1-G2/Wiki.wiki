@@ -1015,84 +1015,72 @@ When parking reaches full capacity or high demand levels.
 ### 9.1 Scenario 1: Performance
 
 <img width="1919" src="https://github.com/user-attachments/assets/751ff990-0518-4bc1-abbc-7cf0383e2884" />
-<img width="1919" src="https://github.com/user-attachments/assets/762e9e60-428c-4cf2-9d7b-fc67de680b25" />
 
 ---
 
 ### 9.2 Scenario 2: Availability
 
 <img width="1919" src="https://github.com/user-attachments/assets/6f8e16cf-5711-41ef-b227-dcfd07b005b6" />
-<img width="1919" src="https://github.com/user-attachments/assets/9a27de0b-eb8d-4943-90fe-0533fc077076" />
 
 ---
 
 ### 9.3 Scenario 3: Scalability
 
 <img width="1919" src="https://github.com/user-attachments/assets/23688390-20aa-4172-9747-5b7b501a66fa" />
-<img width="1919" src="https://github.com/user-attachments/assets/2bf7b48c-890f-4f7f-bd2c-3466c4724b3a" />
 
 ---
 
 ### 9.4 Scenario 4: Usability
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
 ### 9.5 Scenario 5: Reliability
 
 <img width="1919" src="https://github.com/user-attachments/assets/50f39d8a-8020-4d28-88dd-e54c0ceb6922" />
-<img width="1919" src="https://github.com/user-attachments/assets/15b85cf4-2e97-4650-992b-12998aa9beca" />
 
 ---
 
 ### 9.6 Scenario 6: Security
 
 <img width="1919" src="https://github.com/user-attachments/assets/9c18e6fd-2ae0-4134-a5be-25e3cba3f23a" />
-<img width="1919" src="https://github.com/user-attachments/assets/4b086af7-5a6e-42ba-b295-095ed09e8f22" />
 
 ---
 
 ### 9.7 Scenario 7: Maintainability
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
 ### 9.8 Scenario 8: Modifiability
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
 ### 9.9 Scenario 9: Interoperability
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
 ### 9.10 Scenario 10: Accuracy
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
 ### 9.11 Scenario 11: Accesibility
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
 ### 9.12 Scenario 12: Efficiency
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
 
 ---
 
