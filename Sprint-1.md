@@ -1029,6 +1029,7 @@ When parking reaches full capacity or high demand levels.
 ### 9.3 Scenario 3: Scalability
 
 <img width="1919" src="https://github.com/user-attachments/assets/23688390-20aa-4172-9747-5b7b501a66fa" />
+<img width="1919" src="https://github.com/user-attachments/assets/cd3dc641-05e3-4efb-ae1a-0319599478aa" />
 
 ---
 
