@@ -1028,41 +1028,9 @@ When parking reaches full capacity or high demand levels.
 
 ### 9.3 Scenario 3: [Title]
 
-**Scenario Name:** [Full descriptive name]
+<img width="1919" src="https://github.com/user-attachments/assets/23688390-20aa-4172-9747-5b7b501a66fa" />
+<img width="1919" src="https://github.com/user-attachments/assets/2bf7b48c-890f-4f7f-bd2c-3466c4724b3a" />
 
-**Quality Attribute:** [Performance/Reliability/Usability/Security/Maintainability/Scalability/Availability/Modifiability/Other]
-
-**Trigger/Stimulus:**
-
-[What triggers this scenario? Describe the event or condition that initiates this quality concern]
-
-**System Environment/Context:**
-
-[Describe the current state of the system:
-- User load
-- Network conditions
-- Data volume
-- Hardware resources
-- Other relevant factors]
-
-**Expected Behavior:**
-
-[Describe how the system should respond and behave under these conditions]
-
-**Measurable Response:**
-
-[Describe measurable criteria for success:
-- Response time (latency)
-- Throughput
-- Error rate
-- Data accuracy
-- User satisfaction
-- Recovery time
-- Other relevant metrics]
-
-**Comments:**
-
-[Additional notes, rationale, or implementation considerations]
 
 ---
 
