@@ -1050,7 +1050,7 @@ When parking reaches full capacity or high demand levels.
 ### 9.6 Scenario 6: Security
 
 <img width="1919" src="https://github.com/user-attachments/assets/9c18e6fd-2ae0-4134-a5be-25e3cba3f23a" />
-<img width="1919" src="https://github.com/user-attachments/assets/56451f97-64a6-4f2d-8c93-6fffb448cbd1" />
+<img width="1919" src="https://github.com/user-attachments/assets/4b086af7-5a6e-42ba-b295-095ed09e8f22" />
 
 ---
 
