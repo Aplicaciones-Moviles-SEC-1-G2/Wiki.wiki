@@ -1050,19 +1050,19 @@ When parking reaches full capacity or high demand levels.
 
 ### 9.7 Scenario 7: Maintainability
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/762e004d-6eb2-4971-b33b-aea0fa816d5a" />
 
 ---
 
 ### 9.8 Scenario 8: Modifiability
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/1ceb836b-1650-40b9-9aaa-593b53196f74" />
 
 ---
 
 ### 9.9 Scenario 9: Interoperability
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/d8c4e79f-c0e8-43bc-afe2-c1ee5a0f02ec" />
 
 ---
 
