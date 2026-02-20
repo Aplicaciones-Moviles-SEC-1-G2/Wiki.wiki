@@ -1042,15 +1042,15 @@ When parking reaches full capacity or high demand levels.
 
 ### 9.5 Scenario 5: Reliability
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+<img width="1919" src="https://github.com/user-attachments/assets/50f39d8a-8020-4d28-88dd-e54c0ceb6922" />
+<img width="1919" src="https://github.com/user-attachments/assets/15b85cf4-2e97-4650-992b-12998aa9beca" />
 
 ---
 
 ### 9.6 Scenario 6: Security
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
-<img width="1919" src="https://github.com/user-attachments/assets/165f7149-2ca7-41f3-881c-29aeb7111f36" />
+<img width="1919" src="https://github.com/user-attachments/assets/9c18e6fd-2ae0-4134-a5be-25e3cba3f23a" />
+<img width="1919" src="https://github.com/user-attachments/assets/56451f97-64a6-4f2d-8c93-6fffb448cbd1" />
 
 ---
 
