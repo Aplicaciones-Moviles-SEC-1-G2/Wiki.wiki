@@ -1,6 +1,7 @@
 ### 🏠 [[Home]]
 ---
 ### [[Micro Sprint 2|MS2]]
+
 **Selected Problems**
 * [[Los Andes Parking app]]
 * [[Uniandes Support for Students|UniCompass: Support App for University Students]]
@@ -31,3 +32,30 @@
 * [[Context Canvas|MS4#4-context-canvas]]
 * [[Business Questions|MS4#5-business-questions]]
 * [[VD Map (Value Discovery Map)|MS4#6-vd-map-value-discovery-map]]
+---
+### [[Sprint 1]]
+* [[Index|Sprint 1#index]]
+
+**Core Design Artifacts**
+* [[Problem Description and Proposed Solution|Sprint 1#1-problem-description-and-proposed-solution]]
+* [[PAS Diagram|Sprint 1#2-pas-diagram-problems--alternatives--solutions]]
+* [[Context Canvas|Sprint 1#3-context-canvas]]
+* [[Personas|Sprint 1#4-personas]]
+* [[Empathy Maps|Sprint 1#5-empathy-maps]]
+
+**Analysis and Requirements**
+* [[Business Questions|Sprint 1#6-business-questions]]
+* [[VD Map (Value Discovery Map)|Sprint 1#7-vd-map-value-discovery-map]]
+
+**Scenarios**
+* [[Functional Scenarios|Sprint 1#8-functional-scenarios]]
+* [[Quality Scenarios|Sprint 1#9-quality-scenarios]]
+
+**Business Context**
+* [[Business Model and Value Proposition|Sprint 1#10-business-model-and-value-proposition]]
+
+**Design Justifications (Viva Voce)**
+* [[Design Justification - Questions + VD Map|Sprint 1#11-design-justification---questions-and-vd-map]]
+* [[Design Justification - Personas, Empathy Maps, PAS, Context Canvas|Sprint 1#12-design-justification---personas-empathy-maps-pas-and-context-canvas]]
+* [[Design Justification - Quality and Functional Scenarios|Sprint 1#13-design-justification---quality-and-functional-scenarios]]
+* [[Design Processes and Artifacts|Sprint 1#14-design-processes-and-artifacts]]
