@@ -763,8 +763,6 @@ Accuracy metrics for both available spots count and queue length estimates, incl
 
 ## 8. Functional Scenarios
 
-# 🚗 Smart Parking System – Functional Scenarios
-
 ## 1. License Plate Recognition on Entry
 
 **Scenario:**  
