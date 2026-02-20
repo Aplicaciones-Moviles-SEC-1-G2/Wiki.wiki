@@ -623,6 +623,8 @@ Accuracy metrics for both available spots count and queue length estimates, incl
 ---
 
 ## 7. VD Map (Value Discovery Map)
+<img width="6948" height="3502" alt="image" src="https://github.com/user-attachments/assets/8c781975-3839-4c28-8822-c8ede0d50eac" />
+
 
 ### 7.1 VD Map Overview
 
