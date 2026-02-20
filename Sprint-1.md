@@ -1015,14 +1015,14 @@ When parking reaches full capacity or high demand levels.
 ### 9.1 Scenario 1: Performance
 
 <img width="1919" src="https://github.com/user-attachments/assets/751ff990-0518-4bc1-abbc-7cf0383e2884" />
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/762e9e60-428c-4cf2-9d7b-fc67de680b25" />
+<img width="1919" src="https://github.com/user-attachments/assets/762e9e60-428c-4cf2-9d7b-fc67de680b25" />
 
 ---
 
 ### 9.2 Scenario 2: Availability
 
 <img width="1919" src="https://github.com/user-attachments/assets/6f8e16cf-5711-41ef-b227-dcfd07b005b6" />
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/9a27de0b-eb8d-4943-90fe-0533fc077076" />
+<img width="1919" src="https://github.com/user-attachments/assets/9a27de0b-eb8d-4943-90fe-0533fc077076" />
 
 ---
 
