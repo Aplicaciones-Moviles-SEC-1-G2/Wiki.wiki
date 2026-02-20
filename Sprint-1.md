@@ -343,217 +343,282 @@
 
 ### 6.1 Type 1 - App's Telemetry
 
-**Q1: [Question Title]**
+**Q1: Data Retrieval Performance During Peak Hours**
 
-[Insert detailed question about app telemetry, system performance, or operational metrics]
+What is the average retrieval time for available spots data from the sensor layer to the prediction engine, and does it exceed our 1.5-second threshold during peak hours?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A quantitative analysis showing average retrieval times (in milliseconds), percentile distributions (p50, p95, p99), and the frequency of threshold violations during defined peak hours (typically 7:00-9:00 AM and 4:00-6:00 PM).
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- System performance logs from the prediction engine
+- Sensor layer communication timestamps
+- Server response time metrics
+- Peak hour definitions and schedules
 
 ---
 
-**Q2: [Question Title]**
+**Q2: App Crash Triggers and Problematic Features**
 
-[Insert detailed question about app telemetry, system performance, or operational metrics]
+Which features or specific screens cause app crashes, and what triggers are causing those crashes?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A detailed report identifying crash locations by feature/screen, frequency of crashes, stack traces, triggered conditions, and correlations with specific user actions or system states. Categorized by severity and impact on user experience.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Crash reporting service data (Firebase Crashlytics, Sentry, or equivalent)
+- App error logs and exception tracking
+- User interaction logs preceding crashes
+- Device and OS information for affected users
+- App version correlation data
 
 ---
 
 ### 6.2 Type 2 - Direct User Experience Improvement
 
-**Q3: [Question Title]**
+**Q3: Parking Spot Probability for Peak Arrival Time**
 
-[Insert detailed question about user experience improvements or direct user benefits]
+Based on current occupancy rates and historical patterns, what is the probability that a user departing now will secure a parking spot within 10 minutes of arrival at SD building?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A probability score (0-100%) for the specific user's departure decision, based on historical arrival-to-spot-found times, current occupancy forecasts, and day-of-week/time-of-day patterns. Include confidence intervals and historical accuracy of predictions.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Historical occupancy data for SD building parking lot
+- User trip completion data (departure to arrival to spot secured timestamps)
+- Current real-time occupancy from sensor layer
+- Time-series forecasting model outputs
+- Temporal patterns database (by hour, day of week, season)
 
 ---
 
-**Q4: [Question Title]**
+**Q4: Optimal Departure Time Window for 7:00-9:00 AM Users**
 
-[Insert detailed question about user experience improvements or direct user benefits]
+For users who frequently arrive between 7:00-9:00 AM, what is the optimal departure time window that maximizes their likelihood of finding available parking without excessive waiting?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A recommended departure time window (e.g., "depart between 6:45-7:00 AM") with associated success probability, average wait time, and confidence intervals. Include alternative windows if primary recommendation is unavailable.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- User demographic segmentation (frequent 7-9 AM arrivals)
+- Historical spot-finding success rates by departure time
+- Queue time estimates by departure time
+- Occupancy forecasts for morning peak period
+- User preference data (acceptable wait time thresholds)
 
 ---
 
-**Q5: [Question Title]**
+**Q5: Desist Recommendation Threshold for Long Queue Times**
 
-[Insert detailed question about user experience improvements or direct user benefits]
+When the predicted queue time exceeds 15 minutes, at what threshold of predicted failure probability should the system recommend users to desist from attempting SD building parking lot?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A specific probability threshold (e.g., "recommend desist when failure probability exceeds 45%") with supporting statistical analysis, including actual user success rates when they ignored similar thresholds, and the business impact of false desist recommendations.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Prediction model accuracy data for queue time forecasting
+- Historical user outcomes when queue time exceeded 15 minutes
+- Correlation between predicted and actual failure rates
+- User decision data (who desisted vs. who proceeded)
+- Actual parking success rates post-desist recommendations
 
 ---
 
-**Q6: [Question Title]**
+**Q6: Dynamic Desist Notification Distance Threshold**
 
-[Insert detailed question about user experience improvements or direct user benefits]
+When queue length or predicted waiting time changes drastically (increases by >50% within 5 minutes) for users already in active trips, at what distance threshold from SD building should the system notify them to desist?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+An optimal distance threshold (in kilometers or minutes of travel time) that balances user convenience (notifying early enough to change plans) with accuracy (avoiding premature notifications). Include recommendation confidence and impact on user satisfaction.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Real-time GPS location data for users in active trips
+- Queue time change detection logs (minute-by-minute deltas)
+- Distance/travel time calculations to SD building
+- User response data to distance-based notifications
+- Route diversion feasibility data (alternative parking options nearby)
 
 ---
 
 ### 6.3 Type 3 - Features Analysis
 
-**Q7: [Question Title]**
+**Q7: Prediction Checking vs. Active Trip Telemetry Usage**
 
-[Insert detailed question about feature usage, adoption, or effectiveness]
+What percentage of users check parking availability predictions but do not actively use the trip-based telemetry feature, and would removing the passive tracking requirement increase adoption rates?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A precise percentage breakdown of user segmentation, with statistical analysis of the relationship between passive tracking requirements and active feature usage. Include projected adoption rate improvements if passive tracking is made optional, with confidence intervals.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- User feature interaction logs (prediction checks vs. trip telemetry activation)
+- Passive tracking consent/opt-in data
+- App installation and feature adoption timelines
+- User cohort analysis (by feature usage patterns)
+- Survey or interview data on tracking concerns
+- A/B test results (if optional tracking was tested)
 
 ---
 
-**Q8: [Question Title]**
+**Q8: User Compliance with High Congestion Warnings**
 
-[Insert detailed question about feature usage, adoption, or effectiveness]
+Among users who receive "high congestion" warnings for SD building parking lot, what proportion desist from their trip versus proceeding anyway, and what is their actual success rate in securing parking compared to the prediction?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A compliance rate (percentage who desist) broken down by user segments, with actual parking success rates for those who proceeded despite warnings. Include precision metrics (true positive rate, false alarm rate) of the warning system.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Warning delivery logs and timestamps
+- User action data post-warning (trip canceled vs. continued)
+- Actual parking outcomes for users who proceeded despite warnings
+- Historical warning accuracy data
+- User segment characteristics (frequency of use, tech proficiency, etc.)
 
 ---
 
-**Q9: [Question Title]**
+**Q9: Dashboard Element Engagement Analysis**
 
-[Insert detailed question about feature usage, adoption, or effectiveness]
+Which UI elements in the prediction dashboard (current availability, queue estimate, probability forecast, desist recommendations) receive the least engagement, indicating candidates for redesign or removal?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+Quantitative engagement metrics (clicks, dwell time, scroll depth) for each dashboard element, segmented by user type. Include statistical significance testing and user satisfaction correlation with engagement levels.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- User interaction analytics (heatmaps, click tracking, scroll tracking)
+- Time-on-screen metrics per UI element
+- A/B test data for UI variations
+- User satisfaction survey data linked to engagement
+- Feature usage patterns by user segment
 
 ---
 
-**Q10: [Question Title]**
+**Q10: Average Screen Dwell Time Analysis**
 
-[Insert detailed question about feature usage, adoption, or effectiveness]
+Which are the most used and least used screens of the app in terms of the mean amount of time that the user takes in each of the screens?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A ranked list of app screens by average dwell time (mean, median, std dev), with user segment breakdowns. Include conversion funnel analysis showing which screens have high exit rates.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Screen view logs with entry/exit timestamps
+- User session analytics
+- Screen transition frequency data
+- User segment classification (by usage patterns, user type)
+- App navigation flow logs
 
 ---
 
 ### 6.4 Type 4 - Benefits from Data
 
-**Q11: [Question Title]**
+**Q11: Monetizable Peak Demand Patterns Across Campus Parking**
 
-[Insert detailed question about data monetization, insights, or strategic value]
+What are the peak demand patterns and capacity utilization rates across all university parking facilities that could be monetized by selling anonymized parking behavior insights to urban planning consultants or smart city infrastructure companies?
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+A comprehensive analysis of demand patterns (temporal, spatial, and seasonal), capacity utilization curves, and market sizing for potential data products. Include competitive landscape analysis and pricing strategy recommendations.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Aggregated occupancy data from all campus parking facilities
+- Historical demand patterns (hourly, daily, weekly, seasonal)
+- Capacity and utilization metrics per facility
+- User flow patterns between facilities
+- Anonymized user behavior data (destination correlations, parking duration, etc.)
+- Market research on urban planning data products
 
 ---
 
-**Q12: [Question Title]**
+**Q12: Peak Occupancy Moments and Adjacent Parking Monetization**
 
-[Insert detailed question about data monetization, insights, or strategic value]
+What are the specific moments of the day where the parking capacity of the SD building gets fully occupied? We can monetize this by selling advertising of other nearby parkings through notifications to users who need to park near the university.
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+Precise identification of peak occupancy moments (by hour, with confidence intervals), duration of full capacity periods, and inventory of nearby alternative parking with characteristics. Include advertising potential analysis and revenue projections.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Real-time occupancy data for SD building (minute-by-minute)
+- Historical capacity curves (by hour, day of week, season)
+- Geographic database of nearby alternative parking facilities
+- Partner parking capacity and pricing data
+- User location data and parking destination preferences
+- Advertising platform capabilities and rates
 
 ---
 
 ### 6.5 Type 5 - Multiple Types
 
-**Q13: [Question Title]**
+**Q13: Desist Recommendation Compliance and Gamification Revenue Potential**
 
-[Insert detailed question that spans multiple question types]
+What percentage of users who receive accurate "desist" notifications (when predicted availability falls below 20%) actually follow the recommendation versus ignoring it, and could gamifying compliance (rewards points, fee discounts) both improve prediction model accuracy through better feedback loops and generate revenue through partnership with campus merchants?
 
 **Types Covered:**
 
-- [Type X]
-- [Type Y]
+- Type 2 (Direct User Experience Improvement): Compliance rates and prediction accuracy impacts
+- Type 3 (Features Analysis): Gamification feature adoption and effectiveness
+- Type 4 (Benefits from Data): Revenue generation through merchant partnerships
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+Compliance rate metrics with user segment analysis, projected accuracy improvements from better feedback loops, and financial modeling of gamification ROI including merchant partnership revenue. Include recommendation on gamification design and merchant partnership potential.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Notification delivery and user response logs
+- Prediction accuracy validation data (actual parking outcomes)
+- User compliance data by segment and demographics
+- Reward redemption and engagement metrics (from pilot or comparable system)
+- Campus merchant database and partnership interest survey
+- Feedback loop data showing how user actions improve model accuracy
 
 ---
 
-**Q14: [Question Title]**
+**Q14: Real-Time Accuracy of Available Spots and Queue Information**
 
-[Insert detailed question that spans multiple question types]
+Are the users receiving an accurate number of available spots and cars in the queue all the time?
+
+**Description:** This question spans Type 2 (Direct User Experience Improvement) because accurate information directly impacts user trust and decision-making quality, and Type 3 (Features Analysis) because accuracy metrics reveal whether the available spots and queue prediction functionalities are performing as intended and need updates.
 
 **Types Covered:**
 
-- [Type X]
-- [Type Y]
+- Type 2 (Direct User Experience Improvement): Information accuracy's impact on user experience and trust
+- Type 3 (Features Analysis): Prediction functionality performance and reliability
 
 **Expected Answer:**
 
-[Describe what type of answer is expected]
+Accuracy metrics for both available spots count and queue length estimates, including precision (actual vs. predicted), recall, mean absolute error, and temporal accuracy degradation. Breakdown by time of day, occupancy level, and facility. Include root cause analysis for accuracy failures and recommendations for model retraining or sensor calibration.
 
 **Data Sources Required:**
 
-[List data sources needed to answer this question]
+- Real-time available spots predictions from the system
+- Actual available spots count (ground truth from manual verification or independent sensor systems)
+- Queue length predictions
+- Actual queue length observations
+- Prediction timestamps and actual update timestamps
+- Historical accuracy logs by time period
+- Sensor data quality metrics
+- Prediction model parameters and recent training dates
 
 ---
 
