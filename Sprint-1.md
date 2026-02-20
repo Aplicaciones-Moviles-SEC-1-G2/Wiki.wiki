@@ -1,5 +1,3 @@
-# Sprint 1: Solution Context and Design
-
 ## Index
 - [1. Problem Description and Proposed Solution](#1-problem-description-and-proposed-solution)
   - [1.1 Selected Problem](#11-selected-problem)
@@ -46,6 +44,10 @@
 - [10. Business Model and Value Proposition](#10-business-model-and-value-proposition)
   - [10.1 Business Model](#101-business-model)
   - [10.2 Value Proposition](#102-value-proposition)
+- [11. Design Justification - Questions and VD Map](#11-design-justification---questions-and-vd-map)
+- [12. Design Justification - Personas, Empathy Maps, PAS, and Context Canvas](#12-design-justification---personas-empathy-maps-pas-and-context-canvas)
+- [13. Design Justification - Quality and Functional Scenarios](#13-design-justification---quality-and-functional-scenarios)
+- [14. Design Processes and Artifacts](#14-design-processes-and-artifacts)
 
 ---
 
@@ -1038,4 +1040,516 @@
 - Customer support
 - Data management
 - Other critical activities]
+
+---
+
+### 10.2 Value Proposition
+
+**Primary Value Proposition:**
+
+[State the primary value proposition in a clear, concise statement that directly addresses customer pain points and needs]
+
+**Key Benefits:**
+
+1. **[Benefit 1: Title]**
+   - Description: [What is the benefit?]
+   - Impact: [How does it improve the customer's situation?]
+   - Measurable Outcome: [How can success be measured?]
+
+2. **[Benefit 2: Title]**
+   - Description: [What is the benefit?]
+   - Impact: [How does it improve the customer's situation?]
+   - Measurable Outcome: [How can success be measured?]
+
+3. **[Benefit 3: Title]**
+   - Description: [What is the benefit?]
+   - Impact: [How does it improve the customer's situation?]
+   - Measurable Outcome: [How can success be measured?]
+
+**Differentiation and Competitive Advantages:**
+
+[Explain what makes this solution different and better than alternatives:
+- Unique features
+- Superior quality
+- Better pricing
+- Exceptional service
+- Technological advantages
+- Other differentiators]
+
+**Customer Outcomes and Success Metrics:**
+
+[Describe the measurable outcomes customers can expect:
+- Time savings
+- Cost reduction
+- Improved efficiency
+- Enhanced experience
+- Other quantifiable benefits]
+
+**Why Customers Would Choose This Solution:**
+
+[Explain the compelling reasons for customers to adopt this solution over alternatives, considering:
+- Problem severity
+- Solution effectiveness
+- Cost-benefit analysis
+- Long-term value]
+
+---
+
+## 11. Design Justification - Questions and VD Map
+
+**[Max 30 points] You are able to justify your design decisions and choices when defining the context for a solution (questions + VD map). (This is evaluated in the Viva Voce).**
+
+### 11.1 Business Questions Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Question Balance and Coverage:**
+  - How do the 14 questions collectively cover all critical business aspects?
+  - Why were specific types (Telemetry, UX, Features, Data Monetization, Multiple Types) chosen?
+  - How does each question category contribute to understanding the solution?
+
+- **Question Quality and Relevance:**
+  - What problem or stakeholder need does each question address?
+  - Are the questions measurable and answerable through the proposed system?
+  - How do questions directly relate to the identified personas and their pain points?
+
+- **Data Feasibility:**
+  - Are the data sources required for each question obtainable through the designed solution?
+  - Which data sources are proprietary to the system vs. publicly available?
+  - What are the technical and logistical considerations for data collection?
+
+- **Strategic Alignment:**
+  - How do business questions support the overall business model?
+  - Which questions are critical for early success vs. long-term growth?
+  - How do questions address both user and organizational stakeholder needs?
+
+- **Hierarchy and Dependencies:**
+  - Which questions are prerequisites for others?
+  - How do Type 1 (Telemetry) questions enable Type 2-4 questions?
+  - Are there any gaps or overlaps in question coverage?
+
+---
+
+### 11.2 VD Map Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Architecture Design Rationale:**
+  - Why were 8 databases chosen and how are they consolidated?
+  - What was the logic behind database organization (e.g., operational vs. analytical)?
+  - How does the architecture scale as the solution grows?
+
+- **Data Source Selection:**
+  - Why is each database necessary for answering business questions?
+  - How was the data schema designed to prevent redundancy?
+  - What are the update frequencies and why?
+
+- **Aggregation Logic:**
+  - What calculations and transformations occur at aggregation nodes?
+  - How do aggregation nodes connect raw data to business insights?
+  - What processing logic handles peak load scenarios?
+
+- **Visualization Strategy:**
+  - Why were specific visualization types chosen for each output?
+  - How do visualizations address the needs of different stakeholders?
+  - What makes these visualizations actionable for end users?
+
+- **Traceability and Completeness:**
+  - Can every business question be traced back through the VD Map to underlying data?
+  - Are all critical data paths represented?
+  - What contingencies exist if a data source becomes unavailable?
+
+- **Efficiency and Cost-Effectiveness:**
+  - How does data reuse across questions reduce operational costs?
+  - What is the expected system load and latency for critical queries?
+  - How were infrastructure and platform choices made?
+
+- **Question-to-Visualization Mapping:**
+  - How does each question map to specific visualizations?
+  - Are there multi-question visualizations and how are they justified?
+  - How do visualizations support decision-making at different organizational levels?
+
+---
+
+## 12. Design Justification - Personas, Empathy Maps, PAS, and Context Canvas
+
+**[Max 30 points] You are able to justify you design decisions and choices when defining the context for a solution (persona, empathy maps, PAS, context canvas). (This is evaluated in the Viva Voce).**
+
+### 12.1 Personas Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Persona Selection Criteria:**
+  - Why were these specific personas chosen over other stakeholders?
+  - How representative are these personas of the actual user base?
+  - What research or data informed persona development?
+
+- **Persona Diversity:**
+  - How do personas represent different user roles and needs?
+  - Are there personas from different organizational levels (student, admin, etc.)?
+  - Do personas capture diverse usage patterns and expertise levels?
+
+- **Persona Authenticity:**
+  - How were persona goals and pain points validated?
+  - Are personas grounded in real observations or user research?
+  - Can each persona's behavior be realistically supported by the solution?
+
+- **Persona-Solution Alignment:**
+  - How does each persona's needs drive specific solution features?
+  - Which personas are primary vs. secondary stakeholders?
+  - How do conflicting persona needs get balanced in the design?
+
+- **Analytics Persona Justification:**
+  - Why is an analytics persona necessary beyond user personas?
+  - What unique data or reporting needs does this persona have?
+  - How does the system address organizational intelligence requirements?
+
+---
+
+### 12.2 Empathy Maps Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Problem-to-Empathy Connection:**
+  - How does each empathy map directly relate to identified problems?
+  - Do the "Thinks," "Sees," "Feels," and "Does" sections reveal pain points?
+  - How does empathy mapping inform solution design?
+
+- **Empathy Depth and Authenticity:**
+  - Are empathy maps based on user research or assumptions?
+  - Do they capture emotional and practical dimensions of user experience?
+  - How specific and concrete are the insights in each dimension?
+
+- **Pains and Gains Alignment:**
+  - How clearly do empathy maps identify what users want to gain from the solution?
+  - Are identified pains truly addressed by proposed features?
+  - What guarantees exist that gains will be realized?
+
+- **Cross-Persona Insights:**
+  - What common themes emerge across empathy maps?
+  - Are there conflicting needs and how are they resolved?
+  - How do empathy maps reveal opportunities for innovation?
+
+---
+
+### 12.3 PAS (Problems – Alternatives – Solutions) Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Problem Identification Process:**
+  - How were the 12 problems systematically identified?
+  - Do problems cover diverse user scenarios and stakeholder perspectives?
+  - Are problems specific and measurable vs. vague?
+
+- **Alternatives Analysis:**
+  - Why were specific alternatives considered and rejected?
+  - What were the trade-offs between alternatives?
+  - Did alternatives analysis uncover hidden requirements?
+
+- **Solution Selection Rationale:**
+  - Why was the proposed solution chosen over alternatives?
+  - What evidence supports the superiority of this approach?
+  - Are solutions technically feasible and within scope?
+
+- **Completeness and Coverage:**
+  - Do 12 PAS scenarios comprehensively address the problem domain?
+  - Are there missing problem scenarios that should be considered?
+  - How do PAS scenarios map to personas and their needs?
+
+- **Feasibility and Implementation:**
+  - Are proposed solutions implementable with available resources?
+  - What are the technical, financial, and organizational constraints?
+  - How will solutions be validated or measured for success?
+
+- **Scenario Interconnection:**
+  - How do solutions for different problems interact or conflict?
+  - Are there dependencies between different PAS scenarios?
+  - Does the solution architecture support all PAS solutions cohesively?
+
+---
+
+### 12.4 Context Canvas Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Actor and System Identification:**
+  - Why were specific actors (users, systems, organizations) included?
+  - Are all critical stakeholders represented?
+  - How do external systems interact with the proposed solution?
+
+- **Boundary Definition:**
+  - Why are certain functions inside the solution vs. external?
+  - What are the rationales for system boundaries?
+  - How does this boundary support or constrain the solution?
+
+- **Interaction Mapping:**
+  - How are interactions between actors meaningful and complete?
+  - Are all critical communication paths represented?
+  - Do interactions reflect real-world workflows?
+
+- **Environment and Context:**
+  - What external factors influence the solution context?
+  - How does the physical or organizational environment shape the design?
+  - Are regulatory, policy, or cultural constraints captured?
+
+- **Canvas-to-Solution Alignment:**
+  - Does the context canvas clearly support the proposed solution approach?
+  - How do solution features address context requirements?
+  - Are there context elements that were missed in early design?
+
+- **Completeness and Clarity:**
+  - Is the canvas sufficiently detailed without being overwhelming?
+  - Can the context canvas be clearly explained to stakeholders?
+  - Does it serve as a reference for all subsequent design decisions?
+
+---
+
+## 13. Design Justification - Quality and Functional Scenarios
+
+**[Max 30 points] You are able to justify your design decisions and choices when defining the context for a solution (quality and functional scenarios). (This is evaluated in the Viva Voce).**
+
+### 13.1 Functional Scenarios Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Scenario Comprehensiveness:**
+  - Do 12 functional scenarios cover all major user workflows?
+  - Are both happy path and edge cases represented?
+  - Do scenarios address all identified personas and use cases?
+
+- **Scenario Prioritization:**
+  - Why were these specific scenarios prioritized?
+  - Which scenarios represent core functionality vs. nice-to-have features?
+  - How do scenarios align with MVP (Minimum Viable Product) requirements?
+
+- **User Action Detail:**
+  - Are user actions described at appropriate granularity?
+  - Do actions reflect realistic user behavior and capabilities?
+  - Are there accessibility considerations in how actions are performed?
+
+- **System Response Design:**
+  - How do system responses align with user expectations?
+  - Are feedback mechanisms (visual, auditory, haptic) well-designed?
+  - How does the system handle errors or unexpected inputs?
+
+- **Execution Context Relevance:**
+  - Does context accurately reflect real-world usage conditions?
+  - Are pre-conditions and post-conditions clearly defined?
+  - How do scenarios account for varying user expertise levels?
+
+- **Outcome Validation:**
+  - How will success of functional scenarios be measured?
+  - What KPIs or metrics indicate scenario achievement?
+  - How do outcomes contribute to overall solution value?
+
+- **Scenario Dependencies and Sequencing:**
+  - Are there dependencies between scenarios?
+  - Do scenarios need to be executed in a specific order?
+  - How do individual scenarios contribute to complete user journeys?
+
+---
+
+### 13.2 Quality Scenarios Justification
+
+**Key Points to Address During Oral Exam:**
+
+- **Quality Attribute Selection:**
+  - Why were specific quality attributes chosen (Performance, Reliability, Usability, Security, etc.)?
+  - How do quality attributes align with user and business needs?
+  - Are there quality attributes that were deprioritized and why?
+
+- **Trigger and Stimulus Realism:**
+  - Are triggers realistic and representative of actual system usage?
+  - Do stimuli reflect plausible scenarios and failure modes?
+  - How were triggers prioritized based on likelihood and impact?
+
+- **System Environment Modeling:**
+  - How accurately does the environment model reflect production conditions?
+  - Are peak load, edge cases, and failure scenarios considered?
+  - What assumptions about infrastructure and resources are made?
+
+- **Expected Behavior Specificity:**
+  - Are behavioral expectations measurable and testable?
+  - How specific are response requirements without over-constraining design?
+  - Do behaviors align with industry standards and best practices?
+
+- **Measurable Response Criteria:**
+  - Are response metrics quantifiable and realistic?
+  - How were specific thresholds (e.g., <2s response time) determined?
+  - What tools or methods will be used to measure compliance?
+
+- **Quality Trade-offs:**
+  - How are trade-offs between different quality attributes handled?
+  - Can the system simultaneously meet all quality scenarios?
+  - How are conflicts between quality attributes resolved?
+
+- **Scenario Coverage of Risk:**
+  - What risks does each quality scenario address?
+  - Are high-risk scenarios adequately covered?
+  - How do quality scenarios support regulatory or compliance requirements?
+
+- **Feasibility and Cost:**
+  - Are quality scenario targets achievable with planned technology?
+  - What are the cost implications of meeting quality requirements?
+  - Are there budget or resource constraints that affect quality targets?
+
+---
+
+## 14. Design Processes and Artifacts
+
+**[Max 30 points] You are able to justify use design processes (DP) and artifacts to convert observations into solutions. (This is evaluated in the Viva Voce).**
+
+### 14.1 Design Process Overview
+
+**Key Points to Address During Oral Exam:**
+
+- **Design Thinking Methodology:**
+  - Which design thinking stages (Empathize, Define, Ideate, Prototype, Test) were explicitly followed?
+  - How did empathy research inform problem definition?
+  - What ideation techniques were used (brainstorming, worst possible idea, etc.)?
+
+- **Research Foundation:**
+  - What user research methods were employed (interviews, surveys, observation)?
+  - How was the research conducted and with whom?
+  - How did observations directly inform design decisions?
+
+- **Problem Definition Rigor:**
+  - How was the core problem validated vs. assumed?
+  - What stakeholder input shaped problem framing?
+  - How specific and actionable is the problem statement?
+
+- **From Observations to Personas:**
+  - How were personas derived from user research observations?
+  - What user research data supports each persona attribute?
+  - How do personas represent distinct user segments?
+
+- **From Personas to Empathy Maps:**
+  - How were empathy dimensions (Thinks, Sees, Feels, Does) populated with evidence?
+  - What user research supports each empathy dimension?
+  - How do empathy maps reveal unmet needs and pain points?
+
+- **From Problems to PAS:**
+  - How were diverse problems systematically generated?
+  - What brainstorming or ideation process was used for alternatives?
+  - How were alternatives evaluated and ranked?
+
+---
+
+### 14.2 Design Artifacts and Their Purpose
+
+**Key Points to Address During Oral Exam:**
+
+- **Artifact Coherence:**
+  - How do artifacts work together to build a complete design picture?
+  - Are there gaps where additional artifacts would strengthen the design?
+  - How do artifacts prevent design errors or misalignment?
+
+- **Context Canvas as Communication Tool:**
+  - How does the context canvas help stakeholders understand system boundaries?
+  - What specific design decisions did the canvas inform?
+  - How will the canvas be used to onboard new team members?
+
+- **Personas as Design Guides:**
+  - How do personas prevent designing for the "average user"?
+  - How are personas referenced during feature prioritization?
+  - How do personas help resolve design disagreements?
+
+- **Empathy Maps as Insight Generators:**
+  - What unexpected insights emerged from empathy mapping?
+  - How do pains and gains directly inform feature requirements?
+  - How does empathy mapping prevent feature creep?
+
+- **PAS as Decision Documentation:**
+  - How does PAS documentation prevent revisiting rejected alternatives?
+  - How do PAS scenarios inform prioritization and roadmapping?
+  - How are trade-offs captured and communicated?
+
+- **Business Questions as Requirements:**
+  - How do business questions drive technical architecture decisions?
+  - How do questions ensure the solution delivers business value?
+  - How are questions traced to implementation features?
+
+- **VD Map as Architecture Blueprint:**
+  - How does the VD Map guide technical team decisions?
+  - How does the VD Map ensure data availability for decision support?
+  - How will the VD Map be maintained as the system evolves?
+
+- **Scenarios as Specification:**
+  - How do functional and quality scenarios guide implementation?
+  - How will scenarios be used for testing and validation?
+  - How detailed should scenarios be for developer implementation?
+
+---
+
+### 14.3 Design Process Iteration and Validation
+
+**Key Points to Address During Oral Exam:**
+
+- **Iterative Design Approach:**
+  - Were artifacts created iteratively or sequentially?
+  - How did feedback loops refine early designs?
+  - What changes were made based on design reviews?
+
+- **Stakeholder Engagement:**
+  - How were users, clients, or domain experts involved in design?
+  - What feedback mechanisms ensured design alignment?
+  - How were conflicting stakeholder needs negotiated?
+
+- **Design Validation Methods:**
+  - How were personas and empathy maps validated with users?
+  - Were PAS scenarios reviewed with domain experts?
+  - How were quality scenario targets validated as achievable?
+
+- **Design-to-Development Handoff:**
+  - How will design artifacts be translated to implementation?
+  - What information do developers need from design artifacts?
+  - How will design intent be preserved during implementation?
+
+- **Design Documentation Quality:**
+  - How complete and clear is the design documentation?
+  - Could another team recreate the design from these artifacts?
+  - How will documentation be maintained as designs evolve?
+
+---
+
+### 14.4 Design Justifications and Critical Decisions
+
+**Key Points to Address During Oral Exam:**
+
+- **Major Design Decisions:**
+  - What were the most critical design decisions and their rationales?
+  - What alternatives were seriously considered and why rejected?
+  - How do major decisions cascade through the design?
+
+- **Risk Mitigation Through Design:**
+  - What risks does the design address?
+  - How do design choices reduce technical, market, or operational risks?
+  - What residual risks remain and how will they be managed?
+
+- **Scope and Feasibility:**
+  - Why is the scope realistic for the team and timeline?
+  - How were nice-to-have features separated from must-haves?
+  - What was intentionally excluded and why?
+
+- **Design Maturity:**
+  - Is the design sufficiently detailed for implementation to begin?
+  - What design questions remain unresolved?
+  - How will design gaps be addressed during development?
+
+- **Design Learning and Lessons:**
+  - What did the design process teach about the problem space?
+  - How would the design process be improved for future projects?
+  - What design patterns or principles are being applied?
+
+---
+
+## References and Additional Resources
+
+[Add references to:
+- Course materials and textbooks
+- Design thinking frameworks used
+- User research methods
+- Quality standards and frameworks (ISO, FURPS+, etc.)
+- Templates and guidelines followed
+- Design process methodologies]
 
