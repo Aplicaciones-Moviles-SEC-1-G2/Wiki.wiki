@@ -623,143 +623,208 @@ Accuracy metrics for both available spots count and queue length estimates, incl
 ---
 
 ## 7. VD Map (Value Discovery Map)
-<img alt="image" src="https://github.com/user-attachments/assets/8c781975-3839-4c28-8822-c8ede0d50eac" />
 
 
 ### 7.1 VD Map Overview
 
 **Purpose:**
-
-[Explain the purpose and strategic importance of the VD Map. Describe how it maps business questions to data sources and visualizations.]
+The VD Map (Value Discovery Map) serves as a strategic blueprint that traces every business question back through its required aggregation logic, visualization format, and underlying data sources. It makes explicit which databases must exist, how they interconnect, and what processing is needed to answer each question — preventing speculative development and ensuring every data pipeline built has a clear business justification.
 
 **Business Objective:**
-
-[Describe the main business objective addressed by the VD Map]
+Enable data-driven decision-making for the SD building smart parking system by answering 14 prioritized business questions that span operational health monitoring, user experience optimization, feature evaluation, and data monetization — ultimately improving parking success rates for university users while uncovering revenue opportunities from parking behavior data.
 
 **Strategic Value:**
-
-[Explain how the VD Map guides development priorities and resource allocation across operational, analytical, and external data systems]
+The VD Map exposes which data sources are most reused (Sensor Logs feeds 9 of 14 questions), which are speculative and can be deferred (External and Feedback databases, shown with dashed borders), and where aggregation logic overlaps across questions. This guides the development team to prioritize building high-leverage data pipelines first (sensor ingestion, prediction model outputs) and defer lower-impact infrastructure (merchant integrations, gamification systems) until core value is validated. It also reveals that 8 consolidated databases are sufficient to support all 14 questions, avoiding unnecessary data proliferation.
 
 **Architecture Summary:**
-
-[Summarize the data consolidation strategy and key insights about efficient data reuse]
+The VD Map consolidates all data needs into 8 databases: 6 core operational sources (Sensor Logs, Trips, Users, Historical, Prediction Model, Config) and 2 future/speculative sources (Feedback, External). Sensor Logs is the most interconnected source, feeding telemetry, UX, features, and monetization questions alike. The Prediction Model database serves dual roles — as both an input source for accuracy validation and an output destination for model metrics. Historical and Config databases act as shared reference layers that contextualize real-time data across multiple question types. This reuse-heavy architecture means that investing in robust sensor data ingestion and historical pattern storage yields compounding returns across nearly all business questions.
 
 ---
 
 ### 7.2 VD Map Diagram
 
-![Value Discovery Map](https://github.com/[organization]/[repository]/assets/[image-path])
+<img alt="image" src="https://github.com/user-attachments/assets/8c781975-3839-4c28-8822-c8ede0d50eac" />
 
-[Include high-quality VD Map diagram showing:
-- Databases (8 consolidated data sources)
-- Aggregation Nodes (processing logic)
-- Visualizations (output formats)
-- Questions (14 business questions, color-coded by type)]
+The VD Map diagram displays the flow from 8 databases through 14 aggregation nodes and 14 visualizations to answer 14 business questions, color-coded by type.
 
 **Diagram Legend:**
-
-- **Cylinders**: Databases (data sources)
+- **Cylinders**: Databases (data sources) — solid borders for core databases, dashed borders for speculative/future databases
 - **Circles**: Aggregation Nodes (processing logic and calculations)
 - **Rectangles**: Visualizations (output formats)
 - **Ovals**: Business Questions (color-coded by type)
+  - **Orange fill (#FFE4B5)**: Type 1 — App Telemetry (Q1, Q11)
+  - **Light blue fill (#B0E0E6)**: Type 2 — Direct User Experience Improvement (Q2, Q3, Q4, Q5)
+  - **Light green fill (#C1FFC1)**: Type 3 — Features Analysis (Q6, Q7, Q8, Q12)
+  - **Sandy brown fill (#F4A460)**: Type 4 — Benefits from Data (Q9, Q13)
+  - **Lavender fill (#E6E6FA)**: Type 5 — Multiple Types (Q10, Q14)
 
 ---
 
 ### 7.3 Data Sources
 
-**Database 1: [Name]**
+**Database 1: Sensor Logs**
+- **Purpose:** Captures all raw physical-layer parking data from sensors deployed at the SD building parking lot, including vehicle detection, license plate recognition, and barrier gate events.
+- **Data Contained:** Sensor event IDs, license plate recognition (LPR) records, barrier open/close timestamps, spot occupancy states, communication latency logs.
+- **Update Frequency:** Real-time (event-driven, sub-second ingestion during operational hours).
+- **Related Questions:** Q1, Q2, Q4, Q7, Q9, Q10, Q11, Q13, Q14
 
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
+**Database 2: Trips**
+- **Purpose:** Tracks active user journeys from departure intent through arrival and parking outcome, including GPS telemetry for en-route users.
+- **Data Contained:** Active trip sessions, GPS coordinate streams, user parking intent declarations, trip start/end timestamps, route data, trip outcome (parked, desisted, failed).
+- **Update Frequency:** Real-time (continuous GPS updates during active trips, trip records persisted on completion).
+- **Related Questions:** Q2, Q5, Q7, Q9
 
-**Database 2: [Name]**
+**Database 3: Users**
+- **Purpose:** Stores user profiles, session behavior, and in-app interaction data for segmentation, engagement analysis, and personalization.
+- **Data Contained:** User profiles and preferences, session logs, screen view timestamps, UI interaction events (clicks, scrolls, dwell times), device/OS metadata, feature opt-in status.
+- **Update Frequency:** Real-time for session/interaction data; batch updates for profile segmentation and cohort classification.
+- **Related Questions:** Q3, Q6, Q8, Q11, Q12
 
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
+**Database 4: Historical**
+- **Purpose:** Maintains aggregated historical patterns and outcomes used for trend analysis, time-series forecasting, and baseline comparisons.
+- **Data Contained:** Hourly/daily/weekly occupancy patterns, seasonal demand curves, historical queue times, spot-finding success rates by time window, day-of-week behavioral patterns.
+- **Update Frequency:** Daily batch aggregation from operational databases; seasonal pattern recalculation on weekly/monthly cycles.
+- **Related Questions:** Q2, Q3, Q4, Q9, Q13
 
-**Database 3: [Name]**
+**Database 5: Prediction Model**
+- **Purpose:** Stores the outputs, accuracy metrics, and configuration of the ML prediction engine that forecasts parking availability, queue times, and failure probabilities.
+- **Data Contained:** Model prediction outputs (probability scores, queue time forecasts), accuracy validation metrics (precision, recall, error rates), model versioning data, inference latency logs.
+- **Update Frequency:** Real-time for prediction outputs; daily/weekly for accuracy metrics and model retraining logs.
+- **Related Questions:** Q1, Q4, Q7, Q10, Q14
 
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
+**Database 6: Config**
+- **Purpose:** Holds system configuration parameters, operational thresholds, and geographic reference data that govern system behavior and decision boundaries.
+- **Data Contained:** Performance thresholds (e.g., 1.5s retrieval limit), parking lot coordinates and capacity definitions, notification trigger parameters, queue spike detection thresholds, peak hour schedule definitions.
+- **Update Frequency:** On-demand (manual updates by system administrators); infrequent changes.
+- **Related Questions:** Q1, Q5, Q9, Q13
 
-**Database 4: [Name]**
+**Database 7: Feedback (Speculative)**
+- **Purpose:** Captures post-trip outcome data and user responses to system recommendations, enabling closed-loop validation of predictions and recommendation effectiveness.
+- **Data Contained:** Actual parking outcomes vs. predictions, user responses to desist recommendations (complied/ignored), notification acknowledgment logs, user satisfaction signals, recommendation accuracy records.
+- **Update Frequency:** Event-driven (populated after each trip completion or recommendation interaction); may require user action.
+- **Related Questions:** Q3, Q6, Q7, Q10, Q14
 
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
-
-**Database 5: [Name]**
-
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
-
-**Database 6: [Name]**
-
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
-
-**Database 7: [Name]**
-
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
-
-**Database 8: [Name]**
-
-- **Purpose:** [Description of purpose]
-- **Data Contained:** [Types of data]
-- **Update Frequency:** [How often updated]
-- **Related Questions:** [Q#, Q#, ...]
+**Database 8: External (Speculative)**
+- **Purpose:** Integrates third-party data for monetization features, including nearby merchant partnerships, reward program inventories, and alternative parking facility information.
+- **Data Contained:** Campus merchant catalog and partnership terms, reward/discount inventories, nearby alternative parking facility data (location, capacity, pricing), advertising platform configurations.
+- **Update Frequency:** Periodic batch sync (weekly/monthly from partner APIs); on-demand for campaign updates.
+- **Related Questions:** Q10, Q13
 
 ---
 
 ### 7.4 Visualizations and Outputs
 
-**Visualization 1: [Name]**
+**Visualization 1: Retrieval Time Line Chart (V1)**
+- **Type:** Chart (time-series line chart with threshold overlay)
+- **Audience:** DevOps engineers, backend developers, system administrators
+- **Purpose:** Monitors sensor-to-engine data retrieval latency against the 1.5s performance threshold, enabling rapid identification of degradation during peak hours.
+- **Data Sources:** Sensor Logs, Prediction Model, Config
+- **Operations Required:** Join sensor communication timestamps with prediction engine receipt timestamps to compute per-request latency. Calculate rolling averages (mean, p50, p95, p99) over sliding time windows. Compare aggregated latency values against the configured 1.5s threshold from Config. Filter and group by peak-hour schedule definitions to isolate violation frequency during critical periods.
+- **Related Questions:** Q1
 
-- **Type:** [Dashboard/Chart/Report/Notification/Other]
-- **Audience:** [Target users/stakeholders]
-- **Purpose:** [What insight it provides]
-- **Data Sources:** [Databases used]
-- **Related Questions:** [Q#, Q#, ...]
+**Visualization 2: Spot Probability Indicator (V2)**
+- **Type:** Dashboard element (color-coded percentage display)
+- **Audience:** End users (parking app users)
+- **Purpose:** Communicates the real-time probability of securing a parking spot within 10 minutes using an intuitive green/yellow/red color scheme to support departure decisions.
+- **Data Sources:** Sensor Logs, Historical, Trips
+- **Operations Required:** Feed current real-time occupancy from sensors and active inbound trip count into the ML forecasting model. Cross-reference with historical day-of-week and time-of-day arrival-to-spot-found distributions. Compute a 10-minute-ahead probability score with confidence intervals. Map the resulting probability to color-coded thresholds (green ≥70%, yellow 40–69%, red <40%).
+- **Related Questions:** Q2
 
-**Visualization 2: [Name]**
+**Visualization 3: Departure Time Notification (V3)**
+- **Type:** Notification (push notification)
+- **Audience:** End users (frequent 7–9 AM arrivals)
+- **Purpose:** Proactively recommends an optimal departure time to maximize parking success, delivered as an actionable push notification.
+- **Data Sources:** Users, Historical, Feedback
+- **Operations Required:** Segment users by historical arrival frequency within the 7–9 AM window. Aggregate historical spot-finding success rates bucketed by departure time (e.g., 5-minute intervals). Incorporate feedback outcome data to weight recent accuracy. Identify the departure window with the highest success probability and acceptable wait time. Generate a personalized push notification with the recommended departure time.
+- **Related Questions:** Q3
 
-- **Type:** [Dashboard/Chart/Report/Notification/Other]
-- **Audience:** [Target users/stakeholders]
-- **Purpose:** [What insight it provides]
-- **Data Sources:** [Databases used]
-- **Related Questions:** [Q#, Q#, ...]
+**Visualization 4: Low Availability Banner (V4)**
+- **Type:** Notification (in-app banner)
+- **Audience:** End users (active app users considering a trip)
+- **Purpose:** Warns users when predicted failure probability exceeds the desist threshold during long queue conditions, helping them avoid wasted trips.
+- **Data Sources:** Prediction Model, Sensor Logs, Historical
+- **Operations Required:** Monitor real-time queue time predictions from the model and compare against the 15-minute queue threshold. When exceeded, compute the failure probability by correlating current sensor occupancy state with historical outcomes under similar queue conditions. Evaluate whether the failure probability crosses the configured desist threshold. Trigger an in-app banner when both conditions are met simultaneously.
+- **Related Questions:** Q4
 
-**Visualization 3: [Name]**
+**Visualization 5: Queue Spike Alert (V5)**
+- **Type:** Notification (push notification)
+- **Audience:** End users (currently en route to SD building)
+- **Purpose:** Alerts users in active trips when queue conditions have deteriorated drastically, giving them enough distance to reroute to alternative parking.
+- **Data Sources:** Trips, Config
+- **Operations Required:** Continuously compute minute-by-minute queue length deltas and detect spikes exceeding 50% growth within a 5-minute window. For each user in an active trip, calculate real-time distance and estimated travel time to SD building using GPS coordinates. Compare against the configured distance threshold from Config. Trigger a push notification only for users beyond the threshold distance, ensuring they have sufficient time to reroute.
+- **Related Questions:** Q5
 
-- **Type:** [Dashboard/Chart/Report/Notification/Other]
-- **Audience:** [Target users/stakeholders]
-- **Purpose:** [What insight it provides]
-- **Data Sources:** [Databases used]
-- **Related Questions:** [Q#, Q#, ...]
+**Visualization 6: Feature Adoption Dashboard (V6)**
+- **Type:** Dashboard (pie chart + bar charts)
+- **Audience:** Product managers, UX designers
+- **Purpose:** Segments users by prediction-checking vs. trip-telemetry usage to identify adoption friction and evaluate whether passive tracking requirements suppress engagement.
+- **Data Sources:** Users, Feedback
+- **Operations Required:** Classify users into cohorts based on feature interaction logs: prediction-only viewers, trip-telemetry activators, both, and neither. Calculate the viewer-to-activator ratio. Cross-reference with tracking consent opt-in data and A/B test results (if available) to estimate projected adoption lift from removing passive tracking requirements. Aggregate feedback responses on tracking concerns to contextualize quantitative findings.
+- **Related Questions:** Q6
 
-**Visualization 4: [Name]**
+**Visualization 7: Compliance Outcome Chart (V7)**
+- **Type:** Chart (stacked bar chart with overlay line)
+- **Audience:** Product managers, data scientists
+- **Purpose:** Compares desist-vs-proceed rates and actual parking success against predictions during high congestion, validating warning system effectiveness and identifying false alarm rates.
+- **Data Sources:** Trips, Sensor Logs, Feedback, Prediction Model
+- **Operations Required:** Filter trips that received high-congestion warnings. Partition into desisted vs. proceeded groups using trip outcome data. For the proceeded group, join actual parking outcomes from feedback with the original prediction scores. Calculate actual success rates, true positive rate, and false alarm rate. Overlay the predicted failure probability line against the stacked actual-outcome bars to visualize prediction calibration.
+- **Related Questions:** Q7
 
-- **Type:** [Dashboard/Chart/Report/Notification/Other]
-- **Audience:** [Target users/stakeholders]
-- **Purpose:** [What insight it provides]
-- **Data Sources:** [Databases used]
-- **Related Questions:** [Q#, Q#, ...]
+**Visualization 8: UI Engagement Heatmap (V8)**
+- **Type:** Dashboard (heatmap + bar ranking)
+- **Audience:** UX designers, product managers
+- **Purpose:** Identifies which dashboard elements receive the least user interaction, flagging candidates for redesign or removal based on quantitative engagement data.
+- **Data Sources:** Users
+- **Operations Required:** Aggregate click counts, dwell time, and scroll depth per UI element from user interaction event logs. Normalize engagement metrics across elements to account for screen position bias. Segment by user type and usage frequency. Rank elements by composite engagement score and generate a heatmap of interaction density overlaid on the dashboard layout. Apply statistical significance testing to confirm low-engagement patterns are not due to sample size.
+- **Related Questions:** Q8
 
-[Add more visualizations as needed]
+**Visualization 9: Demand Intelligence Report (V9)**
+- **Type:** Report (BI report with heatmaps and utilization curves)
+- **Audience:** Business development, university administration, external data buyers
+- **Purpose:** Packages anonymized demand patterns and capacity utilization data into a monetizable intelligence product for urban planning consultants and smart city companies.
+- **Data Sources:** Sensor Logs, Trips, Historical, Config
+- **Operations Required:** Aggregate occupancy data across all monitored facilities at hourly, daily, weekly, and seasonal granularities. Compute capacity utilization curves (peak, average, minimum) per facility using lot capacity from Config. Correlate trip flow patterns between facilities to identify demand redistribution dynamics. Anonymize and package temporal-spatial demand heatmaps with utilization rate trends into a structured BI report format suitable for external consumption.
+- **Related Questions:** Q9
+
+**Visualization 10: Gamification Impact Panel (V10)**
+- **Type:** Dashboard (multi-panel: gauge + graph + calculator)
+- **Audience:** Product managers, business development, finance
+- **Purpose:** Tracks desist compliance rates, measures prediction accuracy improvements from feedback loops, and models revenue potential from merchant partnerships and gamification incentives.
+- **Data Sources:** Feedback, Sensor Logs, Prediction Model, External
+- **Operations Required:** Calculate desist compliance rate from notification delivery and user response logs, segmented by user demographics. Measure prediction accuracy delta (before vs. after feedback loop integration) by comparing model outputs against actual sensor-confirmed outcomes over time. Run a revenue simulation using merchant partnership terms from External, projected reward redemption rates, and estimated user participation to produce ROI projections for the gamification system.
+- **Related Questions:** Q10
+
+**Visualization 11: Crash Analysis Report (V11)**
+- **Type:** Report (table + frequency bar chart)
+- **Audience:** Mobile developers, QA engineers
+- **Purpose:** Identifies which app screens and features cause crashes, their frequency, and triggering conditions, enabling prioritized bug fixing by severity and user impact.
+- **Data Sources:** Users, Sensor Logs
+- **Operations Required:** Parse crash reporting logs and group by screen/feature where the crash originated. Extract and deduplicate stack traces to identify unique crash signatures. Correlate with user interaction event sequences preceding each crash to identify triggering conditions. Join with device/OS metadata to detect platform-specific patterns. Rank crash groups by frequency and affected user count, and categorize by severity (critical, major, minor) based on user impact scope.
+- **Related Questions:** Q11
+
+**Visualization 12: Screen Dwell Time Ranking (V12)**
+- **Type:** Chart (ranked bar chart with exit rate overlay)
+- **Audience:** UX designers, product managers
+- **Purpose:** Ranks all app screens by mean dwell time to identify the most and least used screens, revealing navigation bottlenecks and underperforming screens with high exit rates.
+- **Data Sources:** Users
+- **Operations Required:** Compute entry and exit timestamps per screen view from session analytics logs. Calculate mean, median, and standard deviation of dwell time per screen. Determine exit rate per screen (sessions that ended on that screen divided by total screen views). Segment results by user type and usage pattern cohorts. Rank screens by average dwell time and overlay exit rate to distinguish between screens with high engagement (long dwell, low exit) and screens causing user drop-off (long dwell, high exit).
+- **Related Questions:** Q12
+
+**Visualization 13: Peak Occupancy Timeline with Nearby Parking (V13)**
+- **Type:** Dashboard (timeline chart + partner parking list)
+- **Audience:** Business development, university administration, advertising partners
+- **Purpose:** Pinpoints exact moments when SD building reaches full capacity and maps nearby alternative parking options, enabling targeted advertising notifications and partner revenue generation.
+- **Data Sources:** Sensor Logs, Historical, External, Config
+- **Operations Required:** Analyze minute-by-minute occupancy data against lot capacity from Config to detect full-capacity transition points. Aggregate historical data to compute average onset time, duration, and confidence intervals of full-capacity periods by day of week and season. Join with External database to inventory nearby alternative parking facilities with their real-time capacity, pricing, and distance. Package full-capacity windows with matched alternative parking options to define advertising notification triggers and target audience sizing.
+- **Related Questions:** Q13
+
+**Visualization 14: Prediction Accuracy Diff Chart (V14)**
+- **Type:** Chart (time-series difference chart)
+- **Audience:** Data scientists, product managers, QA engineers
+- **Purpose:** Compares displayed available spots and queue estimates against ground-truth sensor data over time, quantifying prediction drift and informing when model recalibration is needed.
+- **Data Sources:** Sensor Logs, Prediction Model, Feedback
+- **Operations Required:** Align predicted available spot counts and queue estimates (from Prediction Model) with ground-truth values confirmed by sensor readings at matching timestamps. Compute the signed difference (predicted − actual) for both spots and queue length at regular intervals. Apply rolling-window smoothing to detect systematic drift trends versus random noise. Incorporate user-reported feedback outcomes as an additional ground-truth signal. Flag periods where the absolute error exceeds acceptable tolerance thresholds, indicating the model requires recalibration.
+- **Related Questions:** Q14
 
 ---
 
