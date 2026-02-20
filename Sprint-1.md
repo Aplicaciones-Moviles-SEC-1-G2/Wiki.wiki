@@ -1022,6 +1022,7 @@ When parking reaches full capacity or high demand levels.
 ### 9.2 Scenario 2: Availability
 
 <img width="1919" src="https://github.com/user-attachments/assets/6f8e16cf-5711-41ef-b227-dcfd07b005b6" />
+<img width="1919" src="https://github.com/user-attachments/assets/f2689c41-0bf0-4cd6-9cee-1ac061bd74d6" />
 
 ---
 
