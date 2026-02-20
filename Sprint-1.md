@@ -1068,19 +1068,19 @@ When parking reaches full capacity or high demand levels.
 
 ### 9.10 Scenario 10: Accuracy
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/6a37969b-21f2-4f06-ba13-ee47fd6ea951" />
 
 ---
 
 ### 9.11 Scenario 11: Accesibility
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/59e50a0c-54a6-4061-9825-ecbcac242c54" />
 
 ---
 
 ### 9.12 Scenario 12: Efficiency
 
-<img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/39f6728e-f2c6-475e-b9f1-dcf668e48d32" />
 
 ---
 
