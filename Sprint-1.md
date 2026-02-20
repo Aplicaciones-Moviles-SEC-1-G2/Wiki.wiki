@@ -763,127 +763,185 @@ Accuracy metrics for both available spots count and queue length estimates, incl
 
 ## 8. Functional Scenarios
 
-### 8.1 Scenario 1: [Title]
+# 🚗 Smart Parking System – Functional Scenarios
 
-**Scenario Name:** [Full descriptive name]
+## 1. License Plate Recognition on Entry
 
-**User Action:**
+**Scenario:**  
+When a vehicle enters the parking facility, the system detects and identifies the car using License Plate Recognition (LPR).
 
-[Describe what action the user takes to initiate this scenario]
-
-**System Response:**
-
-[Describe how the system responds to the user's action, including:
-- Immediate feedback
-- Data retrieval/processing
-- UI updates
-- Business logic execution]
-
-**Execution Context:**
-
-[Describe the context in which this scenario occurs:
-- App state
-- Environmental conditions
-- User prerequisites
-- Pre-conditions
-- Post-conditions]
-
-**Outcome:**
-
-[Describe the expected outcome and how the user's goal is achieved]
+**System Behavior:**
+- Capture license plate via camera.
+- Match plate with user account (if registered).
+- Log entry timestamp.
+- Assign a parking spot automatically.
+- Update real-time occupancy count.
 
 ---
 
-### 8.2 Scenario 2: [Title]
+## 2. License Plate Recognition on Exit
 
-**Scenario Name:** [Full descriptive name]
+**Scenario:**  
+When a vehicle exits the facility, the system detects the license plate and calculates parking duration.
 
-**User Action:**
-
-[Describe what action the user takes to initiate this scenario]
-
-**System Response:**
-
-[Describe how the system responds to the user's action, including:
-- Immediate feedback
-- Data retrieval/processing
-- UI updates
-- Business logic execution]
-
-**Execution Context:**
-
-[Describe the context in which this scenario occurs:
-- App state
-- Environmental conditions
-- User prerequisites
-- Pre-conditions
-- Post-conditions]
-
-**Outcome:**
-
-[Describe the expected outcome and how the user's goal is achieved]
+**System Behavior:**
+- Capture license plate at exit gate.
+- Retrieve entry timestamp.
+- Calculate total parking duration.
+- Update spot as available.
+- Remove vehicle from active occupancy.
 
 ---
 
-### 8.3 Scenario 3: [Title]
+## 3. Automatic Spot Availability Update
 
-**Scenario Name:** [Full descriptive name]
+**Scenario:**  
+When a car enters or exits, the system updates spot availability instantly.
 
-**User Action:**
-
-[Describe what action the user takes to initiate this scenario]
-
-**System Response:**
-
-[Describe how the system responds to the user's action, including:
-- Immediate feedback
-- Data retrieval/processing
-- UI updates
-- Business logic execution]
-
-**Execution Context:**
-
-[Describe the context in which this scenario occurs:
-- App state
-- Environmental conditions
-- User prerequisites
-- Pre-conditions
-- Post-conditions]
-
-**Outcome:**
-
-[Describe the expected outcome and how the user's goal is achieved]
+**System Behavior:**
+- Mark spot as occupied on entry.
+- Mark spot as available on exit.
+- Recalculate:
+  - Total available spots
+  - Occupancy percentage
+  - Queue estimates
 
 ---
 
-### 8.4 Scenario 4: [Title]
+## 4. Real-Time Availability Display
 
-**Scenario Name:** [Full descriptive name]
+**Scenario:**  
+Users open the app to check current parking availability.
 
-**User Action:**
+**System Behavior:**
+- Display total spots and available spots.
+- Show live occupancy progress bar.
+- Update automatically when state changes.
 
-[Describe what action the user takes to initiate this scenario]
+---
 
-**System Response:**
+## 5. GPS-Based Queue Detection
 
-[Describe how the system responds to the user's action, including:
-- Immediate feedback
-- Data retrieval/processing
-- UI updates
-- Business logic execution]
+**Scenario:**  
+The system estimates the number of cars in queue based on GPS tracking of users approaching the parking area.
 
-**Execution Context:**
+**System Behavior:**
+- Detect users within a predefined geofence.
+- Identify users moving toward the parking.
+- Count vehicles within queue radius.
+- Display queue length dynamically.
 
-[Describe the context in which this scenario occurs:
-- App state
-- Environmental conditions
-- User prerequisites
-- Pre-conditions
-- Post-conditions]
+---
 
-**Outcome:**
+## 6. Estimated Waiting Time Calculation
 
-[Describe the expected outcome and how the user's goal is achieved]
+**Scenario:**  
+The system estimates waiting time based on queue length and average vehicle exit rate.
+
+**System Behavior:**
+- Calculate turnover rate (cars exiting per minute).
+- Multiply by queue length.
+- Display:
+
+  > Estimated Wait Time: X minutes
+
+---
+
+## 7. Distance-Based Reservation Restriction
+
+**Scenario:**  
+A user attempts to reserve a spot while being too far from the parking facility.
+
+**System Behavior:**
+- Calculate GPS distance to parking.
+- If beyond allowed threshold:
+  - Display message:
+  
+    > You are too far from this parking location to schedule your trip.
+  
+  - Disable reservation option.
+
+---
+
+## 8. Reservation with Arrival Validation
+
+**Scenario:**  
+A user within allowed distance reserves a spot.
+
+**System Behavior:**
+- Temporarily lock a spot.
+- Start arrival countdown timer.
+- Monitor user’s GPS movement.
+- If user fails to approach within time window:
+  - Cancel reservation.
+  - Release spot.
+
+---
+
+## 9. Automatic Parking Fee Calculation
+
+**Scenario:**  
+When a vehicle exits, the system calculates the payment amount.
+
+**System Behavior:**
+- Calculate duration: Exit time – Entry time.
+- Apply pricing model:
+  - Hourly rate
+  - Fractional billing
+  - Daily cap (if applicable)
+- Display total charge in app.
+
+---
+
+## 10. Digital Payment Processing
+
+**Scenario:**  
+Before exiting, the user must complete payment.
+
+**System Behavior:**
+- Show total amount due.
+- Allow payment via:
+  - Credit/Debit card
+  - Digital wallet
+- Confirm payment.
+- Open exit gate automatically after successful transaction.
+
+---
+
+## 11. Automatic Receipt Generation
+
+**Scenario:**  
+After successful payment, the system generates a digital receipt.
+
+**System Behavior:**
+- Generate receipt including:
+  - License plate
+  - Entry time
+  - Exit time
+  - Total duration
+  - Total amount paid
+- Store receipt in user’s history.
+- Send email or in-app receipt copy.
+
+---
+
+## 12. Overcapacity and Demand Alert System
+
+**Scenario:**  
+When parking reaches full capacity or high demand levels.
+
+**System Behavior:**
+- Display:
+
+  > Parking Full
+
+- Continue estimating queue time.
+- Notify approaching users:
+
+  > High demand detected. Consider alternative parking.
+
+
+
 
 ---
 
