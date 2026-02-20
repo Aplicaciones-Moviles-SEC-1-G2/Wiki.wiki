@@ -1015,6 +1015,7 @@ When parking reaches full capacity or high demand levels.
 ### 9.1 Scenario 1: Performance
 
 <img width="1919" src="https://github.com/user-attachments/assets/751ff990-0518-4bc1-abbc-7cf0383e2884" />
+<img width="1919" src="https://github.com/user-attachments/assets/ed2aa39c-bf4f-47a3-a890-906de49b78ff" />
 
 ---
 
