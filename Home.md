@@ -12,7 +12,7 @@ Welcome to our project wiki. Here you will find all documentation, design proces
 * Diego Juan Vicente Benavides Rocha
 ---
 
-## Sprint 1
+## [[Sprint 1]]
 
 * **[[MS1]]**
 * **[[MS2]]** 
