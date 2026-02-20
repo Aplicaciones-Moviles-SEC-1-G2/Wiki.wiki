@@ -1036,54 +1036,63 @@ When parking reaches full capacity or high demand levels.
 ### 9.4 Scenario 4: Usability
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
+<img width="1919" src="https://github.com/user-attachments/assets/bd9b64c7-493c-44f7-92fd-329a5638a698" />
 
 ---
 
 ### 9.5 Scenario 5: Reliability
 
 <img width="1919" src="https://github.com/user-attachments/assets/50f39d8a-8020-4d28-88dd-e54c0ceb6922" />
+<img width="1919" src="https://github.com/user-attachments/assets/6a34359d-b403-4aa2-9f67-e9e48c05317e" />
 
 ---
 
 ### 9.6 Scenario 6: Security
 
 <img width="1919" src="https://github.com/user-attachments/assets/9c18e6fd-2ae0-4134-a5be-25e3cba3f23a" />
+<img width="1919" src="https://github.com/user-attachments/assets/ff347cf8-077f-44cd-b102-453945fff4c0" />
 
 ---
 
 ### 9.7 Scenario 7: Maintainability
 
 <img width="1919" src="https://github.com/user-attachments/assets/762e004d-6eb2-4971-b33b-aea0fa816d5a" />
+<img width="1919" src="https://github.com/user-attachments/assets/37802254-f40a-438e-95c7-ad4cc34731d8" />
 
 ---
 
 ### 9.8 Scenario 8: Modifiability
 
 <img width="1919" src="https://github.com/user-attachments/assets/1ceb836b-1650-40b9-9aaa-593b53196f74" />
+<img width="1919" src="https://github.com/user-attachments/assets/c7e14963-07f5-4043-9864-f852cae94eb1" />
 
 ---
 
 ### 9.9 Scenario 9: Interoperability
 
 <img width="1919" src="https://github.com/user-attachments/assets/d8c4e79f-c0e8-43bc-afe2-c1ee5a0f02ec" />
+<img width="1919" src="https://github.com/user-attachments/assets/9a26daeb-57de-46ee-b952-1fe2413b6e2c" />
 
 ---
 
 ### 9.10 Scenario 10: Accuracy
 
 <img width="1919" src="https://github.com/user-attachments/assets/6a37969b-21f2-4f06-ba13-ee47fd6ea951" />
+<img width="1919" src="https://github.com/user-attachments/assets/8c5d91ad-2536-4b7e-a7c0-7a247b38fe7b" />
 
 ---
 
 ### 9.11 Scenario 11: Accesibility
 
 <img width="1919" src="https://github.com/user-attachments/assets/59e50a0c-54a6-4061-9825-ecbcac242c54" />
+<img width="1919" src="https://github.com/user-attachments/assets/5a57a097-a67f-4f8b-92b6-f9517df233a1" />
 
 ---
 
 ### 9.12 Scenario 12: Efficiency
 
 <img width="1919" src="https://github.com/user-attachments/assets/39f6728e-f2c6-475e-b9f1-dcf668e48d32" />
+<img width="1919" src="https://github.com/user-attachments/assets/2231e263-39c3-41de-be07-6d091e564b2d" />
 
 ---
 
