@@ -55,13 +55,58 @@
 
 ### 1.1 Selected Problem
 
-**Problem Statement:**
+1.1 Problem Description
+Context and Background
 
-[Insert detailed description of the selected problem, including:
-- Context and background
-- Affected users/stakeholders
-- Current pain points
-- Impact and severity]
+The SD Building at Universidad de los Andes has a limited number of parking spaces exclusively available to authorized members of the university, including students and professors. Due to high demand during peak hours, parking availability becomes uncertain and inefficiently managed.
+
+Currently, there is no real-time visibility of available parking spots, no structured reservation mechanism, and no data-driven management system. This results in congestion, unnecessary circulation of vehicles, and user frustration.
+
+The problem emerges from the mismatch between limited infrastructure and the lack of digital coordination tools to optimize its usage.
+
+### Affected Users / Stakeholders
+
+* Regular students who commute daily by car
+
+* Professors (full-time and occasional)
+
+* University administrative staff
+
+* Campus mobility planners
+
+* Security personnel managing access
+
+### Indirect stakeholders:
+
+* Other campus users affected by traffic congestion
+
+* The university sustainability office
+
+### Current Pain Points
+
+* Uncertainty about parking availability before arriving
+
+* Time wasted circulating inside the parking lot
+
+* Increased stress and risk of arriving late to classes or meetings
+
+* Lack of fairness perception in parking allocation
+
+* No access to historical occupancy data for planning purposes
+
+### Impact and Severity
+
+* Increased vehicle congestion inside and around the SD building
+
+* Higher fuel consumption and carbon emissions
+
+* Reduced punctuality and productivity
+
+* Inefficient use of limited parking infrastructure
+
+* Lack of data for institutional mobility decisions
+
+* The severity is moderate to high during peak hours, particularly early mornings and mid-day class transitions.
 
 ---
 
@@ -69,35 +114,207 @@
 
 **Solution Overview:**
 
-[Insert detailed description of the proposed solution, including:
-- Solution approach
-- Key features
-- How it addresses the problem
-- Expected outcomes]
+### Solution Overview
 
-**Solution Scope:**
+The proposed solution is the SD Smart Parking App, a mobile application designed to optimize the management and usage of parking spaces in the SD building.
 
-[Define the scope of the solution]
+The app provides real-time visibility of parking occupancy, controlled reservation functionality, and usage analytics for institutional decision-making.
+
+### Solution Approach
+
+The solution follows a digital coordination approach:
+
+* Capture parking entry and exit data.
+
+* Process occupancy information in real time.
+
+* Display availability through a mobile interface.
+
+* Enable controlled reservations under predefined rules.
+
+* Generate structured data for analysis.
+
+* The system is designed to be secure, privacy-conscious, and aligned with university policies.
+
+### Key Features
+
+* Real-time parking availability display
+
+* Reservation system with usage limits
+
+* User authentication restricted to university members
+
+* Historical occupancy visualization
+
+* Administrative analytics dashboard
+
+* Notification system for reservation reminders
+
+* How It Addresses the Problem
+
+* Reduces uncertainty by providing real-time visibility
+
+* Minimizes unnecessary circulation inside the parking lot
+
+* Promotes fairness through structured reservation policies
+
+* Enables data-driven planning for campus mobility
+
+* Improves user experience and reduces stress
+
+### Expected Outcomes
+
+* Reduced time spent searching for parking
+
+* Lower congestion during peak hours
+
+* Improved punctuality
+
+* Better institutional mobility planning
+
+* Measurable reduction in internal vehicle circulation
+
+### Solution Scope
+
+Included in Scope:
+
+* Mobile application for students and professors
+
+* Real-time occupancy system
+
+* Reservation logic with fairness constraints
+
+* Analytics dashboard for administrators
+
+* Secure authentication using university credentials
+
+### Out of Scope (Initial Phase):
+
+* Physical infrastructure expansion
+
+* Integration with city-wide parking systems
+
+* Payment processing (parking remains institutional)
+
+* External user access
+
+* The project is limited to the SD building parking facility.
 
 ---
 
 ### 1.3 Revenue Model
 
-[Insert revenue model details, including:
-- Revenue streams
-- Pricing strategy
-- Cost structure
-- Financial projections]
+Since this solution is designed for institutional use within Universidad de los Andes, the revenue model is internal and service-based rather than commercial.
+
+### Revenue Streams
+
+Institutional funding from the university
+
+* Internal allocation from campus mobility budget
+
+* Potential integration into student service technology fees
+
+### Future potential:
+
+* Replication in other university buildings
+
+* Licensing to other universities
+
+### Pricing Strategy
+
+* No direct cost to students or professors
+
+* Budget allocation through university operational funds
+
+* Cost justified through efficiency gains and sustainability improvements
+
+### Cost Structure
+
+* Initial development costs (engineering and design)
+
+* Cloud infrastructure and hosting
+
+* Data security implementation
+
+* Maintenance and updates
+
+* Administrative dashboard integration
+
+* Financial Projections (Conceptual)
+
+### Short-term:
+
+* Initial investment in development and infrastructure
+
+### Medium-term:
+
+* Cost savings from optimized space utilization
+
+* Reduced need for physical expansion
+
+### Long-term:
+
+* Scalable deployment to additional buildings
+
+* Improved institutional planning efficiency
 
 ---
 
 ### 1.4 Value Proposition
 
-[Insert value proposition details, including:
-- Customer benefits
-- Competitive advantages
-- Key differentiators
-- Success metrics]
+### Customer Benefits
+
+### For Students and Professors:
+
+* Reduced uncertainty
+
+* Time savings
+
+* Lower stress
+
+* Improved punctuality
+
+### For the University:
+
+* Data-driven decision-making
+
+* Better infrastructure optimization
+
+* Sustainability improvements
+
+* Competitive Advantages
+
+* Tailored specifically to SD building context
+
+* Restricted access ensures fairness
+
+* Data-backed management capability
+
+* Designed with ethical and privacy considerations
+
+* Key Differentiators
+
+* Combines real-time occupancy and reservation system
+
+* Integrates analytics for institutional use
+
+* Designed under academic design thinking methodology
+
+* Focused on fairness and sustainability
+
+### Success Metrics
+
+* Reduction in average parking search time
+
+* Decrease in peak-hour internal congestion
+
+* User satisfaction levels
+
+* Reservation system fairness metrics
+
+* Data accuracy rate
+
+* Adoption rate among authorized members
 
 ---
 
