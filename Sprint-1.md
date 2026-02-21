@@ -518,109 +518,29 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 
 ### 4.1 Persona 1: [Name]
 
-**Demographic Information:**
-- Age: [Age range]
-- Occupation: [Occupation]
-- Education: [Education level]
-- Tech Proficiency: [Level]
-
-**Background:**
-
-[Describe persona background]
-
-**Goals:**
-
-[List primary and secondary goals]
-
-**Pain Points:**
-
-[List main pain points]
-
-**Motivations:**
-
-[Describe what motivates this persona]
-
-**Behaviors:**
-
-[Describe typical behaviors]
+<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/ff51ee14-d25a-4f90-a435-956538191653" />
 
 ---
 
 ### 4.2 Persona 2: [Name]
 
-**Demographic Information:**
-- Age: [Age range]
-- Occupation: [Occupation]
-- Education: [Education level]
-- Tech Proficiency: [Level]
+<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/e7687f9e-7eec-4a0e-b7e6-11bb8b51653c" />
 
-**Background:**
-
-[Describe persona background]
-
-**Goals:**
-
-[List primary and secondary goals]
-
-**Pain Points:**
-
-[List main pain points]
-
-**Motivations:**
-
-[Describe what motivates this persona]
-
-**Behaviors:**
-
-[Describe typical behaviors]
 
 ---
 
 ### 4.3 Persona 3: [Name]
 
-**Demographic Information:**
-- Age: [Age range]
-- Occupation: [Occupation]
-- Education: [Education level]
-- Tech Proficiency: [Level]
+<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/c7982f0f-c710-4cb7-9f7b-fd6640564ec2" />
 
-**Background:**
-
-[Describe persona background]
-
-**Goals:**
-
-[List primary and secondary goals]
-
-**Pain Points:**
-
-[List main pain points]
-
-**Motivations:**
-
-[Describe what motivates this persona]
-
-**Behaviors:**
-
-[Describe typical behaviors]
 
 ---
 
 ### 4.4 Analytics Persona
 
-**Role:** [Analytics Role]
+<img width="1522" height="2006" alt="image" src="https://github.com/user-attachments/assets/e84c0ad7-d2b0-4974-ad37-db5dc7b1354d" />
 
-**Responsibilities:**
 
-[List key responsibilities]
-
-**Goals:**
-
-[List analytics-related goals]
-
-**Key Questions:**
-
-[List key questions this persona needs answered]
 
 ---
 
