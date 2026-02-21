@@ -1886,6 +1886,8 @@ When parking reaches full capacity or high demand levels.
 
 ---
 ### Ethics component
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_jimenezb_uniandes_edu_co/IQCetWPQx_TUQaXezErq7t7FAWeghUzX-CLzMR0RUTZJy0A?e=tYkUbb
 ---
 
 ## References and Additional Resources
