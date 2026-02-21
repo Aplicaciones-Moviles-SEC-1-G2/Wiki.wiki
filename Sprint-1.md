@@ -9,7 +9,6 @@
   - [2.2 PAS Scenarios](#22-pas-scenarios)
 - [3. Context Canvas](#3-context-canvas)
   - [3.1 Canvas Overview](#31-canvas-overview)
-  - [3.2 Canvas Diagram](#32-canvas-diagram)
 - [4. Personas](#4-personas)
   - [4.1 Persona 1: [Name]](#41-persona-1-name)
   - [4.2 Persona 2: [Name]](#42-persona-2-name)
@@ -515,19 +514,6 @@ Element 4 – Backend Services and Infrastructure
 The canvas ensures that the proposed solution is not viewed as an isolated mobile application, but as a complete socio-technical system embedded within the university ecosystem.
 
 ---
-
-### 3.2 Canvas Diagram
-
-![Context Canvas Diagram](https://github.com/[organization]/[repository]/assets/[image-path])
-
-[Include high-quality diagram of the context canvas showing all relevant actors, systems, and interactions]
-
-**Canvas Content Description:**
-
-[Detailed description of what the canvas represents and how each element relates to the solution]
-
----
-
 ## 4. Personas
 
 ### 4.1 Persona 1: [Name]
