@@ -601,7 +601,7 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 
 | Dimension | Content |
 |-----------|---------|
-| **Thinks** | [What does this persona think about? What are their concerns and preoccupations?] |
+| **Thinks** | ["There are very few electric parking spots"] |
 | **Sees** | [What does this persona see in their environment? What do they observe?] |
 | **Feels** | [What emotions does this persona experience? What are their attitudes?] |
 | **Does** | [What actions does this persona take? What behaviors do they exhibit?] |
