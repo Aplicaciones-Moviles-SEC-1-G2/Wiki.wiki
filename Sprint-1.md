@@ -538,7 +538,7 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 
 ### 4.4 Analytics Persona:
 
-<img width="1522" height="2006" alt="image" src="https://github.com/user-attachments/assets/e84c0ad7-d2b0-4974-ad37-db5dc7b1354d" />
+![Analytics Persona](https://github.com/user-attachments/assets/ada79a04-b64d-422f-9899-c7ac03eaca2d)
 
 
 
