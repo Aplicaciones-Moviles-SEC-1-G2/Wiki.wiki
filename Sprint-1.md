@@ -546,7 +546,7 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 
 ## 5. Empathy Maps
 
-### 5.1 Empathy Map - [Persona Name]
+### 5.1 Empathy Map - Claudio (Drives an fully electrical driven car)
 
 | Dimension | Content |
 |-----------|---------|
@@ -559,58 +559,58 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 
 **Connection to Problem:**
 
-This persona is a perfect validation of the central hypothesis of the project: the parking congestion is caused by the absence of adequate information and access management. The fact that this user is faced with wrong occupancy data and is compelled to arrive very early is a clear indication that the existing system is not able to convey the actual information about capacity. Moreover, their embarrassment about the traffic jam shows the external effects of the problem, which indicate how the internal parking congestion in the SD building affects the public mobility of the city and the students' performance in class.
+This empathy map is a good validation of the central hypothesis of the project: the parking congestion is caused by the absence of adequate information and access management. The fact that this user is faced with wrong occupancy data and is compelled to arrive very early is a clear indication that the existing system is not able to convey the actual information about capacity. Moreover, their embarrassment about the traffic jam shows the external effects of the problem, which indicate how the internal parking congestion in the SD building affects the public mobility of the city and the students' performance in class.
 
 ---
 
-### 5.2 Empathy Map - [Persona Name]
+### 5.2 Empathy Map - Alejandra (Drives a regular gasoline car)
 
 | Dimension | Content |
 |-----------|---------|
-| **Thinks** | [What does this persona think about? What are their concerns and preoccupations?] |
-| **Sees** | [What does this persona see in their environment? What do they observe?] |
-| **Feels** | [What emotions does this persona experience? What are their attitudes?] |
-| **Does** | [What actions does this persona take? What behaviors do they exhibit?] |
-| **Pains** | [What are the pains and frustrations experienced by this persona?] |
-| **Gains** | [What outcomes or benefits does this persona desire?] |
+| **Thinks** | -"I should leave earlier", -"Will I miss class", -"This is so inefficient" |
+| **Sees** | -Long car lines daily, -Friends arriving late stressed, -No real-time information anywhere |
+| **Feels** | -Anxious every morning, -Frustrared and powerless, -Exhausted before class starts |
+| **Does** | -Arrives 40 minutes earlier, -Get stuck in traffic jams, -Sometimes skips university entirely |
+| **Pains** | -The constant morning anxiety and emotional exhaustion experienced before classes even begin, -Wasting 40 extra minutes every single day just to account for unpredictable traffic jams and parking queues |
+| **Gains** | -A predictable and efficient morning commute that allows them to sleep longer instead of leaving 40 minutes early, -Access to reliable, real-time parking information anywhere to make smart decisions before leaving home|
 
 **Connection to Problem:**
 
-[Explain how this empathy map relates to the selected problem]
+This empathy map is a perfect example of the emotional and educational cost that the parking problem at the SD building has on students. The fact that a student feels the need to “sometimes skip university entirely” raises this problem from a simple nuisance to a serious impediment to education. Moreover, the user’s clear frustration with “no real-time information anywhere” explicitly justifies the need for a mobile app solution. The user’s experience of “long car lines” and feeling “powerless” confirms the hypothesis that the current system of access management is inefficient.
 
 ---
 
-### 5.3 Empathy Map - [Persona Name]
+### 5.3 Empathy Map - Juan Esteban (Drives a regular gasoline car)
 
 | Dimension | Content |
 |-----------|---------|
-| **Thinks** | [What does this persona think about? What are their concerns and preoccupations?] |
-| **Sees** | [What does this persona see in their environment? What do they observe?] |
-| **Feels** | [What emotions does this persona experience? What are their attitudes?] |
-| **Does** | [What actions does this persona take? What behaviors do they exhibit?] |
-| **Pains** | [What are the pains and frustrations experienced by this persona?] |
-| **Gains** | [What outcomes or benefits does this persona desire?] |
+| **Thinks** | -"Going after 7:30 am is like flipping a coin, -"If ther are more than 4 cars in line, it's not worth waiting", -"Why is parking so expensive if the payment machines are always broken" |
+| **Sees** | -External lines blocking public roads, -Agressive drivers attempting to cut in line, -Two-minute journeys that turn into ten-minute traffic jams |
+| **Feels** | -Stress when standing in line before a important class, -That finding parking is a matter of luck, -Frustration because you wasting valuable time. |
+| **Does** | -Arrive at 6:30 am to secure his spot and avoid problems, -If he see more than 4 cars, leave the line, -If can't get in, park elsewhere and walk to the university |
+| **Pains** | -The extreme stress and uncertainty of feeling that finding a parking spot is purely a "matter of luck" or a "coin toss", -Wasting valuable time stuck in street-blocking queues and dealing with aggressive drivers cutting in line, -The frustration of paying for an expensive service only to face broken payment machines and a highly inefficient exit process. |
+| **Gains** | -Real-time visibility of parking availability to eliminate the guesswork and make informed commuting decisions before getting stuck in a 10-minute traffic jam, -A streamlined and fully functional payment and exit system that justifies the high cost of the service. |
 
 **Connection to Problem:**
 
-[Explain how this empathy map relates to the selected problem]
+In this empathy map, we can see a good illustration of the "breaking point" of the user experience and the drastic spillover effect that the parking problem has on public infrastructure. The point that the user will abandon the line if they see "more than 4 cars" illustrates that the lack of prior information is a direct cause of wasted trips and traffic buildup. Moreover, the user's frustration with the broken payment machines highlights a secondary friction point, which illustrates that the access management problem is not only about getting in but also about the drastic inefficiencies of getting out.
 
 ---
 
-### 5.4 Empathy Map - [Persona Name]
+### 5.4 Empathy Map - Sofia (Drives a regular gas car)
 
 | Dimension | Content |
 |-----------|---------|
-| **Thinks** | ["There are very few electric parking spots"] |
-| **Sees** | [What does this persona see in their environment? What do they observe?] |
-| **Feels** | [What emotions does this persona experience? What are their attitudes?] |
-| **Does** | [What actions does this persona take? What behaviors do they exhibit?] |
-| **Pains** | [What are the pains and frustrations experienced by this persona?] |
-| **Gains** | [What outcomes or benefits does this persona desire?] |
+| **Thinks** | -"Will I actually find a parking spot today?", -"If I arrive late, I might miss my exam", -"Traffic could get worse at any moment" |
+| **Sees** | -A no spots available sing at the parking gate, -long lines of cars waiting to enter the campus, -Heavy traffic during early morning hours |
+| **Feels** | -Stressed and anxious before leaving home, -Frustrared when parking availability is uncertain, -Pressure due to time-sensitive classes or exams |
+| **Does** | -Checks traffic apps before leaving home, -Leaves earlier than necessary "just in case", -Looks for off-campus parking alternatives |
+| **Pains** | The intense anticipatory anxiety and stress experienced before even leaving the house due to pure uncertainty, -The severe academic pressure and fear of missing high-stakes events like exams because of unpredictable parking situations, -The deep frustration of navigating heavy morning traffic and waiting in long lines, only to be met with a "no spots available" sign right at the gate. |
+| **Gains** | Complete peace of mind and certainty regarding parking availability before ever turning the car key, -The ability to trust their commute time and arrive right on schedule for exams without needing a massive, unnecessary time buffer. |
 
 **Connection to Problem:**
 
-[Explain how this empathy map relates to the selected problem]
+This empathy map prefectly highlights the important "information gap" that exists in the current parking system. The user is already checking traffic apps before leaving, which shows that the user is eager to find digital solutions for their commute anxiety and is ready to implement a technology-based solution. However, since the general traffic apps do not display the availability of building parking spots, the user is still left with the crushing disappointment of seeing the "no spots available" sign when they have already contributed to the congestion themselves. This reinforces the absolute need for the app to supply this important piece of information before the user chooses to drive to campus.
 
 ---
 
