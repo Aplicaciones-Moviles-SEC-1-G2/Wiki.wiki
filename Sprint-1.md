@@ -47,7 +47,7 @@
 - [12. Design Justification - Personas, Empathy Maps, PAS, and Context Canvas](#12-design-justification---personas-empathy-maps-pas-and-context-canvas)
 - [13. Design Justification - Quality and Functional Scenarios](#13-design-justification---quality-and-functional-scenarios)
 - [14. Design Processes and Artifacts](#14-design-processes-and-artifacts)
-- [15. Ethics component](#Ethics component)
+- [15. Ethics component](#15-ethics-component)
 
 ---
 
