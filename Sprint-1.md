@@ -364,16 +364,155 @@ The diagram must meet the minimum number of items according to the group size:
 
 ## 3. Context Canvas
 
+<img alt="Contexcanvas2 0 drawio (1)" src="https://github.com/user-attachments/assets/3cf8b13e-ab7c-4ad0-a903-fe30fa4605af" />
+
+
 ### 3.1 Canvas Overview
 
-[Provide an overview of the Context Canvas, explaining the key actors, elements, and relationships within the solution context. Reference the MS3-O1 template requirements.]
+### Context Canvas Overview
 
-**Key Elements Included:**
+The Context Canvas provides a structured representation of the SD Smart Parking App ecosystem, identifying the key actors, technological components, external dependencies, environmental conditions, and constraints that define the solution context.
 
-- [Element 1]
-- [Element 2]
-- [Element 3]
-- [Element 4]
+### Following the MS3-O1 template requirements, the canvas illustrates:
+
+* The problem and solution statements
+
+* The prospective users (personas) and their interaction with the system
+
+* The mobile application layer and its internal logic
+
+* External applications and services the app depends on
+
+* Backend services and infrastructure components
+
+* Environmental conditions and constraints
+
+* The goal of the Context Canvas is to clearly define the boundaries of the system, identify all relevant stakeholders, and highlight technological, operational, and ethical dependencies before implementation.
+
+### Key Actors
+
+* The main actors within the solution context are:
+
+* Students (regular and occasional)
+
+* Professors (regular and occasional)
+
+* University administrators
+
+* IT infrastructure team
+
+### External service providers (e.g., navigation APIs, cloud hosting)
+
+### These actors interact either directly with the mobile application or indirectly through backend services and data systems.
+
+### Key Elements Included
+Element 1 – Personas and User Interaction Layer
+
+This element describes the prospective users and their behaviors:
+
+* Students and professors accessing parking
+
+* Their goals (reduce uncertainty, save time)
+
+* Their actions within the app (check availability, reserve, navigate)
+
+* It defines how human actors engage with the solution and establishes user-centered design considerations.
+
+Element 2 – Mobile Application Layer
+
+* This element represents the SD Smart Parking App itself:
+
+* Real-time availability display
+
+* Reservation logic
+
+* Navigation integration
+
+* User preference management
+
+* It also includes:
+
+* Data stored locally on the device
+
+* Information queried from the phone (GPS, connectivity, permissions)
+
+* UX constraints and performance limitations
+
+* This layer serves as the interface between users and backend services.
+
+Element 3 – External Systems and Services
+
+* This element identifies external technological dependencies, including:
+
+* University Single Sign-On (SSO) for authentication
+
+* Google Maps / Apple Maps APIs for navigation
+
+* Firebase Cloud Messaging for notifications
+
+* Cloud hosting providers
+
+* Parking sensors or entry/exit systems
+
+* These components are critical to system functionality but operate outside direct app control, introducing integration and reliability constraints.
+
+Element 4 – Backend Services and Infrastructure
+
+* This element defines the core system logic:
+
+* Parking Availability Service
+
+* Reservation Management Service
+
+* User Management Service
+
+* Analytics & Reporting Service
+
+* It also includes:
+
+* REST APIs
+
+* Database systems
+
+* Real-time processing mechanisms
+
+* Security protocols
+
+* Scalability architecture
+
+* This layer ensures data consistency, fairness policies, and institutional analytics capabilities.
+
+* Relationships Within the Context
+
+* The Context Canvas highlights the relationships between:
+
+* Users → interacting with → Mobile App
+
+* Mobile App → consuming → Backend APIs
+
+* Backend Services → integrating with → External systems
+
+* Backend Services → generating → Analytics for administrators
+
+* Additionally, environmental conditions (demand variability, connectivity limitations) and constraints (technical, operational, legal, ethical) influence every layer of the solution.
+
+### Alignment with MS3-O1 Template Requirements
+
+* This Context Canvas satisfies the MS3-O1 requirements by:
+
+* Clearly defining system boundaries
+
+* Identifying all relevant actors
+
+* Explicitly modeling external dependencies
+
+* Detailing constraints at user, app, and backend levels
+
+* Showing how value flows between components
+
+* Demonstrating awareness of technological, operational, and ethical dimensions
+
+The canvas ensures that the proposed solution is not viewed as an isolated mobile application, but as a complete socio-technical system embedded within the university ecosystem.
 
 ---
 
