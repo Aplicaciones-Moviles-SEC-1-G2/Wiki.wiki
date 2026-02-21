@@ -40,12 +40,6 @@
   - [9.2 Scenario 2: [Title]](#92-scenario-2-title)
   - [9.3 Scenario 3: [Title]](#93-scenario-3-title)
   - [9.4 Scenario 4: [Title]](#94-scenario-4-title)
-- [10. Business Model and Value Proposition](#10-business-model-and-value-proposition)
-  - [10.1 Business Model](#101-business-model)
-  - [10.2 Value Proposition](#102-value-proposition)
-- [11. Design Justification - Questions and VD Map](#11-design-justification---questions-and-vd-map)
-- [12. Design Justification - Personas, Empathy Maps, PAS, and Context Canvas](#12-design-justification---personas-empathy-maps-pas-and-context-canvas)
-- [13. Design Justification - Quality and Functional Scenarios](#13-design-justification---quality-and-functional-scenarios)
 - [14. Design Processes and Artifacts](#14-design-processes-and-artifacts)
 - [15. Ethics component](#15-ethics-component)
 
