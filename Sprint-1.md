@@ -1287,499 +1287,87 @@ When parking reaches full capacity or high demand levels.
 
 ## 9. Quality Scenarios
 
-### 9.1 Scenario 1: Performance
+### 9.1 Scenario 1:
 
 <img width="1919" src="https://github.com/user-attachments/assets/751ff990-0518-4bc1-abbc-7cf0383e2884" />
 <img width="1919" src="https://github.com/user-attachments/assets/ed2aa39c-bf4f-47a3-a890-906de49b78ff" />
 
 ---
 
-### 9.2 Scenario 2: Availability
+### 9.2 Scenario 2:
 
 <img width="1919" src="https://github.com/user-attachments/assets/6f8e16cf-5711-41ef-b227-dcfd07b005b6" />
 <img width="1919" src="https://github.com/user-attachments/assets/f2689c41-0bf0-4cd6-9cee-1ac061bd74d6" />
 
 ---
 
-### 9.3 Scenario 3: Scalability
+### 9.3 Scenario 3:
 
 <img width="1919" src="https://github.com/user-attachments/assets/23688390-20aa-4172-9747-5b7b501a66fa" />
 <img width="1919" src="https://github.com/user-attachments/assets/cd3dc641-05e3-4efb-ae1a-0319599478aa" />
 
 ---
 
-### 9.4 Scenario 4: Usability
+### 9.4 Scenario 4:
 
 <img width="1919" src="https://github.com/user-attachments/assets/aa3563f4-1b7b-4cf9-b6f8-11b06e8b555e" />
 <img width="1919" src="https://github.com/user-attachments/assets/bd9b64c7-493c-44f7-92fd-329a5638a698" />
 
 ---
 
-### 9.5 Scenario 5: Reliability
+### 9.5 Scenario 5:
 
 <img width="1919" src="https://github.com/user-attachments/assets/50f39d8a-8020-4d28-88dd-e54c0ceb6922" />
 <img width="1919" src="https://github.com/user-attachments/assets/6a34359d-b403-4aa2-9f67-e9e48c05317e" />
 
 ---
 
-### 9.6 Scenario 6: Security
+### 9.6 Scenario 6:
 
 <img width="1919" src="https://github.com/user-attachments/assets/9c18e6fd-2ae0-4134-a5be-25e3cba3f23a" />
 <img width="1919" src="https://github.com/user-attachments/assets/ff347cf8-077f-44cd-b102-453945fff4c0" />
 
 ---
 
-### 9.7 Scenario 7: Maintainability
+### 9.7 Scenario 7:
 
 <img width="1919" src="https://github.com/user-attachments/assets/762e004d-6eb2-4971-b33b-aea0fa816d5a" />
 <img width="1919" src="https://github.com/user-attachments/assets/37802254-f40a-438e-95c7-ad4cc34731d8" />
 
 ---
 
-### 9.8 Scenario 8: Modifiability
+### 9.8 Scenario 8:
 
 <img width="1919" src="https://github.com/user-attachments/assets/1ceb836b-1650-40b9-9aaa-593b53196f74" />
 <img width="1919" src="https://github.com/user-attachments/assets/c7e14963-07f5-4043-9864-f852cae94eb1" />
 
 ---
 
-### 9.9 Scenario 9: Interoperability
+### 9.9 Scenario 9:
 
 <img width="1919" src="https://github.com/user-attachments/assets/d8c4e79f-c0e8-43bc-afe2-c1ee5a0f02ec" />
 <img width="1919" src="https://github.com/user-attachments/assets/9a26daeb-57de-46ee-b952-1fe2413b6e2c" />
 
 ---
 
-### 9.10 Scenario 10: Accuracy
+### 9.10 Scenario 10:
 
 <img width="1919" src="https://github.com/user-attachments/assets/6a37969b-21f2-4f06-ba13-ee47fd6ea951" />
 <img width="1919" src="https://github.com/user-attachments/assets/8c5d91ad-2536-4b7e-a7c0-7a247b38fe7b" />
 
 ---
 
-### 9.11 Scenario 11: Accesibility
+### 9.11 Scenario 11:
 
 <img width="1919" src="https://github.com/user-attachments/assets/59e50a0c-54a6-4061-9825-ecbcac242c54" />
 <img width="1919" src="https://github.com/user-attachments/assets/5a57a097-a67f-4f8b-92b6-f9517df233a1" />
 
 ---
 
-### 9.12 Scenario 12: Efficiency
+### 9.12 Scenario 12:
 
 <img width="1919" src="https://github.com/user-attachments/assets/39f6728e-f2c6-475e-b9f1-dcf668e48d32" />
 <img width="1919" src="https://github.com/user-attachments/assets/2231e263-39c3-41de-be07-6d091e564b2d" />
-
----
-
-
-## 10. Business Model and Value Proposition
-
-### 10.1 Business Model
-
-**Business Model Type:**
-
-[Describe the type of business model: Freemium/Subscription/Marketplace/Platform/Advertising/Licensing/Hybrid/Other]
-
-**Revenue Streams:**
-
-[List and describe all revenue streams with details on pricing, volume, and sustainability:
-1. [Revenue Stream 1]: [Description and financial model]
-2. [Revenue Stream 2]: [Description and financial model]
-3. [Revenue Stream 3]: [Description and financial model]
-4. [Additional streams as needed]]
-
-**Key Partners:**
-
-[List key strategic partners and describe:
-- What each partner provides
-- Why the partnership is important
-- How value is shared]
-
-**Cost Structure:**
-
-[Describe major cost categories:
-- Development and maintenance
-- Infrastructure and hosting
-- Customer acquisition
-- Operations and support
-- Other significant costs]
-
-**Customer Segments:**
-
-[Identify and describe primary and secondary customer segments:
-1. [Segment 1]: [Description, size, value]
-2. [Segment 2]: [Description, size, value]
-3. [Additional segments]]
-
-**Key Resources:**
-
-[Identify critical resources needed:
-- Technology/infrastructure
-- Human capital
-- Data/content
-- Partnerships
-- Other resources]
-
-**Key Activities:**
-
-[Describe main business activities:
-- Product development
-- Marketing and customer acquisition
-- Customer support
-- Data management
-- Other critical activities]
-
----
-
-### 10.2 Value Proposition
-
-**Primary Value Proposition:**
-
-[State the primary value proposition in a clear, concise statement that directly addresses customer pain points and needs]
-
-**Key Benefits:**
-
-1. **[Benefit 1: Title]**
-   - Description: [What is the benefit?]
-   - Impact: [How does it improve the customer's situation?]
-   - Measurable Outcome: [How can success be measured?]
-
-2. **[Benefit 2: Title]**
-   - Description: [What is the benefit?]
-   - Impact: [How does it improve the customer's situation?]
-   - Measurable Outcome: [How can success be measured?]
-
-3. **[Benefit 3: Title]**
-   - Description: [What is the benefit?]
-   - Impact: [How does it improve the customer's situation?]
-   - Measurable Outcome: [How can success be measured?]
-
-**Differentiation and Competitive Advantages:**
-
-[Explain what makes this solution different and better than alternatives:
-- Unique features
-- Superior quality
-- Better pricing
-- Exceptional service
-- Technological advantages
-- Other differentiators]
-
-**Customer Outcomes and Success Metrics:**
-
-[Describe the measurable outcomes customers can expect:
-- Time savings
-- Cost reduction
-- Improved efficiency
-- Enhanced experience
-- Other quantifiable benefits]
-
-**Why Customers Would Choose This Solution:**
-
-[Explain the compelling reasons for customers to adopt this solution over alternatives, considering:
-- Problem severity
-- Solution effectiveness
-- Cost-benefit analysis
-- Long-term value]
-
----
-
-## 11. Design Justification - Questions and VD Map
-
-**[Max 30 points] You are able to justify your design decisions and choices when defining the context for a solution (questions + VD map). (This is evaluated in the Viva Voce).**
-
-### 11.1 Business Questions Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Question Balance and Coverage:**
-  - How do the 14 questions collectively cover all critical business aspects?
-  - Why were specific types (Telemetry, UX, Features, Data Monetization, Multiple Types) chosen?
-  - How does each question category contribute to understanding the solution?
-
-- **Question Quality and Relevance:**
-  - What problem or stakeholder need does each question address?
-  - Are the questions measurable and answerable through the proposed system?
-  - How do questions directly relate to the identified personas and their pain points?
-
-- **Data Feasibility:**
-  - Are the data sources required for each question obtainable through the designed solution?
-  - Which data sources are proprietary to the system vs. publicly available?
-  - What are the technical and logistical considerations for data collection?
-
-- **Strategic Alignment:**
-  - How do business questions support the overall business model?
-  - Which questions are critical for early success vs. long-term growth?
-  - How do questions address both user and organizational stakeholder needs?
-
-- **Hierarchy and Dependencies:**
-  - Which questions are prerequisites for others?
-  - How do Type 1 (Telemetry) questions enable Type 2-4 questions?
-  - Are there any gaps or overlaps in question coverage?
-
----
-
-### 11.2 VD Map Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Architecture Design Rationale:**
-  - Why were 8 databases chosen and how are they consolidated?
-  - What was the logic behind database organization (e.g., operational vs. analytical)?
-  - How does the architecture scale as the solution grows?
-
-- **Data Source Selection:**
-  - Why is each database necessary for answering business questions?
-  - How was the data schema designed to prevent redundancy?
-  - What are the update frequencies and why?
-
-- **Aggregation Logic:**
-  - What calculations and transformations occur at aggregation nodes?
-  - How do aggregation nodes connect raw data to business insights?
-  - What processing logic handles peak load scenarios?
-
-- **Visualization Strategy:**
-  - Why were specific visualization types chosen for each output?
-  - How do visualizations address the needs of different stakeholders?
-  - What makes these visualizations actionable for end users?
-
-- **Traceability and Completeness:**
-  - Can every business question be traced back through the VD Map to underlying data?
-  - Are all critical data paths represented?
-  - What contingencies exist if a data source becomes unavailable?
-
-- **Efficiency and Cost-Effectiveness:**
-  - How does data reuse across questions reduce operational costs?
-  - What is the expected system load and latency for critical queries?
-  - How were infrastructure and platform choices made?
-
-- **Question-to-Visualization Mapping:**
-  - How does each question map to specific visualizations?
-  - Are there multi-question visualizations and how are they justified?
-  - How do visualizations support decision-making at different organizational levels?
-
----
-
-## 12. Design Justification - Personas, Empathy Maps, PAS, and Context Canvas
-
-**[Max 30 points] You are able to justify you design decisions and choices when defining the context for a solution (persona, empathy maps, PAS, context canvas). (This is evaluated in the Viva Voce).**
-
-### 12.1 Personas Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Persona Selection Criteria:**
-  - Why were these specific personas chosen over other stakeholders?
-  - How representative are these personas of the actual user base?
-  - What research or data informed persona development?
-
-- **Persona Diversity:**
-  - How do personas represent different user roles and needs?
-  - Are there personas from different organizational levels (student, admin, etc.)?
-  - Do personas capture diverse usage patterns and expertise levels?
-
-- **Persona Authenticity:**
-  - How were persona goals and pain points validated?
-  - Are personas grounded in real observations or user research?
-  - Can each persona's behavior be realistically supported by the solution?
-
-- **Persona-Solution Alignment:**
-  - How does each persona's needs drive specific solution features?
-  - Which personas are primary vs. secondary stakeholders?
-  - How do conflicting persona needs get balanced in the design?
-
-- **Analytics Persona Justification:**
-  - Why is an analytics persona necessary beyond user personas?
-  - What unique data or reporting needs does this persona have?
-  - How does the system address organizational intelligence requirements?
-
----
-
-### 12.2 Empathy Maps Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Problem-to-Empathy Connection:**
-  - How does each empathy map directly relate to identified problems?
-  - Do the "Thinks," "Sees," "Feels," and "Does" sections reveal pain points?
-  - How does empathy mapping inform solution design?
-
-- **Empathy Depth and Authenticity:**
-  - Are empathy maps based on user research or assumptions?
-  - Do they capture emotional and practical dimensions of user experience?
-  - How specific and concrete are the insights in each dimension?
-
-- **Pains and Gains Alignment:**
-  - How clearly do empathy maps identify what users want to gain from the solution?
-  - Are identified pains truly addressed by proposed features?
-  - What guarantees exist that gains will be realized?
-
-- **Cross-Persona Insights:**
-  - What common themes emerge across empathy maps?
-  - Are there conflicting needs and how are they resolved?
-  - How do empathy maps reveal opportunities for innovation?
-
----
-
-### 12.3 PAS (Problems – Alternatives – Solutions) Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Problem Identification Process:**
-  - How were the 12 problems systematically identified?
-  - Do problems cover diverse user scenarios and stakeholder perspectives?
-  - Are problems specific and measurable vs. vague?
-
-- **Alternatives Analysis:**
-  - Why were specific alternatives considered and rejected?
-  - What were the trade-offs between alternatives?
-  - Did alternatives analysis uncover hidden requirements?
-
-- **Solution Selection Rationale:**
-  - Why was the proposed solution chosen over alternatives?
-  - What evidence supports the superiority of this approach?
-  - Are solutions technically feasible and within scope?
-
-- **Completeness and Coverage:**
-  - Do 12 PAS scenarios comprehensively address the problem domain?
-  - Are there missing problem scenarios that should be considered?
-  - How do PAS scenarios map to personas and their needs?
-
-- **Feasibility and Implementation:**
-  - Are proposed solutions implementable with available resources?
-  - What are the technical, financial, and organizational constraints?
-  - How will solutions be validated or measured for success?
-
-- **Scenario Interconnection:**
-  - How do solutions for different problems interact or conflict?
-  - Are there dependencies between different PAS scenarios?
-  - Does the solution architecture support all PAS solutions cohesively?
-
----
-
-### 12.4 Context Canvas Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Actor and System Identification:**
-  - Why were specific actors (users, systems, organizations) included?
-  - Are all critical stakeholders represented?
-  - How do external systems interact with the proposed solution?
-
-- **Boundary Definition:**
-  - Why are certain functions inside the solution vs. external?
-  - What are the rationales for system boundaries?
-  - How does this boundary support or constrain the solution?
-
-- **Interaction Mapping:**
-  - How are interactions between actors meaningful and complete?
-  - Are all critical communication paths represented?
-  - Do interactions reflect real-world workflows?
-
-- **Environment and Context:**
-  - What external factors influence the solution context?
-  - How does the physical or organizational environment shape the design?
-  - Are regulatory, policy, or cultural constraints captured?
-
-- **Canvas-to-Solution Alignment:**
-  - Does the context canvas clearly support the proposed solution approach?
-  - How do solution features address context requirements?
-  - Are there context elements that were missed in early design?
-
-- **Completeness and Clarity:**
-  - Is the canvas sufficiently detailed without being overwhelming?
-  - Can the context canvas be clearly explained to stakeholders?
-  - Does it serve as a reference for all subsequent design decisions?
-
----
-
-## 13. Design Justification - Quality and Functional Scenarios
-
-**[Max 30 points] You are able to justify your design decisions and choices when defining the context for a solution (quality and functional scenarios). (This is evaluated in the Viva Voce).**
-
-### 13.1 Functional Scenarios Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Scenario Comprehensiveness:**
-  - Do 12 functional scenarios cover all major user workflows?
-  - Are both happy path and edge cases represented?
-  - Do scenarios address all identified personas and use cases?
-
-- **Scenario Prioritization:**
-  - Why were these specific scenarios prioritized?
-  - Which scenarios represent core functionality vs. nice-to-have features?
-  - How do scenarios align with MVP (Minimum Viable Product) requirements?
-
-- **User Action Detail:**
-  - Are user actions described at appropriate granularity?
-  - Do actions reflect realistic user behavior and capabilities?
-  - Are there accessibility considerations in how actions are performed?
-
-- **System Response Design:**
-  - How do system responses align with user expectations?
-  - Are feedback mechanisms (visual, auditory, haptic) well-designed?
-  - How does the system handle errors or unexpected inputs?
-
-- **Execution Context Relevance:**
-  - Does context accurately reflect real-world usage conditions?
-  - Are pre-conditions and post-conditions clearly defined?
-  - How do scenarios account for varying user expertise levels?
-
-- **Outcome Validation:**
-  - How will success of functional scenarios be measured?
-  - What KPIs or metrics indicate scenario achievement?
-  - How do outcomes contribute to overall solution value?
-
-- **Scenario Dependencies and Sequencing:**
-  - Are there dependencies between scenarios?
-  - Do scenarios need to be executed in a specific order?
-  - How do individual scenarios contribute to complete user journeys?
-
----
-
-### 13.2 Quality Scenarios Justification
-
-**Key Points to Address During Oral Exam:**
-
-- **Quality Attribute Selection:**
-  - Why were specific quality attributes chosen (Performance, Reliability, Usability, Security, etc.)?
-  - How do quality attributes align with user and business needs?
-  - Are there quality attributes that were deprioritized and why?
-
-- **Trigger and Stimulus Realism:**
-  - Are triggers realistic and representative of actual system usage?
-  - Do stimuli reflect plausible scenarios and failure modes?
-  - How were triggers prioritized based on likelihood and impact?
-
-- **System Environment Modeling:**
-  - How accurately does the environment model reflect production conditions?
-  - Are peak load, edge cases, and failure scenarios considered?
-  - What assumptions about infrastructure and resources are made?
-
-- **Expected Behavior Specificity:**
-  - Are behavioral expectations measurable and testable?
-  - How specific are response requirements without over-constraining design?
-  - Do behaviors align with industry standards and best practices?
-
-- **Measurable Response Criteria:**
-  - Are response metrics quantifiable and realistic?
-  - How were specific thresholds (e.g., <2s response time) determined?
-  - What tools or methods will be used to measure compliance?
-
-- **Quality Trade-offs:**
-  - How are trade-offs between different quality attributes handled?
-  - Can the system simultaneously meet all quality scenarios?
-  - How are conflicts between quality attributes resolved?
-
-- **Scenario Coverage of Risk:**
-  - What risks does each quality scenario address?
-  - Are high-risk scenarios adequately covered?
-  - How do quality scenarios support regulatory or compliance requirements?
-
-- **Feasibility and Cost:**
-  - Are quality scenario targets achievable with planned technology?
-  - What are the cost implications of meeting quality requirements?
-  - Are there budget or resource constraints that affect quality targets?
 
 ---
 
