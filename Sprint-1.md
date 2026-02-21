@@ -516,27 +516,27 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 ---
 ## 4. Personas
 
-### 4.1 Persona 1: [Name]
+### 4.1 Persona 1: 
 
 <img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/ff51ee14-d25a-4f90-a435-956538191653" />
 
 ---
 
-### 4.2 Persona 2: [Name]
+### 4.2 Persona 2: 
 
 <img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/e7687f9e-7eec-4a0e-b7e6-11bb8b51653c" />
 
 
 ---
 
-### 4.3 Persona 3: [Name]
+### 4.3 Persona 3: 
 
 <img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/c7982f0f-c710-4cb7-9f7b-fd6640564ec2" />
 
 
 ---
 
-### 4.4 Analytics Persona
+### 4.4 Analytics Persona:
 
 <img width="1522" height="2006" alt="image" src="https://github.com/user-attachments/assets/e84c0ad7-d2b0-4974-ad37-db5dc7b1354d" />
 
