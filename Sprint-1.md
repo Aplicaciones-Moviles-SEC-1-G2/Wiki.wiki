@@ -550,16 +550,27 @@ The canvas ensures that the proposed solution is not viewed as an isolated mobil
 
 | Dimension | Content |
 |-----------|---------|
-| **Thinks** | [What does this persona think about? What are their concerns and preoccupations?] |
-| **Sees** | [What does this persona see in their environment? What do they observe?] |
-| **Feels** | [What emotions does this persona experience? What are their attitudes?] |
-| **Does** | [What actions does this persona take? What behaviors do they exhibit?] |
-| **Pains** | [What are the pains and frustrations experienced by this persona?] |
-| **Gains** | [What outcomes or benefits does this persona desire?] |
+| **Thinks** | -"There are very few electric parking spots", 
+-"I need to get here earlier to get to class on time", 
+-"Lots of times i'm on time but I get late cause of the parking queue" |
+| **Sees** | -Every electric exlusive parking spot is taken, 
+-The occupancy data in front of the building is wrong, 
+-A long line of every type of car ahead|
+| **Feels** | -Angry to waste time in line, 
+-Anxiety of being late, 
+-Ashamed to be causing a traffic jam |
+| **Does** | -Go around all the SD to find a parking spot, 
+-Arrive very early in the morning,
+-Runs to the classroom to get on time|
+| **Pains** | -The constant anxiety and stress of being late to class, even when arriving near the campus on time,
+-The guilt and shame of actively contributing to a massive traffic jam outside the university building,
+-Wasting valuable time stuck in slow-moving entry queues |
+| **Gains** | -A seamless, fast-flowing entry process that eliminates the need to wait on the street,
+The peace of mind to arrive at a normal hour without having to wake up extremely early just to secure a parking spot. |
 
 **Connection to Problem:**
 
-[Explain how this empathy map relates to the selected problem]
+This persona is a perfect validation of the central hypothesis of the project: the parking congestion is caused by the absence of adequate information and access management. The fact that this user is faced with wrong occupancy data and is compelled to arrive very early is a clear indication that the existing system is not able to convey the actual information about capacity. Moreover, their embarrassment about the traffic jam shows the external effects of the problem, which indicate how the internal parking congestion in the SD building affects the public mobility of the city and the students' performance in class.
 
 ---
 
