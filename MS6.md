@@ -2,6 +2,18 @@
 
 **Universidad de los Andes | SD Building Parking**
 
+## Prototype Creation Process
+The prototype development was carried out using an iterative design methodology supported by generative AI tools, specifically Figma Make. The process began with the definition of an exhaustive technical prompt that established a six-view architecture, including data simulation logic and state management. After the initial generation, the team made a series of adjustments through subsequent prompts to align the interface with the institutional identity of Universidad de los Andes, replacing the generic blue with the official yellow and integrating the corresponding logos. During this phase, a strategic decision was made to eliminate the reservation functionality, upon determining that the physical guarantee of a parking spot in the SD building was not viable with the current infrastructure. Likewise, navigation was simplified by integrating traffic and queue simulation tools directly into the user flow, eliminating the independent administrative view. Finally, a splash screen with the university logo was added to enhance the fidelity of the user experience.
+
+## Instructions for Visualization
+
+To interact with the solution, please click the button labeled "View Interactive Prototype." located below. The link will take you directly to the interactive presentation mode.
+
+### Interaction: 
+The prototype starts automatically with a splash screen that transitions into the main Dashboard.
+
+### Technical Visualization: 
+If you whish to review the component architecture, spacing, and styles, it is recommended to open the Inspector (Dev Mode) in the side panel. This will allow you to validate how the layers and dynamic elements that simulate real-time parking availability were structured.
 
 ---
 👉 **[View Interactive Prototype](https://whale-glory-10532410.figma.site/)** 👈
