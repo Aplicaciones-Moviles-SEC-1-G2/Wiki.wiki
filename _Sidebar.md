@@ -59,3 +59,6 @@
 * [[Design Justification - Personas, Empathy Maps, PAS, Context Canvas|Sprint 1#12-design-justification---personas-empathy-maps-pas-and-context-canvas]]
 * [[Design Justification - Quality and Functional Scenarios|Sprint 1#13-design-justification---quality-and-functional-scenarios]]
 * [[Design Processes and Artifacts|Sprint 1#14-design-processes-and-artifacts]]
+
+### [[Micro Sprint 6|MS6]]
+* [[Index|MS6#index]]
