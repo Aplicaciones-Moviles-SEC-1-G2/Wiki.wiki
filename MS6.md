@@ -13,7 +13,7 @@ To interact with the solution, please click the button labeled "View Interactive
 The prototype starts automatically with a splash screen that transitions into the main Dashboard.
 
 ### Technical Visualization: 
-If you whish to review the component architecture, spacing, and styles, it is recommended to open the Inspector (Dev Mode) in the side panel. This will allow you to validate how the layers and dynamic elements that simulate real-time parking availability were structured.
+If you whish to review the component architecture, spacing, and styles, it is recommended to open the Inspector (Dev Mode) of your current browser. This will allow you to validate how the layers and dynamic elements that simulate real-time parking availability were structured.
 
 ---
 👉 **[View Interactive Prototype](https://whale-glory-10532410.figma.site/)** 👈
