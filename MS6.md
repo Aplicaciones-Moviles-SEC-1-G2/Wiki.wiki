@@ -9,7 +9,7 @@
 
 ## i. Colour Palette & Rationale
 
-For this application, I designed a purposeful, minimal colour palette that prioritises clarity and fast information reading — critical for a parking utility app used on the go.
+For this application, we designed a purposeful, minimal colour palette that prioritises clarity and fast information reading — critical for a parking utility app used on the go.
 
 | Role               | Colour          | Hex     | Rationale                                                                                   |
 |--------------------|-----------------|---------|---------------------------------------------------------------------------------------------|
