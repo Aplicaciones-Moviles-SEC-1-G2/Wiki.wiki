@@ -1,37 +1,53 @@
+## Index
+- [1. Value Proposition](#1-value-proposition)
+  - [1.1 How do smart features generate value?](#11-how-do-smart-features-generate-value)
+  - [1.2 How do CAS features generate value?](#12-how-do-cas-features-generate-value)
+- [2. UI/UX Rationale](#2-uiux-rationale)
+  - [2.1 Colour Palette](#21-colour-palette)
+  - [2.2 Fonts](#22-fonts)
+  - [2.3 Icons](#23-icons)
+  - [2.4 Images and Illustrations](#24-images-and-illustrations)
+  - [2.5 UI Prototype](#25-ui-prototype)
+- [3. Views](#3-views)
+
+---
+
 ## 1. Value Proposition 
 
-### How do smart features generate value?
+### 1.1 How do smart features generate value?
 
 The smart features — real-time occupancy display, predictive availability forecasting, and dynamic desist recommendations — generate value by **reducing information asymmetry**. Currently, users make blind decisions (drive or not, wait or leave) that produce cascading inefficiencies: congestion, wasted fuel, late arrivals. Smart features convert that uncertainty into actionable probability scores, cutting average search time and letting users make informed decisions *before* they contribute to the problem. For the university, the analytics dashboard transforms raw sensor data into institutional knowledge, enabling infrastructure planning that wasn't previously possible.
 
-### How do CAS (Connected/Automated System) features generate value?
+### 1.2 How do CAS (Connected/Automated System) features generate value?
 
 The CAS features — LPR-based automated entry/exit, GPS-based queue detection, and distance-triggered reservation restrictions — generate value by **eliminating manual friction points**. The current bottleneck is not just lack of information; it's that every access event requires human intervention (ID checks, manual gates, physical payment). Automating entry/exit via LPR directly attacks the congestion source rather than just warning users about it. GPS-based queue detection feeds the predictive system with live data it couldn't otherwise have, making the smart features accurate. Without CAS, smart features are predicting on stale data; without smart features, CAS is just automation with no decision support layer. The two are interdependent.
 
+---
+
 ## 2. UI/UX Rationale
-### Colour Palette 
+### 2.1 Colour Palette 
 * **Primary Blue:** Used for main calls-to-action (buttons), active tab icons, and header branding. *Rationale:* Conveys trust, reliability, and aligns with standard iOS UI conventions for interactive elements.
 * **Semantic Colors (Green, Red, Orange):** Green for available spots/success, Red for occupied spots/log out, Orange for warnings/manager tags. *Rationale:* Provides instant, universal visual feedback for status and availability without needing to read text.
 * **Neutrals (White, Light Gray, Dark Gray, Black):** White/off-white backgrounds, light gray for secondary text and disabled buttons, black for primary typography. *Rationale:* Creates a clean, spacious interface with high contrast for maximum readability.
 
-### Fonts
+### 2.2 Fonts
 * **Typeface:** Clean, modern Sans-Serif.
 * **Hierarchy:** * *Bold/Large:* Screen titles, key metrics (available spots, revenue numbers).
     * *Medium:* Button labels and tab navigation.
     * *Regular/Small:* Secondary text, timestamps, and placeholders. 
 * *Rationale:* Maximizes legibility at a glance, crucial for users driving or navigating on the go.
 
-### Icons
+### 2.3 Icons
 * **Style:** Minimalist, flat vector icons with consistent stroke weights. Uses a mix of solid shapes (active states/key indicators) and outlines (inactive states).
 * **Key Icons:** Car profiles, user silhouettes, map pins, navigation arrows, bar charts, and gear cogs.
 * *Rationale:* Universally recognizable symbols reduce cognitive load and keep the interface uncluttered.
 
-### Images and Illustrations
+### 2.4 Images and Illustrations
 * **Illustrations:** Very minimal. Relies on simple, flat vector graphics, such as the blue car with a lock on the login screen.
 * **Images:** No decorative photography is used. The only complex imagery is the live **Map Integration** (Apple Maps standard UI) for routing.
 * *Rationale:* Focuses entirely on utility, fast loading times, and functional data representation rather than visual fluff.
 
-### UI Prototype
+### 2.5 UI Prototype
 * **Authentication:** Straightforward Login and Registration screens with distinct pathways for Users and Managers.
 * **Navigation System:** Fixed bottom tab bar for quick switching between core modules.
 * **User Flow:** * **Home:** Quick overview of live capacity and wait times.
@@ -41,6 +57,7 @@ The CAS features — LPR-based automated entry/exit, GPS-based queue detection, 
     * **Reports:** Bar charts tracking revenue and capacity caps over time.
     * **Configuration:** Input fields and steppers to manage floors, pricing, and camera OCR confidence thresholds.
 
+---
 
 ## 3. Views 
 <img alt="image" src="https://github.com/user-attachments/assets/3dab5c01-c214-4732-bcb4-38134745d183" />
