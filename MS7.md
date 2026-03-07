@@ -7,3 +7,70 @@ The smart features — real-time occupancy display, predictive availability fore
 ### How do CAS (Connected/Automated System) features generate value?
 
 The CAS features — LPR-based automated entry/exit, GPS-based queue detection, and distance-triggered reservation restrictions — generate value by **eliminating manual friction points**. The current bottleneck is not just lack of information; it's that every access event requires human intervention (ID checks, manual gates, physical payment). Automating entry/exit via LPR directly attacks the congestion source rather than just warning users about it. GPS-based queue detection feeds the predictive system with live data it couldn't otherwise have, making the smart features accurate. Without CAS, smart features are predicting on stale data; without smart features, CAS is just automation with no decision support layer. The two are interdependent.
+
+## 2. UI/UX Rationale
+### Colour Palette 
+* **Primary Blue:** Used for main calls-to-action (buttons), active tab icons, and header branding. *Rationale:* Conveys trust, reliability, and aligns with standard iOS UI conventions for interactive elements.
+* **Semantic Colors (Green, Red, Orange):** Green for available spots/success, Red for occupied spots/log out, Orange for warnings/manager tags. *Rationale:* Provides instant, universal visual feedback for status and availability without needing to read text.
+* **Neutrals (White, Light Gray, Dark Gray, Black):** White/off-white backgrounds, light gray for secondary text and disabled buttons, black for primary typography. *Rationale:* Creates a clean, spacious interface with high contrast for maximum readability.
+
+### Fonts
+* **Typeface:** Clean, modern Sans-Serif.
+* **Hierarchy:** * *Bold/Large:* Screen titles, key metrics (available spots, revenue numbers).
+    * *Medium:* Button labels and tab navigation.
+    * *Regular/Small:* Secondary text, timestamps, and placeholders. 
+* *Rationale:* Maximizes legibility at a glance, crucial for users driving or navigating on the go.
+
+### Icons
+* **Style:** Minimalist, flat vector icons with consistent stroke weights. Uses a mix of solid shapes (active states/key indicators) and outlines (inactive states).
+* **Key Icons:** Car profiles, user silhouettes, map pins, navigation arrows, bar charts, and gear cogs.
+* *Rationale:* Universally recognizable symbols reduce cognitive load and keep the interface uncluttered.
+
+### Images and Illustrations
+* **Illustrations:** Very minimal. Relies on simple, flat vector graphics, such as the blue car with a lock on the login screen.
+* **Images:** No decorative photography is used. The only complex imagery is the live **Map Integration** (Apple Maps standard UI) for routing.
+* *Rationale:* Focuses entirely on utility, fast loading times, and functional data representation rather than visual fluff.
+
+### UI Prototype
+* **Authentication:** Straightforward Login and Registration screens with distinct pathways for Users and Managers.
+* **Navigation System:** Fixed bottom tab bar for quick switching between core modules.
+* **User Flow:** * **Home:** Quick overview of live capacity and wait times.
+    * **Spots:** Visual grid representation of parking floors indicating red (occupied) and green (available) spaces.
+    * **Navigation:** Integrated map routing the user directly to the parking building.
+* **Manager/Admin Flow:** * **Vehicle Registry:** Real-time logging of car entries and exits.
+    * **Reports:** Bar charts tracking revenue and capacity caps over time.
+    * **Configuration:** Input fields and steppers to manage floors, pricing, and camera OCR confidence thresholds.
+
+
+## 3. Views 
+<img alt="image" src="https://github.com/user-attachments/assets/3dab5c01-c214-4732-bcb4-38134745d183" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/c96a7585-c1df-45a4-b8a9-f50bef98737e" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/830c68e1-71e4-4346-9556-abd630f3276d" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/19cb05ac-dbd2-499f-be42-9907636597cf" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/e308a6f8-d63b-4353-b699-056b54a490b4" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/3ae6f8b2-2098-44b3-98a0-9b341467dbd8" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/a2313137-122c-4f9e-9e86-2265f7f2632b" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/9bf65222-7041-4294-a89f-dd99f67ccb9c" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/6fe6c326-9e14-4ffa-bac5-97cf710ef031" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/e9ee10a7-657f-4365-bbb1-4bf08229de28" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/8aa78355-ce0f-4791-b20b-7ea16cc2ead7" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/836b0f08-2e57-482f-9f97-a22b05b06afd" />
+
+
+
+
+
+
+
+
