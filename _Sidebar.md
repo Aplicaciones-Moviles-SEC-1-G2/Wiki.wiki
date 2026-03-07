@@ -62,3 +62,6 @@
 
 ### [[Micro Sprint 6|MS6]]
 * [[Index|MS6#index]]
+
+### [[Micro Sprint 7|MS7]]
+* [[Index|MS6#index]]
