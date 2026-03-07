@@ -64,4 +64,11 @@
 * [[Index|MS6#index]]
 
 ### [[Micro Sprint 7|MS7]]
-* [[Index|MS6#index]]
+* [[Index|MS7#index]]
+
+**Value Proposition**
+* [[Value Proposition|MS7#1-value-proposition]]
+
+**UI/UX Design**
+* [[UI/UX Rationale|MS7#2-uiux-rationale]]
+* [[Views|MS7#3-views]]
