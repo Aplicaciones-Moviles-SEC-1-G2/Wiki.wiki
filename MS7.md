@@ -78,11 +78,13 @@ The CAS features — LPR-based automated entry/exit, GPS-based queue detection, 
 
 <img alt="image" src="https://github.com/user-attachments/assets/6fe6c326-9e14-4ffa-bac5-97cf710ef031" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/e9ee10a7-657f-4365-bbb1-4bf08229de28" />
+<img alt="image" src="https://github.com/user-attachments/assets/dad482bd-7c3e-4652-b58b-2a98ce1984d3" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/8aa78355-ce0f-4791-b20b-7ea16cc2ead7" />
+<img alt="image" src="https://github.com/user-attachments/assets/b88d57b3-77b1-4f15-a15d-61c94337b469" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/836b0f08-2e57-482f-9f97-a22b05b06afd" />
+<img alt="image" src="https://github.com/user-attachments/assets/2d2920b2-7252-44db-8b37-8d3b0d0407c4" />
+
+
 
 
 
