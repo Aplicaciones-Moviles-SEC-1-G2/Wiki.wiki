@@ -5,6 +5,7 @@
 4. [Swift Sprint 2 Release](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/releases/tag/v1.0.0)
 5. [Kotlin Sprint 2 Release]()
 6. [Swift App Report](https://github.com/user-attachments/files/26153444/App_Report_Telegram_v3.pdf)
+7. [Kotlin App Report]
 
 
 # Sprint 2 – Wiki Deliverables
