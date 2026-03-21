@@ -1,6 +1,7 @@
 # Important Links
 1. [Swift Repo](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking)
 2. [Kotlin Repo](https://github.com/Aplicaciones-Moviles-SEC-1-G2/kotlin-sd-smart-parking)
+3. [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/dj_benavides_uniandes_edu_co/IQCHkhgXATWuS5r6uMUXbhIrAaEJmSmHXNouxg3JStEZRCU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=lplAEt)
 
 # Sprint 2 – Wiki Deliverables
 
