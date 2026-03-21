@@ -3,7 +3,7 @@
 2. [Kotlin Repo](https://github.com/Aplicaciones-Moviles-SEC-1-G2/kotlin-sd-smart-parking)
 3. [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/dj_benavides_uniandes_edu_co/IQCHkhgXATWuS5r6uMUXbhIrAaEJmSmHXNouxg3JStEZRCU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=lplAEt)
 4. [Swift Sprint 2 Release](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/releases/tag/v1.0.0)
-5. [Kotlin Sprint 2 Release]()
+5. [Kotlin Sprint 2 Release](https://github.com/Aplicaciones-Moviles-SEC-1-G2/kotlin-sd-smart-parking/releases/tag/v1.0.0)
 6. [Swift App Report](https://github.com/user-attachments/files/26153444/App_Report_Telegram_v3.pdf)
 7. [Kotlin App Report](https://github.com/user-attachments/files/26153992/APP.REPORT.-.SPRINT.2.pdf)
 
