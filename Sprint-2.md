@@ -443,3 +443,8 @@ The following table maps each required feature category to the specific implemen
 | **iOS** | Google Maps Navigation | **Google Maps SDK for iOS** | `GoogleMapsView` opens the Google Maps app with a pre-configured route to the SD building. `NavigationManager` uses `MKDirections` (Apple Maps API) to calculate routes, ETA, and distance. |
 | **Android** | Google Maps Navigation | **Google Maps (Intent-based)** | `MapsHelper` launches Google Maps via intent with destination coordinates pre-filled. Users get turn-by-turn navigation powered by Google's routing engine. |
 | **iOS** | Google Sign-In | **Google Identity Services** | `GIDSignIn.sharedInstance.signIn(withPresenting:)` opens Google's OAuth consent screen. The returned `idToken` is exchanged for a Firebase credential, linking the Google identity to the app's user system. |
+
+
+
+
+[iOS Team ViVAVOCE Support ](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Viva-Vocw-2-Support)
