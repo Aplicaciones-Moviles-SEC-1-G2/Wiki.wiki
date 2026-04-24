@@ -4,7 +4,7 @@
 
 | Feature | Scenario | Expected Response (UX/System) |
 |--------|---------|------------------------------|
-|  |  |  |
+| Occupancy Predictor | Recommendation attempt while being offline | When the user attempts to access the Occupancy Predictor while offline, the app should detect the lack of connectivity and immediately fall back to the cached prediction stored in memory from the last successful API call. Instead of showing an error message or a blank state, the app displays the most recently cached prediction — including the predicted availability percentage, the recommended parking time, the confidence level, and the AI reasoning — along with a subtle indicator informing the user that the data shown corresponds to the last available prediction and may not reflect current conditions. This ensures the user still receives a meaningful and useful response even without an active internet connection, preserving a smooth and uninterrupted experience. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
