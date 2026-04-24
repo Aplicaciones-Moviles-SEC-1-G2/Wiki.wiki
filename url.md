@@ -1,0 +1,1 @@
+Ethics Video for Sprint 3 in YouTube (only accesible with link) : https://youtu.be/nvz94PmmB3U
