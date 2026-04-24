@@ -43,11 +43,15 @@
                                                                                                                                                               
   ---                                                               
                                                   
-  ## d. Local Storage Strategy                                                                                       
+  ## d. Local Storage Strategy       
+
+  *(teammate caching strategy here)* — [Teammate Name]                                                                                
                                                                                                                                                                  
   ---                                                                                                                                                            
                                                                                                                                                                  
-  ## e. Multi-threading Strategy                                    
+  ## e. Multi-threading Strategy   
+
+  *(teammate caching strategy here)* — [Teammate Name]                                 
                                                                                                                                                                                               
   ---                                                                                                                                                            
                                                                                                                                                                  
