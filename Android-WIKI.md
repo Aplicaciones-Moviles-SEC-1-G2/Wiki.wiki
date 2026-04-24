@@ -4,28 +4,20 @@
 
 | Feature | Scenario | Expected Response (UX/System) |
 |--------|---------|------------------------------|
-| Authentication | Login attempt while offline. | Display: "Offline Mode: Using last saved session." Allow entry via Biometrics (FaceID/TouchID) if a local profile cache exists. |
-| Vehicle Management | User adds a new car while offline. | Immediately update the local ArrayMap. Queue the Firestore sync in a PendingActions list. Display a "Syncing/Offline" icon on the car card. |
-| Map & Navigation | Signal loss during transit to the SD Building. | Retain the last calculated route. If map tiles fail to load, switch to a compass-based UI with text-based directions using the last known coordinates. |
-| Spot Occupancy | User marks a spot as "Occupied" but the network fails. | Mark the spot as "Pending Confirmation" locally. Notify the user: "Your reservation will sync once connection is restored." |
-| Spot Reservation (User) | User taps a spot to reserve while offline. | Mark the spot locally as "Pending Sync." Add action to PendingActionsQueue. Show an orange badge on Dashboard with pending count. Auto-sync when connection is restored. |
-| Real-Time Monitor | Parking availability data cannot be fetched. | Display: "Data from [Timestamp]." Disable the "Live" badge and show a warning that availability might not be up to date. |
-| AI Recommendations | User requests a Gemini tip while offline. | Provide a "Bento box" of pre-loaded static tips (e.g., "General Parking Tips") instead of attempting a live SDK call. |
-| Manager: Traffic Flow | Manager registers an entry/exit in a basement with no signal. | Record the event with a local timestamp. Add the record to a "Pending Sync Queue" so data syncs when there is connection. |
-| Vehicle Entry/Exit (Manager) | Manager registers entry/exit with no signal. | Queue action in PendingActionsQueue (FileManager JSON). Timestamp locally. On reconnect, syncPendingActions() replays actions to Firestore in order. |
-| Profile Cache | First-time app open with no internet connection. | Show ContentUnavailableView: "Initial connection required to set up your profile." |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 
 ## a. Features Delivered in Sprint 3                                                                                                                           
-   
-  - NSCache-backed spot caching via `SpotCacheManager` — Juanes                                                                                                  
-  - Parallel app launch data load using `withTaskGroup` — Juanes    
-  - Offline action queue using `PendingActionsQueue` — Juanes                                                                                                    
-  - `NetworkMonitor` shared across the whole app via `@EnvironmentObject` — Juanes                                                                               
-  - Offline banners on `DashboardView`, `SpotsView`, `GerenteSummaryView`, and `MyHistoryView` — Juanes                                                          
-  - Gemini API call skipped when offline in `GerenteSummaryView`, locally computed summary shown instead — Juanes                                                
-  - `@AppStorage` for the biometric preference — Juanes                                                                                                          
-  - BQ-ORG added to the analytics dashboard — Juanes                                                                                                             
+                                                                                                               
   - *(teammate feature here)* — [Teammate Name]                                                                                                                  
   - *(teammate feature here)* — [Teammate Name]                                                                                                                  
                                                                                                                                                                  
@@ -35,11 +27,11 @@
 
 | ID | Question | How | Owner |
 |----|----------|-----|-------|
-| **BQ-ORG** | What share of parking demand comes from the Uniandes community vs external visitors? | Groups `vehicleRecords` by email domain; Uniandes vs all others shown as KPIs + doughnut chart | Juanes |
-| **BQ-HOUR** | At what hours of the day is parking demand highest? | Buckets all `vehicleRecords` timestamps by hour of day; shows entries/exits per hour + peak hour KPI. Justifies NSCache pre-warm on launch via `withTaskGroup` | Juanes |
-| **BQ-FLOOR** | Which floor concentrates the most events and longest average stay? | Groups `vehicleRecords` by `floor`; counts events and averages `durationHours`. Justifies keeping the busiest floor's cache entry in `SpotCacheManager` | Juanes |
-| **BQ-RELIABILITY** | What percentage of plate readings require admin review due to low OCR confidence? | Uses `ocrConfidence` field per record (threshold < 0.75); shows high-confidence vs review-needed split + per-floor breakdown. Entries captured offline are still scored and synced back via the eventual connectivity queue — so this view is always complete | Juanes |
 | *(BQ-X)* | *(question)* | *(how)* | [Teammate Name] |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
                                                                                                                                                                  
   ---                                                               
                                                                                                                                                                  
