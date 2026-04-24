@@ -23,3 +23,5 @@ Welcome to our project wiki. Here you will find all documentation, design proces
 
 * **[[MS6]]**
 * **[[MS7]]**
+
+## [[Sprint 3]]
