@@ -1,7 +1,19 @@
                                                                                                                                                                  
 # Sprint 3 — SD Smart Parking   
 
-## Connectivity Scenarios - iOS team 
+
+***
+
+* [iOS LINK](url)
+* [Android LINK](url)
+* [Ethics Video ](url)
+
+
+
+***
+
+
+## Connectivity Scenarios and other items for the  iOS team 
 
 | Feature | Scenario | Expected Response (UX/System) |
 |--------|---------|------------------------------|
@@ -30,15 +42,17 @@
   - *(teammate feature here)* — [Teammate Name]                                                                                                                  
   - *(teammate feature here)* — [Teammate Name]                                                                                                                  
                                                                                                                                                                  
-  ---                                                                                                                                                            
-                                                                    
-  ## b. Business Questions                        
+  ---                                                                                                                                                           
 
-  | ID | Question | How | Owner |                                                                                                                                
-  |---|---|---|---|
-  | **BQ-ORG**  | Which organizations generate the most parking demand at SD Building? | Extracts email domain from `ownerEmail`, groups by organization,      
-  renders ranked bar chart + doughnut chart | Juanes |                                                                                                           
-  | *(BQ-X)* | *(question)* | *(how)* | [Teammate Name] |
+## b. Business Questions
+
+| ID | Question | How | Owner |
+|----|----------|-----|-------|
+| **BQ-ORG** | What share of parking demand comes from the Uniandes community vs external visitors? | Groups `vehicleRecords` by email domain; Uniandes vs all others shown as KPIs + doughnut chart | Juanes |
+| **BQ-HOUR** | At what hours of the day is parking demand highest? | Buckets all `vehicleRecords` timestamps by hour of day; shows entries/exits per hour + peak hour KPI. Justifies NSCache pre-warm on launch via `withTaskGroup` | Juanes |
+| **BQ-FLOOR** | Which floor concentrates the most events and longest average stay? | Groups `vehicleRecords` by `floor`; counts events and averages `durationHours`. Justifies keeping the busiest floor's cache entry in `SpotCacheManager` | Juanes |
+| **BQ-RELIABILITY** | What percentage of plate readings require admin review due to low OCR confidence? | Uses `ocrConfidence` field per record (threshold < 0.75); shows high-confidence vs review-needed split + per-floor breakdown. Entries captured offline are still scored and synced back via the eventual connectivity queue — so this view is always complete | Juanes |
+| *(BQ-X)* | *(question)* | *(how)* | [Teammate Name] |
                                                                                                                                                                  
   ---                                                               
                                                                                                                                                                  
@@ -142,7 +156,5 @@
   *(teammate caching strategy here)* — [Teammate Name]                                                                                                           
                                                                     
   ---                                             
-
-  *SD Smart Parking · Sprint 3 · Universidad de los Andes · April 2026* 
 
 
