@@ -1,4 +1,4 @@
-## Connectivity Scenarios
+## Connectivity Scenarios - iOS team 
 
 | Feature | Scenario | Expected Response (UX/System) |
 |--------|---------|------------------------------|
