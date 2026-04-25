@@ -195,7 +195,24 @@ This strategy is used to keep the parking spot information and the Details Scree
 
 ## e. Multi-threading Strategy
 
-*(teammate multi-threading strategy here)* — [Teammate Name]
+This section documents the multi-threading strategy applied to the `SharedDetailsViewModel.kt`, specifically focusing on the optimization of the `updateFloorStates` function. The primary objective of this implementation is to ensure application scalability and maintain a highly responsive User Interface (UI) as the underlying dataset grows.
+
+### Technical Implementation
+The `updateFloorStates` function has been refactored to execute its core operations within the `Dispatchers.Default` context, effectively transitioning its workload from the Main Thread to a background thread pool.
+
+### Rationale for the Change
+The `updateFloorStates` function is responsible for iterating over, filtering, and calculating state data across lists of `ParkingSpot` objects. 
+
+* **The Performance Bottleneck:** While these calculations may execute rapidly with a limited dataset, scaling the application to handle a larger parking lot introduces significant performance risks. Executing computationally demanding tasks on the Main Thread blocks UI updates, which can lead to frame drops, resulting in "jank" or noticeable micro-pauses for the end-user.
+* **The Concurrency Solution:** To mitigate this architectural flaw, these specific operations were identified as CPU-intensive. Consequently, they require delegation to a thread dispatcher designed to handle heavy computational loads without interfering with UI rendering.
+
+### Architectural Impact and Results
+By leveraging Kotlin Coroutines and `Dispatchers.Default`, the calculations for parking availability and the corresponding capacity percentages per floor are now processed concurrently on CPU-optimized threads. 
+
+* **UI Thread Liberation:** This architectural adjustment successfully isolates the Main Thread, dedicating it exclusively to its primary responsibility: rendering the UI seamlessly and handling user interactions.
+* **System Stability:** The application can now process complex data transformations in the background, ensuring a fluid, uninterrupted user experience regardless of the dataset's size.
+
+— Lex Betancourt
 
 ---
 
