@@ -84,11 +84,11 @@ isNotExpired — less than 30 minutes have elapsed since caching
 
 Cache is filled in one moment:
 
-First successful Claude API call — immediately after parsing Claude's JSON response, the prediction is written to the three cache variables before being returned to the ViewModel
+**First successful Claude API call** — immediately after parsing Claude's JSON response, the prediction is written to the three cache variables before being returned to the ViewModel
 
 When a cache hit occurs, the entire Firebase data fetching pipeline and Claude API call are bypassed entirely — no network requests, no coroutine overhead, instant response.
 
-### Key Technical Decisions:
+**Key Technical Decisions:**
 
 **Singleton over instance:** Chosen to guarantee a single shared cache state across the app lifecycle. Without this, multiple ViewModel instances would each hold their own empty cache, defeating the purpose of the strategy entirely.
 
