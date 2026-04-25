@@ -30,11 +30,10 @@
 
 | ID | Question | How | Owner |
 |----|----------|-----|-------|
-| *(BQ-X)* | *(question)* | *(how)* | [Teammate Name] |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| BQ-PLATES | Which vehicle plates visit the parking most frequently, and what is their average parking duration? | Query the vehicle_records collection using the plate and durationHours attributes. Group records by plate, count total visits per plate, and calculate the average durationHours per plate. Filter only type = "exit" records to ensure duration data is valid. Visualize in a dashboard as a ranked bar chart showing top 10 most frequent plates alongside their average stay duration. | Juan |
+| BQ-OCCUPANCY | What is the average parking occupancy percentage for each hour of the day? | Query the parking_occupancy_history collection using the hour and occupancyPercentage attributes. Group all records by hour and calculate the average occupancyPercentage for each hour. Visualize in a dashboard as a bar chart showing the average occupancy percentage per hour of the day. | Juan |
+| BQ-DURATION | What is the average parking duration per floor? | Query the vehicle_records collection filtering only type = "exit" records, using the floor and durationHours attributes. Group records by floor and calculate the average durationHours per floor. Visualize in a dashboard as a bar chart showing the average parking duration for each floor. | Juan |
+| BQ-USERS | What percentage of registered users have at least one entry record in the parking lot? | Query the vehicle_records collection filtering only type = "entry" records, using the ownerEmail attribute to count unique users who have visited the parking. Cross-reference with the total number of users in the users collection. Visualize in a dashboard as a donut chart showing the percentage of users who have used the parking versus those who have never visited. | Juan |
                                                                                                                                                                  
   ---                                                               
                                                                                                                                                                  
