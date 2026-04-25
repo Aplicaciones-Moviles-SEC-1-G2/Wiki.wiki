@@ -87,11 +87,16 @@ Cache is filled in one moment:
 First successful Claude API call — immediately after parsing Claude's JSON response, the prediction is written to the three cache variables before being returned to the ViewModel
 
 When a cache hit occurs, the entire Firebase data fetching pipeline and Claude API call are bypassed entirely — no network requests, no coroutine overhead, instant response.
-Key Technical Decisions:
-Singleton over instance: Chosen to guarantee a single shared cache state across the app lifecycle. Without this, multiple ViewModel instances would each hold their own empty cache, defeating the purpose of the strategy entirely.
-Time-based expiration (30 min): Chosen because AI predictions for a specific hour remain reasonably accurate within a 30-minute window. This balances prediction freshness with API cost reduction — avoiding redundant calls while ensuring the data doesn't become stale.
-Hour-based invalidation: Beyond time expiration, the cache is also invalidated when the target hour changes. This ensures that as the clock advances, Claude is always consulted for the new hour rather than serving a prediction from a previous one.
-Thread Safety: The Singleton is initialized using Kotlin's @Volatile annotation combined with a synchronized block, ensuring that even under concurrent access from multiple coroutines, only one instance is ever created and the cache variables are safely shared.                                                                                                          
+
+### Key Technical Decisions:
+
+**Singleton over instance:** Chosen to guarantee a single shared cache state across the app lifecycle. Without this, multiple ViewModel instances would each hold their own empty cache, defeating the purpose of the strategy entirely.
+
+**Time-based expiration (30 min):** Chosen because AI predictions for a specific hour remain reasonably accurate within a 30-minute window. This balances prediction freshness with API cost reduction — avoiding redundant calls while ensuring the data doesn't become stale.
+
+**Hour-based invalidation:** Beyond time expiration, the cache is also invalidated when the target hour changes. This ensures that as the clock advances, Claude is always consulted for the new hour rather than serving a prediction from a previous one.
+
+**Thread Safety:** The Singleton is initialized using Kotlin's @Volatile annotation combined with a synchronized block, ensuring that even under concurrent access from multiple coroutines, only one instance is ever created and the cache variables are safely shared.                                                                                                          
                                                                     
   ---                                             
 
