@@ -3,10 +3,7 @@
 
 
 ***
-
-* [iOS LINK](url)
-* [Android LINK](url)
-* [Ethics Video ](url)
+* [Ethics Video ](https://www.youtube.com/watch?v=nvz94PmmB3U)
 
 ***
 
