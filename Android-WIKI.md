@@ -66,11 +66,12 @@ Cache flow: User opens HomeScreen → predictWithAI() called → isCacheValid() 
   | HomeScreen - OccupancyPredictor | If no cache exists and device is offline, card shows "No Data Prediction Available" message instead of crashing or showing a broken state. |
 
 
-### Real-Time Connectivity Detection — David Santiago
+### Autenticación (LoginScreen / AuthViewModel / AuthRepository) — David Santiago
+#### Real-Time Connectivity Detection 
 
 `NetworkMonitor` exposes two mechanisms to query network status: `isOnline()`, a point-in-time check used during ViewModel initialization and when the "Log In" button is pressed; and `networkStateFlow: Flow<Boolean>`, a reactive flow built on `callbackFlow` + `ConnectivityManager.NetworkCallback` that emits `true`/`false` whenever the device connects or disconnects. `LoginScreen` collects this via `collectAsState` and shows or hides the banner *"Offline mode. Using locally saved credentials."* in real-time, without requiring manual recomposition. The same flow is collected in `DetailsScreen`, reactively controlling both the refresh button opacity/interactivity and the offline banner visibility.
 
-### Encrypted Credentials for Offline Login — David Santiago
+#### Encrypted Credentials for Offline Login 
 
 Every successful online login (email/password or biometric) triggers `AuthRepository.saveCredentials()`, which persists the email, password, and a `last_firebase_validation` timestamp in `EncryptedSharedPreferences` (AES-256-GCM). When offline, `validateOfflineCredentials()` performs a local comparison under two conditions: the credentials match the saved ones, and the last remote validation timestamp is less than 7 days old. After this window expires, a network connection is required to force re-validation with Firebase. Registration always requires a connection — there is no offline route for creating new accounts.
 
@@ -83,11 +84,12 @@ Login flow: User presses "Log In" → `isOnline()` check → **Online + email/pa
 | Offline + email/password | `handleOfflineLogin` → Locally compares against encrypted credentials (max. 7 days) |
 | Offline + biometrics | Fingerprint verified by Android → If successful, `handleOfflineLogin` with saved credentials (same 7-day policy) |
 
-### "Remember Me" with 30-Day Session — David Santiago
+#### "Remember Me" with 30-Day Session 
 
 `AuthRepository.saveRememberMePreferences()` saves the email and a `last_login_time` timestamp in `EncryptedSharedPreferences`. On app launch, `LoginScreen` runs a `LaunchedEffect` that reads the preferences and calls `checkAndAutoLogin()` → `shouldAutoLogin()`, which validates that "Remember Me" is active and that the time elapsed since the last login is less than `30L * 24 * 60 * 60 * 1000` ms (30 days, using `Long` to avoid `Int` overflow). If valid, it calls `refreshAutoLoginSession()` to renew the 30-day counter and navigates directly to `HOME` without displaying the login form. Logout calls `clearRememberMePreferences()` and `clearCredentials()` simultaneously, removing both auto-login capability and offline access from the device.
 
-### Native Firestore Persistence (Local Disk) — David Santiago
+### Details Page (DetailsScreen / SharedDetailsViewModel / ParkingRepository) - David Santiago
+#### Native Firestore Persistence (Local Disk)
 
 In `MainActivity.onCreate()`, before any operation, Firestore is configured with:
 
@@ -100,7 +102,7 @@ FirebaseFirestoreSettings.Builder()
 
 This forces the Firestore SDK to save a copy of all queried documents to disk. With `CACHE_SIZE_UNLIMITED`, the cache is never evicted due to storage pressure, ensuring offline data is always available regardless of document size.
 
-### Data Origin Detection and Last Sync Timestamp — David Santiago
+#### Data Origin Detection and Last Sync Timestamp — David Santiago
 
 `ParkingRepository.getParkingSpotsWithSource()` uses `addSnapshotListener` and reads `snapshot.metadata.isFromCache` on every delivery. When `isFromCache == false` (server response), the current timestamp is persisted to plain `SharedPreferences` under `last_server_update`. The ViewModel exposes this field as `lastUpdate` to drive the *"Showing data from [last update]"* banner in the UI.
 
@@ -108,7 +110,7 @@ Data origin flow: First snapshot arrives → `isFromCache = true` (local disk) �
 
 `SharedDetailsViewModel` loads `last_server_update` immediately in its `init` block, so the label is never empty — even before any Firestore snapshot arrives.
 
-### Manual Refresh with Source.SERVER — David Santiago
+#### Manual Refresh with Source.SERVER — David Santiago
 
 The refresh button in `DetailsScreen` is reactively controlled by `networkStateFlow`: it renders at `alpha = 0.4f` and is non-interactive when offline, and fully opaque and clickable when online. Pressing it calls `ParkingRepository.forceRefreshParkingSpots()`, which executes `.get(Source.SERVER)` — bypassing the local cache and going directly to Firestore. `lastUpdate` and `last_server_update` are only updated when the server responds successfully. If the call fails (e.g., no actual connection despite `isOnline` being true at the moment of the click), the state remains unchanged without crashing.
 
@@ -135,6 +137,14 @@ This strategy handles all sensitive data required for the login and "Remember Me
   - **Session Management:** Persists "Remember Me" preferences and timestamps to manage a 30-day auto-login window.
   - **Biometric Support:** Acts as a secure vault for credentials that are only released to the `AuthRepository` after a successful fingerprint scan.
 
+**Key Technical Decisions:** Utilizing `EncryptedSharedPreferences` with a 7-day re-validation policy.
+
+- **Why Encrypted Storage?** Standard `SharedPreferences` stores data in plain XML. Since we need to persist the user's email and password to allow **Offline Login**, we chose the `Security` crypto library. This ensures that sensitive credentials are encrypted using **AES-256-GCM** and the keys are managed by the hardware-backed **Android Keystore**, preventing data theft even on rooted devices.
+    
+- **Why a 7-day TTL (Time-To-Live)?** To balance convenience and security. An indefinite offline login poses a security risk if an account is disabled on the server. By enforcing a `last_firebase_validation` check, we ensure the app eventually forces a handshake with Firebase to verify the account status.
+    
+- **Strategy Pattern for Auth:** We decoupled the logic into `AuthStrategy` classes (Email vs. Biometric). This allows the app to seamlessly switch between remote Firebase calls and local decryption logic based on the `NetworkMonitor` state.
+
 ### Eventual Connectivity for Data (`Firestore Native Persistence`) — David Santiago
 
 This strategy is used to keep the parking spot information and the Details Screen informative even without an active internet connection.
@@ -145,7 +155,15 @@ This strategy is used to keep the parking spot information and the Details Scree
   - **Metadata Tracking:** Uses a separate, plain `SharedPreferences` file to store the `last_server_update` timestamp.
 - **Purpose:**
   - **Data Availability:** Provides immediate access to the last known state of the parking lot when the device is offline.
-  - **Transparency:** Allows the UI to distinguish between "Live" and "Cached" data using the `isFromCache` metadata, displaying a clear "Last Update" label to the user so they know exactly how old the information is.                                                                            
+  - **Transparency:** Allows the UI to distinguish between "Live" and "Cached" data using the `isFromCache` metadata, displaying a clear "Last Update" label to the user so they know exactly how old the information is.
+
+**Key Technical Decisions:** Leveraging Firestore Native Persistence combined with custom Metadata Tracking.
+
+- **Why Firestore Persistence?** Instead of building a manual SQLite/Room database for a simple list of parking spots, we enabled Firestore’s native disk cache. This acts as our **Local Storage**, automatically mirroring server documents. Setting `CACHE_SIZE_UNLIMITED` ensures that data for frequently visited parking lots is never evicted due to storage pressure.
+    
+- **Why Custom Metadata (isFromCache)?** Users need to know if the data they are seeing is live or cached. By intercepting `snapshot.metadata.isFromCache`, we can trigger a reactive UI banner.
+    
+- **Why separate SharedPreferences for Timestamps?** While Firestore caches the data, it doesn't easily expose the _exact time_ of the last successful server sync in a way that survives app restarts effectively for our "Last Update" label. We decided to persist a `last_server_update` timestamp manually in a lightweight storage every time `isFromCache` is false. This ensures the user always sees a transparent record of data freshness, even when opening the app completely offline.                                                                            
                                                                                                                                                                  
   ---                                                                                                                                                            
                                                                                                                                                                  
