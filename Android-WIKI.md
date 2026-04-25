@@ -49,9 +49,9 @@ Cache flow: User opens HomeScreen → predictWithAI() called → isCacheValid() 
 
   ### Two protected scenarios — Juan:
 
-  |||
-  |||
-  |||
+  | View | What happens offline |
+  | OccupancyPredictorCard | Skips Claude API call. Shows last cached prediction with availability percentage, recommended time, confidence and AI reasoning. Cache valid for 30 minutes. |
+  | HomeScreen - OccupancyPredictor | If no cache exists and device is offline, card shows "No Data Prediction Available" message instead of crashing or showing a broken state. |
 
   *(teammate 2 strategy here)* — [Teammate Name]                                                                                                                   
   *(teammate 3 strategy here)* — [Teammate Name]
