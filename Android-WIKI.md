@@ -18,8 +18,11 @@
 
 ## a. Features Delivered in Sprint 3                                                                                                                           
                                                                                                                
-  - *(teammate feature here)* — [Teammate Name]                                                                                                                  
-  - *(teammate feature here)* — [Teammate Name]                                                                                                                  
+  - (Smart Feature) AI Occupancy Predictor with Caching Strategy - Juan David
+  - (Context Aware) Floor Recommendation based on daily occupancy average duration - Juan David
+  - (External Service) Weather Estimator Card - Juan David
+  - (Type 2 BQ - UX) Push notifications when new spots get free based on favorite driver hour - Juan David
+  - (Sensor) Navigation Assistance to parking using Google Maps - Juan David                                                                                                      
                                                                                                                                                                  
   ---                                                                                                                                                           
 
