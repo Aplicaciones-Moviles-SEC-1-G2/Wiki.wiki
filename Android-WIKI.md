@@ -39,7 +39,20 @@
                                                                                                                                                                  
   ## c. Eventual Connectivity Strategy                                                                                                            
                                                                                                                                                                  
-  *(teammate 1 strategy here)* — [Teammate Name]
+  ### In-Memory Cache + Offline Graceful Degradation — Juan
+
+Implemented an in-memory caching strategy inside OccupancyRepository using the Singleton pattern to ensure a single shared cache instance across the entire app. The cache stores the last successful AI prediction returned by Claude, along with the hour it was generated for and the timestamp of when it was obtained. Before making any API call, the system validates three conditions: whether a cached prediction exists, whether it matches the requested hour, and whether it was obtained less than 30 minutes ago.
+
+When offline, the app skips the Claude API call entirely and falls back to the cached prediction stored in memory from the last successful connection. No error is thrown to the user — instead, the last known prediction is served instantly, preserving a smooth and uninterrupted experience.
+
+Cache flow: User opens HomeScreen → predictWithAI() called → isCacheValid() check → Cache hit: return cached OccupancyPrediction instantly → Cache miss or offline: attempt Claude API call → On success: update cache → On failure/offline: serve last cached prediction if available
+
+  ### Two protected scenarios — Juan:
+
+  |||
+  |||
+  |||
+
   *(teammate 2 strategy here)* — [Teammate Name]                                                                                                                   
   *(teammate 3 strategy here)* — [Teammate Name]
                                                                                                                                                               
