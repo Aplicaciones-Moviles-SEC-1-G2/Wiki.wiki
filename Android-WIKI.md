@@ -147,6 +147,8 @@ This strategy handles all sensitive data required for the login and "Remember Me
     
 - **Strategy Pattern for Auth:** We decoupled the logic into `AuthStrategy` classes (Email vs. Biometric). This allows the app to seamlessly switch between remote Firebase calls and local decryption logic based on the `NetworkMonitor` state.
 
+---
+
 ### Eventual Connectivity for Data (`Firestore Native Persistence`) — David Santiago
 
 This strategy is used to keep the parking spot information and the Details Screen informative even without an active internet connection.
