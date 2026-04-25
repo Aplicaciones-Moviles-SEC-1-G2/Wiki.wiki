@@ -22,7 +22,12 @@
   - (Context Aware) Floor Recommendation based on daily occupancy average duration - Juan David
   - (External Service) Weather Estimator Card - Juan David
   - (Type 2 BQ - UX) Push notifications when new spots get free based on favorite driver hour - Juan David
-  - (Sensor) Navigation Assistance to parking using Google Maps - Juan David                                                                                                      
+  - (Sensor) Navigation Assistance to parking using Google Maps - Juan David
+  - (External Service) Firebase database connection - David Santiago
+  - (Authentication/External Service) Authentication using email and password. Validation with Firebase auth - David Santiago
+  - (Authentication/External Service) Login with Fingerprint - David Santiago
+  - (Authentication/External Service) Register Page/Profile Page - David Santiago
+                                                                        
                                                                                                                                                                  
   ---                                                                                                                                                           
 
@@ -34,6 +39,9 @@
 | BQ-OCCUPANCY | What is the average parking occupancy percentage for each hour of the day? | Query the parking_occupancy_history collection using the hour and occupancyPercentage attributes. Group all records by hour and calculate the average occupancyPercentage for each hour. Visualize in a dashboard as a bar chart showing the average occupancy percentage per hour of the day. | Juan |
 | BQ-DURATION | What is the average parking duration per floor? | Query the vehicle_records collection filtering only type = "exit" records, using the floor and durationHours attributes. Group records by floor and calculate the average durationHours per floor. Visualize in a dashboard as a bar chart showing the average parking duration for each floor. | Juan |
 | BQ-USERS | What percentage of registered users have at least one entry record in the parking lot? | Query the vehicle_records collection filtering only type = "entry" records, using the ownerEmail attribute to count unique users who have visited the parking. Cross-reference with the total number of users in the users collection. Visualize in a dashboard as a donut chart showing the percentage of users who have used the parking versus those who have never visited. | Juan |
+| BQ-SCREENS | Which are the most visited and used screens? | Query the screen_view event in Firebase Analytics. Group by the firebase_screen parameter to count total views per screen. Sort by frequency in descending order. Visualize in a dashboard as a bar chart showing the most active parts of the application. | David Santiago |
+| BQ-LPR-CONFIDENCE | What is the mean confidence of the LPR System? | Query the lpr_recognition events or logs in Firestore/Analytics. Use the confidence_score attribute to calculate the global average. Visualize in a dashboard as a gauge chart to monitor the overall accuracy of the license plate recognition system.| David Santiago |
+
                                                                                                                                                                  
   ---                                                               
                                                                                                                                                                  
@@ -53,14 +61,87 @@ Cache flow: User opens HomeScreen → predictWithAI() called → isCacheValid() 
   | OccupancyPredictorCard | Skips Claude API call. Shows last cached prediction with availability percentage, recommended time, confidence and AI reasoning. Cache valid for 30 minutes. |
   | HomeScreen - OccupancyPredictor | If no cache exists and device is offline, card shows "No Data Prediction Available" message instead of crashing or showing a broken state. |
 
-  *(teammate 2 strategy here)* — [Teammate Name]                                                                                                                   
+
+### Real-Time Connectivity Detection — David Santiago
+
+`NetworkMonitor` exposes two mechanisms to query network status: `isOnline()`, a point-in-time check used during ViewModel initialization and when the "Log In" button is pressed; and `networkStateFlow: Flow<Boolean>`, a reactive flow built on `callbackFlow` + `ConnectivityManager.NetworkCallback` that emits `true`/`false` whenever the device connects or disconnects. `LoginScreen` collects this via `collectAsState` and shows or hides the banner *"Offline mode. Using locally saved credentials."* in real-time, without requiring manual recomposition. The same flow is collected in `DetailsScreen`, reactively controlling both the refresh button opacity/interactivity and the offline banner visibility.
+
+### Encrypted Credentials for Offline Login — David Santiago
+
+Every successful online login (email/password or biometric) triggers `AuthRepository.saveCredentials()`, which persists the email, password, and a `last_firebase_validation` timestamp in `EncryptedSharedPreferences` (AES-256-GCM). When offline, `validateOfflineCredentials()` performs a local comparison under two conditions: the credentials match the saved ones, and the last remote validation timestamp is less than 7 days old. After this window expires, a network connection is required to force re-validation with Firebase. Registration always requires a connection — there is no offline route for creating new accounts.
+
+Login flow: User presses "Log In" → `isOnline()` check → **Online + email/password:** `EmailAuthStrategy` → Firebase Auth → saves encrypted credentials → **Online + biometrics:** Fingerprint verified by Android → `BiometricAuthStrategy` → Firebase Auth with saved credentials → refreshes timestamp → **Offline + email/password:** `handleOfflineLogin` → local comparison against encrypted credentials (max. 7 days) → **Offline + biometrics:** Fingerprint verified by Android → if successful, `handleOfflineLogin` with saved credentials (same 7-day policy)
+
+| Situation | Route |
+|---|---|
+| Online + email/password | `EmailAuthStrategy` → Firebase Auth → Saves encrypted credentials |
+| Online + biometrics | Fingerprint verified by Android → `BiometricAuthStrategy` → Firebase Auth with saved credentials → Refreshes timestamp |
+| Offline + email/password | `handleOfflineLogin` → Locally compares against encrypted credentials (max. 7 days) |
+| Offline + biometrics | Fingerprint verified by Android → If successful, `handleOfflineLogin` with saved credentials (same 7-day policy) |
+
+### "Remember Me" with 30-Day Session — David Santiago
+
+`AuthRepository.saveRememberMePreferences()` saves the email and a `last_login_time` timestamp in `EncryptedSharedPreferences`. On app launch, `LoginScreen` runs a `LaunchedEffect` that reads the preferences and calls `checkAndAutoLogin()` → `shouldAutoLogin()`, which validates that "Remember Me" is active and that the time elapsed since the last login is less than `30L * 24 * 60 * 60 * 1000` ms (30 days, using `Long` to avoid `Int` overflow). If valid, it calls `refreshAutoLoginSession()` to renew the 30-day counter and navigates directly to `HOME` without displaying the login form. Logout calls `clearRememberMePreferences()` and `clearCredentials()` simultaneously, removing both auto-login capability and offline access from the device.
+
+### Native Firestore Persistence (Local Disk) — David Santiago
+
+In `MainActivity.onCreate()`, before any operation, Firestore is configured with:
+
+```kotlin
+FirebaseFirestoreSettings.Builder()
+    .setPersistenceEnabled(true)
+    .setCacheSizeBytes(FirebaseFirestoreSettings.CACHE_SIZE_UNLIMITED)
+    .build()
+```
+
+This forces the Firestore SDK to save a copy of all queried documents to disk. With `CACHE_SIZE_UNLIMITED`, the cache is never evicted due to storage pressure, ensuring offline data is always available regardless of document size.
+
+### Data Origin Detection and Last Sync Timestamp — David Santiago
+
+`ParkingRepository.getParkingSpotsWithSource()` uses `addSnapshotListener` and reads `snapshot.metadata.isFromCache` on every delivery. When `isFromCache == false` (server response), the current timestamp is persisted to plain `SharedPreferences` under `last_server_update`. The ViewModel exposes this field as `lastUpdate` to drive the *"Showing data from [last update]"* banner in the UI.
+
+Data origin flow: First snapshot arrives → `isFromCache = true` (local disk) → `lastUpdate` loads persisted value from previous session → Second snapshot arrives → `isFromCache = false` (server) → `lastUpdate` updated to actual sync time → new timestamp persisted → **Offline:** only first snapshot (disk) arrives → `lastUpdate` pre-loaded from `last_server_update` in `SharedPreferences` → user sees when the last real sync occurred, not the current time
+
+`SharedDetailsViewModel` loads `last_server_update` immediately in its `init` block, so the label is never empty — even before any Firestore snapshot arrives.
+
+### Manual Refresh with Source.SERVER — David Santiago
+
+The refresh button in `DetailsScreen` is reactively controlled by `networkStateFlow`: it renders at `alpha = 0.4f` and is non-interactive when offline, and fully opaque and clickable when online. Pressing it calls `ParkingRepository.forceRefreshParkingSpots()`, which executes `.get(Source.SERVER)` — bypassing the local cache and going directly to Firestore. `lastUpdate` and `last_server_update` are only updated when the server responds successfully. If the call fails (e.g., no actual connection despite `isOnline` being true at the moment of the click), the state remains unchanged without crashing.
+
+| View | What happens offline |
+|---|---|
+| `LoginScreen` | Shows *"Offline mode. Using locally saved credentials."* banner. Allows login via locally stored encrypted credentials (max. 7 days). Biometric offline login also supported under the same policy. |
+| `DetailsScreen` | Shows *"Showing data from [last update]"* banner with the last real server sync time. Refresh button becomes translucent and non-interactive. Firestore disk cache serves the last known data seamlessly. |
+
+                                                                                                                 
   *(teammate 3 strategy here)* — [Teammate Name]
                                                                                                                                                               
   ---                                                               
                                                   
   ## d. Local Storage Strategy       
 
-  *(teammate caching strategy here)* — [Teammate Name]                                                                                
+### Secure Persistence for Authentication (`EncryptedSharedPreferences`) — David Santiago
+
+This strategy handles all sensitive data required for the login and "Remember Me" features.
+
+- **Technology:** `EncryptedSharedPreferences` utilizing the Android Keystore System.
+- **Security Standard:** Employs AES-256-GCM encryption for both keys and values.
+- **Purpose:**
+  - **Offline Authentication:** Securely stores email and password locally to allow login validation when the Firebase server is unreachable.
+  - **Session Management:** Persists "Remember Me" preferences and timestamps to manage a 30-day auto-login window.
+  - **Biometric Support:** Acts as a secure vault for credentials that are only released to the `AuthRepository` after a successful fingerprint scan.
+
+### Eventual Connectivity for Data (`Firestore Native Persistence`) — David Santiago
+
+This strategy is used to keep the parking spot information and the Details Screen informative even without an active internet connection.
+
+- **Technology:** Firestore Disk Cache + standard `SharedPreferences` for metadata.
+- **Mechanism:**
+  - **Native Disk Persistence:** Configured at the application entry point to automatically mirror server documents to the local disk. A `CACHE_SIZE_UNLIMITED` policy is set to prevent data eviction.
+  - **Metadata Tracking:** Uses a separate, plain `SharedPreferences` file to store the `last_server_update` timestamp.
+- **Purpose:**
+  - **Data Availability:** Provides immediate access to the last known state of the parking lot when the device is offline.
+  - **Transparency:** Allows the UI to distinguish between "Live" and "Cached" data using the `isFromCache` metadata, displaying a clear "Last Update" label to the user so they know exactly how old the information is.                                                                            
                                                                                                                                                                  
   ---                                                                                                                                                            
                                                                                                                                                                  
