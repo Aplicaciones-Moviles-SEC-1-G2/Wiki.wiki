@@ -78,9 +78,11 @@ OccupancyRepository.kt is a Singleton backed by three in-memory variables: cache
 Cache entries store the full OccupancyPrediction object returned by Claude, including predicted availability percentage, confidence, recommended time, and AI reasoning, along with the hour it was generated for and the exact millisecond it was cached.
 Cache validation is handled by isCacheValid(), which enforces three simultaneous conditions:
 
-hasData — a prediction exists in memory
-isSameHour — the cached prediction matches the requested hour
-isNotExpired — less than 30 minutes have elapsed since caching
+**hasData — a prediction exists in memory**
+
+**isSameHour** — the cached prediction matches the requested hour
+
+**isNotExpired** — less than 30 minutes have elapsed since caching
 
 Cache is filled in one moment:
 
