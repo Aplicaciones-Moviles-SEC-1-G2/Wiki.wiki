@@ -1,1 +1,0 @@
-FireBase app release test : https://appdistribution.firebase.dev/i/97ca79d993f55367
