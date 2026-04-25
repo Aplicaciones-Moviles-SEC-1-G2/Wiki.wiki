@@ -120,11 +120,11 @@ The refresh button in `DetailsScreen` is reactively controlled by `networkStateF
 | `DetailsScreen` | Shows *"Showing data from [last update]"* banner with the last real server sync time. Refresh button becomes translucent and non-interactive. Firestore disk cache serves the last known data seamlessly. |
 
                                                                                                                  
-  *(teammate 3 strategy here)* — [Teammate Name]
+*(teammate 3 strategy here)* — [Teammate Name]
                                                                                                                                                               
-  ---                                                               
+---                                                               
                                                   
-  ## d. Local Storage Strategy       
+## d. Local Storage Strategy       
 
 ### Secure Persistence for Authentication (`EncryptedSharedPreferences`) — David Santiago
 
