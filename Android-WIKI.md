@@ -1,6 +1,6 @@
 
 
-## Connectivity Scenarios and other items for the  iOS team 
+## Connectivity Scenarios and other items for the  Android team 
 
 | Feature | Scenario | Expected Response (UX/System) |
 |--------|---------|------------------------------|
@@ -47,7 +47,7 @@ When offline, the app skips the Claude API call entirely and falls back to the c
 
 Cache flow: User opens HomeScreen → predictWithAI() called → isCacheValid() check → Cache hit: return cached OccupancyPrediction instantly → Cache miss or offline: attempt Claude API call → On success: update cache → On failure/offline: serve last cached prediction if available
 
-  ### Two protected scenarios — Juan:
+  ### Two protected views — Juan:
 
   | View | What happens offline |
   | OccupancyPredictorCard | Skips Claude API call. Shows last cached prediction with availability percentage, recommended time, confidence and AI reasoning. Cache valid for 30 minutes. |
