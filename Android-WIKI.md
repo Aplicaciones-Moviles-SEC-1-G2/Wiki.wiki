@@ -137,6 +137,8 @@ This strategy handles all sensitive data required for the login and "Remember Me
   - **Session Management:** Persists "Remember Me" preferences and timestamps to manage a 30-day auto-login window.
   - **Biometric Support:** Acts as a secure vault for credentials that are only released to the `AuthRepository` after a successful fingerprint scan.
 
+---
+
 **Key Technical Decisions:** Utilizing `EncryptedSharedPreferences` with a 7-day re-validation policy.
 
 - **Why Encrypted Storage?** Standard `SharedPreferences` stores data in plain XML. Since we need to persist the user's email and password to allow **Offline Login**, we chose the `Security` crypto library. This ensures that sensitive credentials are encrypted using **AES-256-GCM** and the keys are managed by the hardware-backed **Android Keystore**, preventing data theft even on rooted devices.
@@ -157,6 +159,8 @@ This strategy is used to keep the parking spot information and the Details Scree
   - **Data Availability:** Provides immediate access to the last known state of the parking lot when the device is offline.
   - **Transparency:** Allows the UI to distinguish between "Live" and "Cached" data using the `isFromCache` metadata, displaying a clear "Last Update" label to the user so they know exactly how old the information is.
 
+---
+
 **Key Technical Decisions:** Leveraging Firestore Native Persistence combined with custom Metadata Tracking.
 
 - **Why Firestore Persistence?** Instead of building a manual SQLite/Room database for a simple list of parking spots, we enabled Firestore’s native disk cache. This acts as our **Local Storage**, automatically mirroring server documents. Setting `CACHE_SIZE_UNLIMITED` ensures that data for frequently visited parking lots is never evicted due to storage pressure.
@@ -164,18 +168,15 @@ This strategy is used to keep the parking spot information and the Details Scree
 - **Why Custom Metadata (isFromCache)?** Users need to know if the data they are seeing is live or cached. By intercepting `snapshot.metadata.isFromCache`, we can trigger a reactive UI banner.
     
 - **Why separate SharedPreferences for Timestamps?** While Firestore caches the data, it doesn't easily expose the _exact time_ of the last successful server sync in a way that survives app restarts effectively for our "Last Update" label. We decided to persist a `last_server_update` timestamp manually in a lightweight storage every time `isFromCache` is false. This ensures the user always sees a transparent record of data freshness, even when opening the app completely offline.                                                                            
-                                                                                                                                                                 
-  ---                                                                                                                                                            
-                                                                                                                                                                 
-  ## e. Multi-threading Strategy   
+                                                                                                                                                                 ---                                                                                                                                                            
+                                                                                                                                                                 ## e. Multi-threading Strategy   
 
-  *(teammate caching strategy here)* — [Teammate Name]                                 
+*(teammate caching strategy here)* — [Teammate Name]                                 
                                                                                                                                                                                               
-  ---                                                                                                                                                            
-                                                                                                                                                                 
-  ## f. Caching Strategy                                            
+---                                                                                                                                                            
+                                                                                                                                                                 ## f. Caching Strategy                                            
                                                      
-  ### In-Memory Prediction Cache via OccupancyRepository Singleton — Juan
+### In-Memory Prediction Cache via OccupancyRepository Singleton — Juan
 
 OccupancyRepository.kt is a Singleton backed by three in-memory variables: cachedPrediction, cacheTimestamp, and cachedHour. The Singleton pattern was chosen over a plain instance because it guarantees a single shared cache across all OccupancyPredictorViewModel instances — without it, each ViewModel would create its own repository with an empty cache, making the strategy completely ineffective.
 Cache entries store the full OccupancyPrediction object returned by Claude, including predicted availability percentage, confidence, recommended time, and AI reasoning, along with the hour it was generated for and the exact millisecond it was cached.
