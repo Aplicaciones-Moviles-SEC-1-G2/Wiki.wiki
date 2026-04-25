@@ -79,4 +79,4 @@
 
 ### [[Sprint 3]]
 * [iOS WIKI](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Sprint-3-iOS-WIKI)
-* [Kotline WIKI](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Android-WIKI)
+* [Kotlin WIKI](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Android-WIKI)
