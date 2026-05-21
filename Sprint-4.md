@@ -4,7 +4,7 @@
 
 # Features implemented
 
-# 1. Notifications Feature 
+# 1. Notifications Feature - Mateo Rincon for IOS
 
 ## Overview
 
