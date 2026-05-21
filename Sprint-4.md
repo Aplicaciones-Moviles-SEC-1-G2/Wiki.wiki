@@ -146,15 +146,17 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 #### Android Platform (Kotlin / Jetpack Compose)
 
-- (Smart Feature) AI Occupancy Predictor with Caching Strategy — Juan David
-- (Context Aware) Floor Recommendation based on daily occupancy average duration — Juan David
-- (External Service) Weather Estimator Card — Juan David
-- (Type 2 BQ - UX) Push notifications when new spots get free based on favorite driver hour — Juan David
-- (Sensor) Navigation Assistance to parking using Google Maps — Juan David
-- (External Service) Firebase database connection — David Santiago
-- (Authentication/External Service) Authentication using email and password. Validation with Firebase auth — David Santiago
-- (Authentication/External Service) Login with Fingerprint — David Santiago
-- (Authentication/External Service) Register Page/Profile Page — David Santiago
+| Category | Feature | Responsible |
+|---|---|---|
+| Smart Feature | AI Occupancy Predictor with Caching Strategy | Juan David |
+| Context Aware | Floor Recommendation based on Daily Occupancy Average Duration | Juan David |
+| External Service | Weather Estimator Card | Juan David |
+| Type 2 BQ - UX | Push Notifications When New Spots Get Free Based on Favorite Driver Hour | Juan David |
+| Sensor | Navigation Assistance to Parking Using Google Maps | Juan David |
+| External Service | Firebase Database Connection | David Santiago |
+| Authentication / External Service | Authentication Using Email and Password Validation with Firebase Auth | David Santiago |
+| Authentication / External Service | Login with Fingerprint | David Santiago |
+| Authentication / External Service | Register Page / Profile Page | David Santiago |
 
 
 
