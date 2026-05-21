@@ -2345,7 +2345,7 @@ subscript(key: Key) -> Value? {
 ---
 ---
 
-# Micro-Optimization — Juan Esteban Jiménez (Juanes)
+# Micro-Optimization — IOS
 
 > **Rubric:** Design, implement and justify micro-optimization strategies. Evaluate performance with the profiling tool BEFORE the optimization, implement the optimization, then evaluate AFTER.
 
