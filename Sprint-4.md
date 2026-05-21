@@ -117,6 +117,49 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | 8 | **Parking History** | `HistoryScreen.kt`, `HistoryItem.kt` | View past parking sessions with entry/exit times, durations, and spot details. |
 | 9 | **UI Component Library** | `CustomButton.kt`, `ProgressIndicator.kt`, `StatusBadge.kt`, `BottomNavigationBar.kt` | Reusable Material Design 3 components with consistent theming across all screens. |
 
+### Features implemented for Sprint 3
+
+#### iOS Platform (Swift / SwiftUI)
+| Feature | Owner | PR(s) |
+|---|---|---|
+| NSCache-backed spot caching via `SpotCacheManager` | Juanes | [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| Parallel app launch data load using `withTaskGroup` | Juanes | [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| Offline action queue using `PendingActionsQueue` | Juanes | [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| `NetworkMonitor` shared across the whole app via `@EnvironmentObject` | Juanes | [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| Offline banners on `DashboardView`, `SpotsView`, `GerenteSummaryView`, and `MyHistoryView` | Juanes | [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| Gemini API call skipped when offline in `GerenteSummaryView`, locally computed summary shown instead | Juanes | [#25](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/25), [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| `@AppStorage` for the biometric preference | Juanes | [#26](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/26) |
+| BQ-ORG added to the analytics dashboard | Juanes | [#30](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/30), [#38](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/38) |
+| UserRepository with Offline-First Architecture | Mateo | [#29](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/29) |
+| DiskPersistenceManager for Local Storage | Mateo | [#29](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/29) |
+| Structure Optimization via ArrayMap | Mateo | [#29](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/29) |
+| Offline car registration | Mateo | [#29](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/29) |
+| Multithreading with Swift Concurrency | Mateo | [#29](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/29) |
+| Best floor recommendation in `SpotsView` | Diego | [#18](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/18) |
+| Time-aware dashboard with peak/valley/closing-soon banners (`ParkingStatusBannerView` + `PeakHoursSchedule`) | Diego | [#19](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/19) |
+| License plate OCR via `Vision` (`PlateOCRScannerView`, on-device, works fully offline) | Diego | [#20](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/20) |
+| Calendar export and trip planner via `EventKit` (`CalendarExportViewModel`, `TripPlannerViewModel`) | Diego | [#21](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/21) |
+| Sign-in with Microsoft via Firebase `OAuthProvider("microsoft.com")`, behind `MicrosoftOAuthProviding` for testability | Diego | [#22](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/22) |
+| Personalized floor recommendation driven by `UserPreferences` (`hasMobilityLimitation`, `preferredFloor`) | Diego | [#33](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/33) |
+| Historic peak/valley hours derived from Firestore (`HistoricDemandSchedule`) and the demand insights sheet (`ParkingDemandInsights`, `ParkingDemandInsightsView`) | Diego | [#35](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/35) |
+| AI vehicle scan via Gemini (`VehicleAIScannerViewModel`, structured-JSON prompt, `VehicleIdentification`) | Diego | [#37](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/37) |
+
+#### Android Platform (Kotlin / Jetpack Compose)
+
+- (Smart Feature) AI Occupancy Predictor with Caching Strategy — Juan David
+- (Context Aware) Floor Recommendation based on daily occupancy average duration — Juan David
+- (External Service) Weather Estimator Card — Juan David
+- (Type 2 BQ - UX) Push notifications when new spots get free based on favorite driver hour — Juan David
+- (Sensor) Navigation Assistance to parking using Google Maps — Juan David
+- (External Service) Firebase database connection — David Santiago
+- (Authentication/External Service) Authentication using email and password. Validation with Firebase auth — David Santiago
+- (Authentication/External Service) Login with Fingerprint — David Santiago
+- (Authentication/External Service) Register Page/Profile Page — David Santiago
+
+
+
+
+
 # 1. Notifications Feature — Mateo Rincon
 
 ## Overview
