@@ -200,6 +200,57 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Authentication / External Service | Login with Fingerprint | David Santiago |
 | Authentication / External Service | Register Page / Profile Page | David Santiago |
 
+### Features implemented for Sprint 4 (Developed better in further in the Sprint 4 Wiki)
+
+
+# Technical Strategies
+
+## Eventual Connectivity Strategies
+
+| Strategy | Description |
+|---|---|
+| Connection Loss Notifications | The system detects connectivity interruptions using `NWPathMonitor` and immediately notifies the user when the application enters offline mode. |
+| Offline Operational Warnings | Users continue receiving parking availability information even without internet access, but the app clearly indicates that the data may be outdated or cached. |
+| Deferred Synchronization | Events generated while offline are temporarily stored locally and uploaded automatically once connectivity is restored. |
+| Event Queueing | Parking updates, OCR detections, and analytics events are queued locally during offline periods to avoid data loss. |
+| Background Reconnection Handling | A background synchronization process continuously waits for network recovery before retrying pending uploads. |
+
+---
+
+# Caching Strategies
+
+| Strategy | Description |
+|---|---|
+| LRU Cache (Least Recently Used) | Frequently accessed parking and analytics data remain cached while older unused entries are evicted automatically. |
+| Array Maps | Lightweight array-based maps are used for optimized parking spot lookup and low-memory occupancy tracking. |
+| `NSCache` | Used for temporary in-memory storage of parking snapshots, recommendations, and analytics results to improve runtime performance. |
+| Picasso Image Caching | Image resources such as parking previews or profile pictures are cached locally to reduce network requests and improve loading speed. |
+| Offline Snapshot Cache | The latest parking occupancy state is continuously cached to support underground/offline operation. |
+
+---
+
+# Local Storage Strategies
+
+| Strategy | Description |
+|---|---|
+| Relational Database | Structured parking records and analytics data can be persisted locally using relational storage models. |
+| Local Files | Temporary exports, cached reports, and offline assets are stored as local files within the device. |
+| Preferences Storage | Lightweight user configuration values such as notification settings and preferred floors are stored locally. |
+| `UserDefaults` | Used for fast key-value persistence of thresholds, onboarding state, and user preferences. |
+| Offline Persistence | Critical operational data remains available even after app relaunch or temporary connectivity loss. |
+
+---
+
+# Multi-Threading Strategies
+
+| Strategy | Description |
+|---|---|
+| Coroutines with Dispatchers | Background operations are executed using coroutines with dispatchers to prevent UI blocking during heavy processing. |
+| Multiple Concurrent Coroutines | Multiple coroutines run simultaneously for occupancy calculations, notifications, synchronization, and analytics processing. |
+| Input/Output Dispatchers | IO dispatchers manage Firebase communication, local persistence, and cache synchronization asynchronously. |
+| Task Result Coordination | Concurrent task results are aggregated safely before updating the UI or local cache state. |
+| Background Processing Isolation | Heavy computations are isolated from the main thread to maintain smooth UI rendering and responsiveness. |
+
 
 ---
 # Features implemented for Sprint 4
