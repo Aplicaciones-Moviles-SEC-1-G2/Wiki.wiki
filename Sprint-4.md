@@ -160,11 +160,11 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 
 
+### Features implemented for Sprint 2
 
+### 1. Notifications Feature — Mateo Rincon
 
-# 1. Notifications Feature — Mateo Rincon
-
-## Overview
+### Overview
 
 The Notifications feature provides a proactive and reactive local alert system designed to optimize driver flow toward the SD Building parking facility. The system leverages iOS local push notifications through the `UserNotifications` framework to keep users informed about parking availability and connectivity changes in real time.
 
