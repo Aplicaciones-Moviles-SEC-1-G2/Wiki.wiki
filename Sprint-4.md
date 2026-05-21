@@ -4,7 +4,7 @@
 
 ---
 
-# Value Proposition — Juan Esteban Jiménez (Juanes)
+# Value Proposition 
 
 ## What is SD Smart Parking?
 
