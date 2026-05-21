@@ -82,6 +82,41 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 ---
 
+### Features implemented for Sprint 2
+
+#### iOS Platform (Swift / SwiftUI)
+
+| # | Feature | Key Files | Description |
+|---|---------|-----------|-------------|
+| 1 | **Email/Password Authentication** | `AuthViewModel.swift`, `LoginView.swift`, `RegistrationView.swift` | Users can register and sign in with email and password via Firebase Auth. Form validation and error handling included. |
+| 2 | **Google Sign-In** | `AuthViewModel.swift`, `LoginView.swift` | OAuth 2.0 flow using Google Identity SDK. Token exchange with Firebase Auth for unified session management. |
+| 3 | **Biometric Authentication (Face ID / Touch ID)** | `AuthViewModel.swift`, `BiometricLockView.swift` | Uses `LocalAuthentication` framework to evaluate biometric policy. Supports soft logout (biometric lock screen) and full logout. Automatically triggers Face ID on appear. |
+| 4 | **QR Code Spot Scanner** | `QRScannerView.swift`, `SpotQRSheet.swift` | Uses `AVFoundation` camera to scan QR codes on parking spots. Validates scanned code against expected spot identifier and confirms reservation. |
+| 5 | **Real-time Parking Availability** | `ParkingViewModel.swift`, `SpotsView.swift`, `SpotCard.swift` | Displays parking spots by floor with real-time occupied/available status from Firestore. |
+| 6 | **Active GPS Navigation** | `NavigationManager.swift`, `ActiveNavigationView.swift`, `SDNavigationView.swift` | `CLLocationManager` tracks user position and calculates ETA/distance to SD building. Route displayed on Apple Maps with auto-recalculation every 50m. |
+| 7 | **Google Maps & Apple Maps Integration** | `GoogleMapsView.swift`, `AppleMapsView.swift` | Users can open navigation in either Google Maps or Apple Maps to get turn-by-turn directions. |
+| 8 | **Role-based Dashboard** | `ContentView.swift`, `GerenteTabView.swift`, `UsuarioTabView.swift` | Manager and driver users see entirely different tab structures after login based on their Firestore role. |
+| 9 | **Manager: Vehicle Records** | `RegistroVehiculosView.swift`, `CreateRecordView.swift`, `RecordDetailView.swift` | Managers can create entry/exit records for vehicles with OCR confidence scoring. Records list with detail view. |
+| 10 | **Manager: Reports Dashboard** | `ReportsView.swift`, `GerenteSummaryView.swift` | Occupancy summary, usage trends, and aggregated analytics for parking administrators. |
+| 11 | **Manager: Parking Configuration** | `ConfigurationView.swift`, `ParkingConfig.swift` | Configure number of floors, spots per floor, hourly rates, and building metadata. Saved to Firestore `config/parking`. |
+| 12 | **User Profile Management** | `Profile.view.swift`, `EditProfileView.swift` | View and edit user name and email. Changes persisted to Firestore. |
+| 13 | **Vehicle (Car) Management** | `CarsView.swift`, `Car.swift` | Add, view, and manage registered vehicles (plate number + name). Stored in user's Firestore document. |
+| 14 | **Driver Dashboard** | `DashboardView.swift`, `CollapsibleHeader.swift`, `StaticHeader.swift` | Collapsible-header dashboard showing parking status summary and quick navigation actions. |
+
+#### Android Platform (Kotlin / Jetpack Compose)
+
+| # | Feature | Key Files | Description |
+|---|---------|-----------|-------------|
+| 1 | **Email/Password Authentication** | `LoginScreen.kt`, `RegisterScreen.kt`, Firebase Auth integration | Users register with expanded form (phone, vehicle details, role) and sign in. Loading states and error handling. |
+| 2 | **Firebase Firestore Integration** | `ParkingRepository.kt`, `ParkingData.kt` | Real-time parking data from Firestore with snapshot listeners. Repository pattern abstracts all database operations. |
+| 3 | **Compass Navigation (Sensor)** | `NavigationViewModel.kt`, `CompassArrow.kt`, `NavigationScreen.kt` | Uses accelerometer + magnetometer sensors to compute device bearing. Animated compass arrow points toward SD building. Displays real-time bearing (0–360°), distance, and current location. |
+| 4 | **GPS Location Tracking** | `LocationManager.kt`, `NavigationViewModel.kt` | `FusedLocationProviderClient` obtains real-time location. Distance to destination calculated using haversine formula. |
+| 5 | **Google Maps Integration** | `MapsHelper.kt`, `NavigationScreen.kt` | "Start Trip" button opens Google Maps with pre-configured route to SD building parking. |
+| 6 | **Parking Spot Visualization** | `HomeScreen.kt`, `ParkingCard.kt`, `FloorCard.kt`, `DetailsScreen.kt` | Home screen shows parking status cards. Detail screen shows floor-by-floor spot availability with progress indicators. |
+| 7 | **User Profile** | `ProfileScreen.kt`, `UserProfile` model | Display and manage user profile data stored in Firestore. |
+| 8 | **Parking History** | `HistoryScreen.kt`, `HistoryItem.kt` | View past parking sessions with entry/exit times, durations, and spot details. |
+| 9 | **UI Component Library** | `CustomButton.kt`, `ProgressIndicator.kt`, `StatusBadge.kt`, `BottomNavigationBar.kt` | Reusable Material Design 3 components with consistent theming across all screens. |
+
 # 1. Notifications Feature — Mateo Rincon
 
 ## Overview
