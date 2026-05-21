@@ -160,7 +160,9 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 
 
-### Features implemented for Sprint 2
+### Features implemented for Sprint 4
+
+---
 
 ### 1. Notifications Feature — Mateo Rincon
 
