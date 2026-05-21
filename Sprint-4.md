@@ -159,10 +159,10 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Authentication / External Service | Register Page / Profile Page | David Santiago |
 
 
-
+---
 ### Features implemented for Sprint 4
 
----
+
 
 ### 1. Notifications Feature — Mateo Rincon
 
