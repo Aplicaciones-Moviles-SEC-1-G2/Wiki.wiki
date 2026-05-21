@@ -1,6 +1,6 @@
 # Wiki for the fourth and final sprint
 
-### Ethics video link:
+### Ethics video link: https://youtu.be/eOnyS44IF8o
 
 ---
 
