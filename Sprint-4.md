@@ -1945,7 +1945,7 @@ Orange banner "Offline — showing last snapshot" appears. The last computed `fl
 ---
 ---
 
-## Nearby Parking Feature — Santiago Gomez
+## 6. Nearby Parking Feature — Santiago Gomez
 
 > **This feature contains: New View, Threading Strategies, Connectivity Scenarios, Cache use and Local Storage usage — ALL IMPLEMENTED IN 3 FILES**
 
