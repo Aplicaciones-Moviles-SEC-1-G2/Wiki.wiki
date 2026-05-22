@@ -121,6 +121,12 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 ---
 
+# MICRO-OPTIMIZATIONS - Android OS (Kotlin)
+
+[Micro-Optimizations [JUAN]](Micro-OptimizationS)
+
+---
+
 # Features implemented
 
 ---
