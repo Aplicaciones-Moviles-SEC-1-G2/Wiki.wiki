@@ -1,3 +1,5 @@
+MICRO-OPTIMIZATIONS [JUAN DAVID]
+
 DEFINITION OF SCENARIOS
 Scenarios — ParkingStats Feature
 Scenario 1 — First open with network connection
