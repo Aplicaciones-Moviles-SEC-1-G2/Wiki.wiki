@@ -54,7 +54,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Pre-Optimization Analysis — Live Telemetry
 
-<img width="1754" height="850" alt="image" src="https://github.com/user-attachments/assets/65a26916-d7f1-466a-86f3-cb28134a1cb0" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/65a26916-d7f1-466a-86f3-cb28134a1cb0" />
 
 **CPU:**
 
