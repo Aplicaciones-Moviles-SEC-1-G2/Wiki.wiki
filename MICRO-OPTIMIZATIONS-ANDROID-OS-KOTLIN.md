@@ -546,7 +546,7 @@ The user navigates back and reopens NearbyParkingScreen within 10 minutes. The L
 
 The following recording was captured using **Track Memory Consumption — Java/Kotlin Allocations** in Android Studio Profiler. The session covers navigating to RegisterScreen and typing 5 characters in the email field.
 
-<img width="2878" height="1078" alt="image" src="https://github.com/user-attachments/assets/fc0b0b0f-d816-49a7-8f83-ad918cee3dac" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fc0b0b0f-d816-49a7-8f83-ad918cee3dac" />
 
 
 **Allocations identified:**
@@ -567,9 +567,9 @@ The following recording was captured using **Track Memory Consumption — Java/K
 
 The following recording was captured using **Track Memory Consumption — Java/Kotlin Allocations** in Android Studio Profiler. The session covers opening NearbyParkingScreen from scratch with the app fully killed (cold LruCache) to ensure `withDistances()` and `saveToSharedPreferences()` are both executed.
 
-<img width="2866" height="584" alt="image" src="https://github.com/user-attachments/assets/e52cb2a7-f034-4884-9737-baf22bd9c7e9" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e52cb2a7-f034-4884-9737-baf22bd9c7e9" />
 
-<img width="2879" height="700" alt="image" src="https://github.com/user-attachments/assets/e43470b8-5531-448c-be4b-c51864709d1b" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e43470b8-5531-448c-be4b-c51864709d1b" />
 
 
 **Allocations identified:**
@@ -715,7 +715,7 @@ private fun withDistances(list: List<NearbyParking>): List<NearbyParking> {
 
 The same recording scenario was repeated after applying `remember {}` to the three `Regex` objects.
 
-<img width="2878" height="1224" alt="image" src="https://github.com/user-attachments/assets/004282aa-5ef3-4f64-a41b-d5c1d0632547" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/004282aa-5ef3-4f64-a41b-d5c1d0632547" />
 
 **Results:**
 
@@ -733,10 +733,10 @@ The same recording scenario was repeated after applying `remember {}` to the thr
 
 The same recording scenario was repeated after applying both optimizations — `FloatArray` moved outside the loop and `forEach` replaced with an indexed loop.
 
-<img width="2880" height="648" alt="image" src="https://github.com/user-attachments/assets/5da964cf-0621-44c7-9bc3-dacee72f1d8d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5da964cf-0621-44c7-9bc3-dacee72f1d8d" />
 
 
-<img width="2879" height="700" alt="image" src="https://github.com/user-attachments/assets/168746ce-0e98-4c56-abad-41d1828fa5cf" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/168746ce-0e98-4c56-abad-41d1828fa5cf" />
 
 
 **Results:**
