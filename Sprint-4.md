@@ -1942,6 +1942,264 @@ Orange banner "Offline — showing last snapshot" appears. The last computed `fl
 ```text
 2026-05-21
 ```
+---
+---
+
+## Nearby Parking Feature — Santiago Gomez
+
+> **This feature contains: New View, Threading Strategies, Connectivity Scenarios, Cache use and Local Storage usage — ALL IMPLEMENTED IN 3 FILES**
+
+---
+
+### Overview
+
+The Nearby Parking feature provides a proactive alternative-parking discovery system designed to help drivers find available parking options near the SD Building when the main parking is at high occupancy. The system leverages Firebase Firestore as the remote data source, combined with a multi-layer local data strategy, to keep users informed about nearby alternatives even in offline scenarios.
+
+The feature focuses on two critical operational scenarios:
+
+- **High Occupancy Alert Entry Point:** A contextual banner appears automatically on the Home screen when occupancy reaches or exceeds 70%, directing the user to the Nearby Parking screen.
+- **Offline Resilience Mode:** Detects when the device loses network coverage and seamlessly falls back through a three-tier data chain — in-memory cache → local storage — displaying the last known parking data with a clear indicator of data freshness.
+
+---
+
+### Architecture Overview
+
+```text
+[Firestore / Network]
+        │
+        ▼
+┌───────────────────────┐
+│  NearbyParkingRepo    │  ← Singleton · manages all data access
+│  ┌─────────────────┐  │
+│  │ Firestore Fetch  │  │  Dispatchers.IO  (network)
+│  │ Distance Calc    │  │  Dispatchers.Default (CPU)
+│  │ LruCache         │  │  In-memory · TTL 10 min
+│  │ SharedPrefs      │  │  Persisted · survives app restart
+│  └─────────────────┘  │
+└──────────┬────────────┘
+           │
+           ▼
+┌──────────────────────────┐
+│ NearbyParkingViewModel   │  ← AndroidViewModel · StateFlow · NetworkMonitor
+└──────────┬───────────────┘
+           │
+           ▼
+┌──────────────────────┐
+│  NearbyParkingScreen  │  ← Jetpack Compose · DataSourceBanner · LazyColumn
+└──────────────────────┘
+```
+
+---
+
+### Core Functionalities
+
+#### 1. Alternative Parking Discovery
+
+When the SD Building parking lot reaches high occupancy (≥ 70%), a banner appears automatically on the Home screen inviting the user to explore nearby alternatives. The `NearbyParkingScreen` displays a sorted list of parking lots ordered by walking distance from the SD Building, each card showing name, address, approximate capacity, distance in meters, and an availability badge (High / Medium / Low).
+
+**Entry Point Logic**
+
+```kotlin
+if (occupancyPercentageDisplay >= 70) {
+    NearbyParkingBanner(onNearbyParkingClick)
+}
+```
+
+**Directions Integration**
+
+Each parking card includes a **"How to get there"** button that launches Google Maps with turn-by-turn navigation to the selected parking coordinates. Every navigation tap is also logged asynchronously to the Firestore `navigation_events` collection for analytics — this write does not block the Maps launch.
+
+---
+
+#### 2. Offline Resilience Mode
+
+The system detects network connectivity loss using the existing `NetworkMonitor` utility (based on Android's `ConnectivityManager`). When the device goes offline, the Repository silently falls back through its data chain without any change to user-facing logic. The screen updates its `DataSourceBanner` to reflect the data freshness level.
+
+**Example Scenario**
+
+```text
+User opens Nearby Parking with no connectivity →
+Firestore fetch fails →
+Repository checks LruCache (in-memory, valid for 10 min) →
+If expired, reads SharedPreferences (persisted across sessions) →
+Screen shows "📦 Offline · Last sync dd/MM/yyyy HH:mm"
+```
+
+---
+
+### Local Persistence Strategy
+
+#### SharedPreferences Storage
+
+The feature uses `SharedPreferences` for lightweight persistent local storage that survives app restarts and process death.
+
+**Storage File:** `nearby_parking_prefs`
+
+| Key | Type | Content |
+|---|---|---|
+| `nearby_parking_json` | `String` | Full parking list serialized as `JSONArray` |
+| `nearby_parking_saved_at` | `Long` | Epoch ms timestamp of last successful Firestore fetch |
+
+**Storage Behavior**
+- Written immediately after every successful Firestore fetch via `prefs.edit().apply()` (non-blocking, off main thread on `Dispatchers.IO`).
+- Read as a last resort when both Firestore and LruCache are unavailable.
+- `distanceMeters` is intentionally **not persisted** — it is a computed field recalculated from coordinates on every load to avoid stale distance values.
+
+**Design Rationale**
+
+Using `SharedPreferences` over Room avoids schema management overhead for a small, semi-static dataset. The parking lot list changes infrequently (only when new locations are added by the manager in the Firebase Console), making key-value JSON storage a pragmatic and efficient choice.
+
+---
+
+### In-Memory Cache Strategy
+
+#### LruCache
+
+The Repository maintains an `LruCache<String, Pair<List<NearbyParking>, Long>>` with a single entry keyed as `"nearby_parking"` and a TTL of 10 minutes.
+
+```kotlin
+private val nearbyParkingCache = LruCache<String, Pair<List<NearbyParking>, Long>>(1)
+private val cacheTtlMs = 10 * 60 * 1000L  // 10 minutes
+```
+
+**Cache Lifecycle**
+
+| Event | Cache Behavior |
+|---|---|
+| Successful Firestore fetch | Cache written with current timestamp |
+| Screen re-entered within TTL | Cache hit — no network call made |
+| Screen re-entered after TTL expires | Cache miss — Firestore fetch attempted |
+| App process killed | Cache lost — falls back to SharedPreferences |
+
+---
+
+### Connectivity Strategy — Network Falling Back to Cache (Strategy 3)
+
+The full priority chain executed inside `getNearbyParking()`:
+
+```text
+1. Try Firestore (Source.SERVER, Dispatchers.IO)
+   ✓ Success  →  save to LruCache + SharedPreferences  →  return Fresh
+
+2. Firestore fails (offline or network error)
+   →  Check LruCache TTL
+   ✓ Valid    →  return FromCache (with cached timestamp)
+
+3. LruCache miss or expired
+   →  Read SharedPreferences JSON
+   ✓ Has data →  return FromLocalStorage (with saved timestamp)
+
+4. No data available in any layer  →  return NoData
+```
+
+> `Source.SERVER` is explicitly set on the Firestore query to prevent Firestore's own SDK-level cache from silently returning stale data that would falsely appear as a fresh network fetch.
+
+The ViewModel observes `NetworkMonitor.networkStateFlow` and automatically triggers a refresh whenever connectivity transitions from `false → true`, so the data self-heals as soon as the connection is restored without any user action.
+
+---
+
+### Concurrency & Threading Model
+
+#### Kotlin Coroutines Implementation
+
+The feature uses structured concurrency with Kotlin Coroutines to prevent UI thread blocking during both data fetching (I/O-bound) and distance calculation (CPU-bound).
+
+#### Two Parallel Coroutines
+
+Inside `fetchFromFirestoreWithParallelCoroutines()`, two `async` blocks run concurrently within a `coroutineScope`:
+
+```kotlin
+coroutineScope {
+    val parkingJob = async(Dispatchers.IO) {
+        // Network I/O — Firestore document fetch
+        // Thread: DefaultDispatcher-worker-N (IO pool)
+        Log.d("NearbyParkingRepo", "Coroutine parkingJob running on: ${Thread.currentThread().name}")
+        firestore.collection("nearbyParking").get(Source.SERVER).await()...
+    }
+
+    val distanceJob = async(Dispatchers.Default) {
+        // CPU-bound — Haversine distance via Location.distanceBetween()
+        // Waits for parkingJob result, then computes all distances in parallel
+        // Thread: DefaultDispatcher-worker-N (Default/CPU pool)
+        Log.d("NearbyParkingRepo", "Coroutine distanceJob running on: ${Thread.currentThread().name}")
+        parkingJob.await().associate { parking -> ... }
+    }
+
+    val parkingList = parkingJob.await()
+    val distances   = distanceJob.await()
+    // Merge results and sort by distanceMeters ascending
+}
+```
+
+**Dispatcher Allocation**
+
+| Coroutine | Dispatcher | Responsibility |
+|---|---|---|
+| `parkingJob` | `Dispatchers.IO` | Firestore network read |
+| `distanceJob` | `Dispatchers.Default` | Distance computation (CPU-bound Haversine) |
+| SharedPrefs write | `Dispatchers.IO` | Disk write off main thread |
+| ViewModel state collection | `viewModelScope` | Main-safe UI state updates |
+
+---
+
+### Network Connectivity Scenarios
+
+#### Scenario 1 — Online Mode (Fresh Data)
+
+| Property | Value |
+|---|---|
+| Network Status | Connected |
+| Data Source | Firestore (`Source.SERVER`) |
+| Cache State | Written after every successful fetch |
+| UI Banner | 🟢 `"Live data · Updated at HH:mm"` |
+
+#### Scenario 2 — Offline with Valid Cache
+
+| Property | Value |
+|---|---|
+| Network Status | Disconnected |
+| Data Source | `LruCache` (age < 10 min) |
+| Cache State | Already populated from a prior fetch in the same session |
+| UI Banner | ⏱ `"Showing recent data · Last sync X min ago"` |
+
+#### Scenario 3 — Offline with Expired Cache
+
+| Property | Value |
+|---|---|
+| Network Status | Disconnected |
+| Data Source | `SharedPreferences` |
+| Cache State | Expired or process was killed between sessions |
+| UI Banner | 📦 `"Offline · Last sync dd/MM/yyyy HH:mm"` |
+
+---
+
+### Frameworks & Technologies
+
+| Technology | Purpose |
+|---|---|
+| `Firebase Firestore` | Remote parking data source |
+| `android.util.LruCache` | In-memory caching with TTL |
+| `SharedPreferences` | Persistent local storage across sessions |
+| `Kotlin Coroutines` | Structured concurrency (`IO` + `Default` dispatchers) |
+| `NetworkMonitor` | Connectivity state observation (`ConnectivityManager`) |
+| `Jetpack Compose` | Reactive UI rendering |
+| `StateFlow` | UI state management in ViewModel |
+| `Google Maps Intent` | Turn-by-turn navigation to selected parking |
+| `android.location.Location` | Haversine distance calculation from SD Building |
+
+---
+
+### Authors
+
+| Name | Responsibility |
+|---|---|
+| Santiago Gomez | Feature implementation, caching system, offline detection, threading strategy |
+
+### Last Updated
+
+```text
+2026-05-21
+```
 
 ---
 ---
