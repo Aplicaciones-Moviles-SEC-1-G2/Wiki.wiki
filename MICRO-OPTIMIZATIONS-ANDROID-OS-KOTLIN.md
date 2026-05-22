@@ -511,3 +511,7 @@ override fun onCleared() {
 | CPU during stats load | Sustained high | Short contained bursts | Reduced duration |
 
 **Conclusion:** The micro-optimizations produced measurable improvements across all three profiler metrics. The most significant gains are the reduction in GC pressure — fewer short-lived objects means the Garbage Collector runs less frequently — and the lower thread count from eliminating iterator allocations. The memory behavior is noticeably more stable, which confirms that replacing HashMap with ArrayMap and reusing the Calendar instance are working as intended.
+
+# MICRO-OPTIMIZATIONS [SANTIAGO]
+
+# MICRO-OPTIMIZATIONS [LEX]
