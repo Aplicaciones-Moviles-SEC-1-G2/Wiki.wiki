@@ -265,7 +265,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 ## 1. Notifications Feature — Mateo Rincon
 # Disclaimer: Feature-conditions-points-lines implemented
-**This feature contains: New View, Threading Strategies, Connectivity Scenarios, Cache use and Local storage usage ALL OF THIS WAS ImMPLEMENTED IN ONLY 2 FILES (not much lines of code but very usefull and complete)**
+#This feature contains: New View, Threading Strategies, Connectivity Scenarios, Cache use and Local storage usage ALL OF THIS WAS IMPLEMENTED IN ONLY 2 FILES (not much lines of code but very usefull and complete)
 
 ### Overview
 
