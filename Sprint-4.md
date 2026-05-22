@@ -1,6 +1,6 @@
 # Wiki for the fourth and final sprint
 
-### Ethics video link: https://youtu.be/eOnyS44IF8o
+### Ethics video link: https://youtu.be/To40AlgFemI
 ### IOS repo : https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking.git
 ### Android repo: https://github.com/Aplicaciones-Moviles-SEC-1-G2/kotlin-sd-smart-parking.git
 ---
