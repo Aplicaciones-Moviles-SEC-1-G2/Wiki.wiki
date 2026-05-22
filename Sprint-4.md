@@ -202,6 +202,12 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Authentication / External Service | Register Page / Profile Page | David Santiago |
 
 ### Features implemented for Sprint 4 (Developed better in further in the Sprint 4 Wiki)
+#(Implemented for for Android and IOS)
+
+| Feature | Category | Description | Core Technologies | Technical Highlights |
+|---|---|---|---|---|
+| Parking Occupancy Threshold Notifications | Smart Notifications / UX | Sends local notifications when the parking occupancy reaches a user-defined threshold. Supports offline operation and cached parking state recovery during connectivity loss. | `UserNotifications`, `NWPathMonitor`, `UserDefaults`, `NSCache` | Dynamic threshold configuration, offline notification support, background connectivity monitoring, cached occupancy evaluation |
+| User Parking History Statistics | Analytics / Personalized Insights | Displays personalized parking usage statistics including visit frequency, preferred floors, average parking duration, and payment history trends. | Firebase Firestore, Local Cache, Coroutines / GCD, Relational Storage | Real-time analytics aggregation, cached historical queries, asynchronous statistics computation, personalized dashboard insights |
 
 
 # Technical Strategies
