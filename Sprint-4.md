@@ -206,7 +206,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 | Feature | Category | Description | Core Technologies | Technical Highlights |
 |---|---|---|---|---|
-| Parking Occupancy Threshold Notifications | Smart Notifications / UX | Sends local notifications when the parking occupancy reaches a user-defined threshold. Supports offline operation and cached parking state recovery during connectivity loss. | `UserNotifications`, `NWPathMonitor`, `UserDefaults`, `NSCache` | Dynamic threshold configuration, offline notification support, background connectivity monitoring, cached occupancy evaluation |
+| Parking Occupancy Threshold Notifications (Mateo) | Smart Notifications / UX | Sends local notifications when the parking occupancy reaches a user-defined threshold. Supports offline operation and cached parking state recovery during connectivity loss. | `UserNotifications`, `NWPathMonitor`, `UserDefaults`, `NSCache` | Dynamic threshold configuration, offline notification support, background connectivity monitoring, cached occupancy evaluation |
 | User Parking History Statistics | Analytics / Personalized Insights | Displays personalized parking usage statistics including visit frequency, preferred floors, average parking duration, and payment history trends. | Firebase Firestore, Local Cache, Coroutines / GCD, Relational Storage | Real-time analytics aggregation, cached historical queries, asynchronous statistics computation, personalized dashboard insights |
 
 
@@ -264,6 +264,8 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 
 ## 1. Notifications Feature — Mateo Rincon
+# Disclaimer: Feature-conditions-points-lines implemented
+**This feature contains: New View, Threading Strategies, Connectivity Scenarios, Cache use and Local storage usage ALL OF THIS WAS ImMPLEMENTED IN ONLY 2 FILES (not much lines of code but very usefull and complete)**
 
 ### Overview
 
