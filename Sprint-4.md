@@ -98,7 +98,10 @@ SD Smart Parking is a mobile application that connects drivers and parking manag
 | 23 | What percentage of occupancy updates are successfully recovered after offline synchronization? | Offline Recovery Analytics | Measures the success rate of cached offline events being synchronized back to Firebase after connectivity restoration. |
 | 24 | Are users more likely to park on lower floors during high occupancy scenarios? | Behavioral Analytics | Analyzes parking floor selection patterns during low-availability periods to identify driver behavior trends. |
 | 25 | How much faster is parking assignment when using navigation assistance compared to manual searching? | Navigation Efficiency Analytics | Compares average parking search duration between users who enabled Google Maps guidance and users who did not. |
-
+| 26 | How much total alternative parking capacity is available near the SD Building when it is full? | User Experience / Benefits from Data (Type 2/4) | Aggregates `approximateCapacity` across all documents in the `nearbyParking` Firestore collection and compares against live SD Building occupancy from `parkingSpots`. Surfaces total alternative capacity during high-demand periods to inform overflow management decisions. Owner: David Santiago. |
+| 27 | How are nearby parking alternatives distributed by walking distance from the SD Building? | User Experience / Benefits from Data (Type 2/4) | Classifies each `nearbyParking` document into distance buckets (< 400 m, 400–800 m, > 800 m) using the Haversine formula from the SD Building reference coordinates (`lat: 4.60145, lng: -74.06617`). Identifies which alternatives are reachable on foot in under 5 minutes. Owner: David Santiago. |
+| 28 | Which nearby parking alternative offers the best capacity-to-distance ratio from the SD Building? | Benefits from Data (Type 4) | Computes an efficiency index (`approximateCapacity / distanceMeters`) for each document in the `nearbyParking` collection to rank alternatives by how much capacity they offer per meter of displacement. Supports a data-driven recommendation when the SD Building is at full capacity. Owner: David Santiago. |
+| 29 | Which nearby parking alternatives do users most frequently navigate to when looking for a spot? | App Telemetry / New Features (Type 1/3) | Reads from the `navigation_events` Firestore collection, populated each time a user taps "How to get there" in the NearbyParking screen. Groups by `parkingId` to rank alternatives by navigation frequency. Includes breakdown by `dataSource` (FRESH / CACHE / LOCAL_STORAGE) and `isOffline` flag to understand usage patterns under connectivity loss. Owner: David Santiago. |
 
 
 
@@ -219,6 +222,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 |---|---|---|---|---|
 | Parking Occupancy Threshold Notifications (Mateo) | Smart Notifications / UX | Sends local notifications when the parking occupancy reaches a user-defined threshold. Supports offline operation and cached parking state recovery during connectivity loss. | `UserNotifications`, `NWPathMonitor`, `UserDefaults`, `NSCache` | Dynamic threshold configuration, offline notification support, background connectivity monitoring, cached occupancy evaluation |
 | User Parking History Statistics | Analytics / Personalized Insights | Displays personalized parking usage statistics including visit frequency, preferred floors, average parking duration, and payment history trends. | Firebase Firestore, Local Cache, Coroutines / GCD, Relational Storage | Real-time analytics aggregation, cached historical queries, asynchronous statistics computation, personalized dashboard insights |
+| Nearby Parking (Santiago) | Alternative Parking Discovery / Offline Resilience | Displays a sorted list of alternative parking lots near the SD Building when the main parking is at high occupancy (≥ 70%). Supports full offline operation through a three-tier data chain and provides turn-by-turn navigation via Google Maps. | Firebase Firestore, `LruCache`, `SharedPreferences`, Kotlin Coroutines, `NetworkMonitor`, Google Maps Intent | Parallel coroutines for network fetch and distance computation, in-memory LRU cache with TTL, persistent local storage across sessions, network-falling-back-to-cache connectivity strategy, analytics event logging per navigation tap |
 
 
 # Technical Strategies
@@ -232,6 +236,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Deferred Synchronization | Events generated while offline are temporarily stored locally and uploaded automatically once connectivity is restored. |
 | Event Queueing | Parking updates, OCR detections, and analytics events are queued locally during offline periods to avoid data loss. |
 | Background Reconnection Handling | A background synchronization process continuously waits for network recovery before retrying pending uploads. |
+| Network Falling Back to Cache (Nearby Parking) | When Firestore is unreachable, the Nearby Parking feature falls back through a three-tier chain: in-memory LruCache (TTL 10 min) → SharedPreferences (persisted across sessions) → NoData error state. The ViewModel observes `NetworkMonitor.networkStateFlow` and automatically triggers a fresh Firestore fetch when connectivity is restored, with no user action required. |
 
 ---
 
@@ -244,6 +249,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | `NSCache` | Used for temporary in-memory storage of parking snapshots, recommendations, and analytics results to improve runtime performance. |
 | Picasso Image Caching | Image resources such as parking previews or profile pictures are cached locally to reduce network requests and improve loading speed. |
 | Offline Snapshot Cache | The latest parking occupancy state is continuously cached to support underground/offline operation. |
+| LruCache with TTL (Nearby Parking) | An `android.util.LruCache<String, Pair<List<NearbyParking>, Long>>` with a 10-minute TTL caches the nearby parking list in memory for the duration of the app session. Cache hits avoid Firestore calls entirely. The cache is invalidated automatically on TTL expiry and is cleared when the app process is killed, at which point SharedPreferences takes over as the persistence layer. |
 
 ---
 
@@ -256,6 +262,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Preferences Storage | Lightweight user configuration values such as notification settings and preferred floors are stored locally. |
 | `UserDefaults` | Used for fast key-value persistence of thresholds, onboarding state, and user preferences. |
 | Offline Persistence | Critical operational data remains available even after app relaunch or temporary connectivity loss. |
+| SharedPreferences (Nearby Parking) | The nearby parking list is serialized as a `JSONArray` string and persisted in `SharedPreferences` (`nearby_parking_prefs`) after every successful Firestore fetch. Unlike the LruCache which is lost when the process is killed, SharedPreferences survives app restarts, enabling the Nearby Parking screen to display data on cold starts with no network connection. The `distanceMeters` field is intentionally excluded from persistence and recalculated from coordinates on every load. |
 
 ---
 
@@ -268,6 +275,7 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Input/Output Dispatchers | IO dispatchers manage Firebase communication, local persistence, and cache synchronization asynchronously. |
 | Task Result Coordination | Concurrent task results are aggregated safely before updating the UI or local cache state. |
 | Background Processing Isolation | Heavy computations are isolated from the main thread to maintain smooth UI rendering and responsiveness. |
+| Parallel Coroutines with Mixed Dispatchers (Nearby Parking) | Inside `fetchFromFirestoreWithParallelCoroutines()`, two `async` blocks run concurrently within a `coroutineScope`: `parkingJob` on `Dispatchers.IO` fetches documents from Firestore, while `distanceJob` on `Dispatchers.Default` performs CPU-bound Haversine distance calculations via `android.location.Location.distanceBetween`. Both results are combined with `await()` before sorting and returning. SharedPreferences writes are also dispatched on `Dispatchers.IO` to avoid blocking the main thread. |
 
 
 ---
