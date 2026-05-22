@@ -82,7 +82,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Analysis — Scenario 2 — ParkingStats, repeat open within cache TTL (LRU Hit)
 
-<img width="1756" height="852" alt="image" src="https://github.com/user-attachments/assets/6b38d6de-7e5c-4222-85ea-66c90006bb9d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6b38d6de-7e5c-4222-85ea-66c90006bb9d" />
 
 **CPU:**
 
@@ -107,7 +107,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Analysis — Scenario 3 — Cold Start After App Restart (ParkingStats + CostBreakdown)
 
-<img width="1754" height="857" alt="image" src="https://github.com/user-attachments/assets/efa550ae-fa91-406d-8e5d-56b17168d18c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/efa550ae-fa91-406d-8e5d-56b17168d18c" />
 
 **CPU:**
 
@@ -143,7 +143,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Analysis — Scenario 4 — Open in Airplane Mode with Cached Data (ParkingStats + CostBreakdown)
 
-<img width="1756" height="855" alt="image" src="https://github.com/user-attachments/assets/4240a872-1e2e-4c5b-b621-10e42f40b809" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4240a872-1e2e-4c5b-b621-10e42f40b809" />
 
 **CPU:**
 
@@ -177,7 +177,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Analysis — Scenario 5 — Open in Airplane Mode with No Cached Data (ParkingStats + CostBreakdown)
 
-<img width="1756" height="848" alt="image" src="https://github.com/user-attachments/assets/279f23e9-9a4d-49a2-8ff3-13aef4af6415" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/279f23e9-9a4d-49a2-8ff3-13aef4af6415" />
 
 **CPU:**
 
@@ -214,7 +214,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Pre-Optimization Analysis — Live Telemetry
 
-<img width="1757" height="853" alt="image" src="https://github.com/user-attachments/assets/f4148650-b3b9-4f75-8bea-b17ae2269471" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f4148650-b3b9-4f75-8bea-b17ae2269471" />
 
 **CPU:**
 
@@ -244,7 +244,7 @@ The user opens "Cost Breakdown" for the first time with no network. LRU is empty
 
 ### Analysis — Scenario 2 — CostBreakdown, repeat open within cache TTL (LRU Hit)
 
-<img width="1754" height="847" alt="image" src="https://github.com/user-attachments/assets/49538099-889c-470a-8368-c217d54db00c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/49538099-889c-470a-8368-c217d54db00c" />
 
 **CPU:**
 
@@ -279,7 +279,7 @@ Both features behave identically on repeat opens — the LRU cache eliminates al
 
 ### Analysis — Scenario 3 — Cold Start After App Restart (ParkingStats + CostBreakdown)
 
-<img width="1754" height="855" alt="image" src="https://github.com/user-attachments/assets/f025b6f6-d371-44db-9925-079fa452f0e2" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f025b6f6-d371-44db-9925-079fa452f0e2" />
 
 **CPU:**
 
@@ -315,7 +315,7 @@ Both features behave identically on repeat opens — the LRU cache eliminates al
 
 ### Analysis — Scenario 4 — Open in Airplane Mode with Cached Data (ParkingStats + CostBreakdown)
 
-<img width="1755" height="858" alt="image" src="https://github.com/user-attachments/assets/27daa2b9-c934-4bb7-bef1-9e7a620c6681" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/27daa2b9-c934-4bb7-bef1-9e7a620c6681" />
 
 **CPU:**
 
@@ -349,7 +349,7 @@ Both features behave identically on repeat opens — the LRU cache eliminates al
 
 ### Analysis — Scenario 5 — Open in Airplane Mode with No Cached Data (ParkingStats + CostBreakdown)
 
-<img width="1753" height="848" alt="image" src="https://github.com/user-attachments/assets/cf1fc7ec-336d-418d-be7e-4e7095ddc701" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/cf1fc7ec-336d-418d-be7e-4e7095ddc701" />
 
 **CPU:**
 
@@ -485,7 +485,7 @@ override fun onCleared() {
 
 **Scenario 1 — ParkingStats + CostBreakdown, first open with network connection**
 
-<img width="1755" height="850" alt="image" src="https://github.com/user-attachments/assets/cbae5f03-af61-45f4-8530-bad8f69fe84c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/cbae5f03-af61-45f4-8530-bad8f69fe84c" />
 
 **CPU:**
 
