@@ -388,7 +388,7 @@ Both features behave identically on repeat opens — the LRU cache eliminates al
 
 **Optimization #1 — Avoid unnecessary objects inside loops**
 
-*Before (`ParkingStatsViewModel.kt` — versión anterior):*
+*Before (`ParkingStatsViewModel.kt` — first version):*
 
 ```kotlin
 // Inside mapNotNull — new Calendar created on EVERY record iteration
@@ -396,7 +396,7 @@ val cal = Calendar.getInstance(bogota)
 cal.time = date
 ```
 
-*After (`ParkingStatsViewModel.kt` — versión nueva):*
+*After (`ParkingStatsViewModel.kt` — new version):*
 
 ```kotlin
 // Class-level reusable Calendar — allocated ONCE for the ViewModel lifetime
@@ -410,7 +410,7 @@ reusableCalendar.time = date
 
 **Optimization #4 — Indexed loops instead of forEach/iterator**
 
-*Before (`ParkingStatsScreen.kt` — versión anterior):*
+*Before (`ParkingStatsScreen.kt` — first version):*
 
 ```kotlin
 data.forEach { (day, avgHours) ->
@@ -418,7 +418,7 @@ data.forEach { (day, avgHours) ->
 }
 ```
 
-*After (`ParkingStatsScreen.kt` — versión nueva):*
+*After (`ParkingStatsScreen.kt` — new version):*
 
 ```kotlin
 val entries = data.entries.toList()
@@ -432,7 +432,7 @@ for (i in 0 until entries.size) {
 
 **Optimization #5 — ArrayMap instead of HashMap/Map**
 
-*Before (`ParkingStatsViewModel.kt` — versión anterior):*
+*Before (`ParkingStatsViewModel.kt` — first version):*
 
 ```kotlin
 val sessionsByDay = records
@@ -441,7 +441,7 @@ val sessionsByDay = records
     .eachCount() // returns HashMap
 ```
 
-*After (`ParkingStatsViewModel.kt` — versión nueva):*
+*After (`ParkingStatsViewModel.kt` — new version):*
 
 ```kotlin
 val sessionsByDay = ArrayMap<String, Int>(7)
