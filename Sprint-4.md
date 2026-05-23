@@ -2916,7 +2916,7 @@ subscript(key: Key) -> Value? {
 
 ### In this section, we, Android App developers will justify the amount of work that each one did. 
 
-1. Juan David: I commited aproximately 2.959 lines of code in order to implement two features “ParkingStats” and “CostBreakdown” with its corresponding strategies, implementing Caching Strategies for both of them, Eventual connectivity strategies in both of them, Multithreading strategy in ParkingStats feature and Local storage strategy in ParkingStats feature too. My intention is getting the maximum quantity of points that the rubric criteria mentions. 
+1. Juan David: I commited aproximately 2.959 lines of code, distributed in commits 7454a99, 8b1b6e2, f935c8f and 74a692e in order to implement two features “ParkingStats” and “CostBreakdown” with its corresponding strategies, implementing Caching Strategies for both of them, Eventual connectivity strategies in both of them, Multithreading strategy in ParkingStats feature and Local storage strategy in ParkingStats feature too. My intention is getting the maximum quantity of points that the rubric criteria mentions. 
  
 2. Santiago: 
 3. Lex: 
