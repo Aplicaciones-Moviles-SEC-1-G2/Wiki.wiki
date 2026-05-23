@@ -258,6 +258,11 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Background Reconnection Handling | A background synchronization process continuously waits for network recovery before retrying pending uploads. |
 | Network Falling Back to Cache (Nearby Parking) | When Firestore is unreachable, the Nearby Parking feature falls back through a three-tier chain: in-memory LruCache (TTL 10 min) → SharedPreferences (persisted across sessions) → NoData error state. The ViewModel observes `NetworkMonitor.networkStateFlow` and automatically triggers a fresh Firestore fetch when connectivity is restored, with no user action required. |
 
+| Name | Feature | Description | Owner |
+|---|---|---|---|
+| Eventual Connectivity Strategy | ParkingStats | Implemented a NetworkMonitor using ConnectivityManager.NetworkCallback that observes real-time connectivity changes and exposes a StateFlow<Boolean> consumed by the ParkingStats composable. When offline, an OfflineBanner is displayed with a message informing the user that stats are served from the last sync. The Firestore call is wrapped in withTimeoutOrNull(5_000L) to prevent indefinite suspension in airplane mode — after 5 seconds the timeout fires and the catch block serves the JSON file fallback. DataStore reads are executed on Dispatchers.IO to avoid blocking the Main thread during offline scenarios. If neither the JSON file nor DataStore has valid data, the error state is shown cleanly without crashing. When connectivity is restored, the next loadStats() call fetches fresh data from Firestore and updates all storage layers automatically. | Juan |
+| Eventual Connectivity Strategy | CostBreakdown | Implemented the same NetworkMonitor pattern as ParkingStats, exposing a StateFlow<Boolean> that drives an OfflineBanner in the CostBreakdown composable with a message specific to cost data, informing the user that daily cap calculations and monthly totals reflect the last connected session. The Firestore call is wrapped in withTimeoutOrNull(5_000L) — on timeout, the catch block checks the LRU Cache for a still-valid entry (within 30 min TTL) and serves it if available, or shows the error state if the cache is empty. Unlike ParkingStats, CostBreakdown does not have a JSON file fallback — its offline resilience relies entirely on the LRU Cache TTL window. When connectivity is restored, a manual refresh via the top bar refresh button triggers loadCostBreakdown(), re-fetches from Firestore, recomputes all cost metrics, and repopulates the LRU Cache. | Juan |
+
 ---
 
 # Caching Strategies
@@ -270,6 +275,11 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Picasso Image Caching | Image resources such as parking previews or profile pictures are cached locally to reduce network requests and improve loading speed. |
 | Offline Snapshot Cache | The latest parking occupancy state is continuously cached to support underground/offline operation. |
 | LruCache with TTL (Nearby Parking) | An `android.util.LruCache<String, Pair<List<NearbyParking>, Long>>` with a 10-minute TTL caches the nearby parking list in memory for the duration of the app session. Cache hits avoid Firestore calls entirely. The cache is invalidated automatically on TTL expiry and is cleared when the app process is killed, at which point SharedPreferences takes over as the persistence layer. |
+
+| Name | Feature | Description | Owner |
+|---|---|---|---|
+| Caching Strategy | CostBreakdown | Implemented a singleton LRU Cache (CostBreakdownCache) as the primary caching layer for the CostBreakdown feature. The cache stores CostBreakdownStats objects keyed by user email with a TTL of 30 minutes, chosen to balance data freshness with Firestore call reduction. A Coil ImageLoader is configured explicitly in the ViewModel with a memory cache capped at 15% of available heap and disk cache enabled, providing offline access to profile images. On every loadCostBreakdown() call, the cache is checked first — on a hit, data is served instantly from memory with zero Firestore interaction; on a miss or TTL expiry, Firestore is queried, costs are computed, and the result is stored back in the cache. Cache entry size is tracked in kilobytes using Coil's built-in sizing mechanism. The onCleared() lifecycle method explicitly releases the user's cache entry when the ViewModel is destroyed. | Juan |
+| Caching Strategy | ParkingStats | The LRU Cache layer described in the Local Storage Strategy also serves as the caching strategy for ParkingStats. The LruCache<String, ComputedStats> with max 3 entries acts as an in-memory cache keyed by user email, providing O(1) access to previously computed stats within the same session. Cache validity is determined by a TTL of 1 hour tracked via a companion lruTimestamps map. On a cache hit, the full ParkingStatsUIState is reconstructed from the cached ComputedStats object and pushed to the UI without triggering any coroutine on IO or Default dispatchers. The evictAll() method is called in onCleared() to release all cached entries when the ViewModel is destroyed, preventing memory leaks between user sessions on shared devices. | Juan |
 
 ---
 
@@ -284,6 +294,10 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Offline Persistence | Critical operational data remains available even after app relaunch or temporary connectivity loss. |
 | SharedPreferences (Nearby Parking) | The nearby parking list is serialized as a `JSONArray` string and persisted in `SharedPreferences` (`nearby_parking_prefs`) after every successful Firestore fetch. Unlike the LruCache which is lost when the process is killed, SharedPreferences survives app restarts, enabling the Nearby Parking screen to display data on cold starts with no network connection. The `distanceMeters` field is intentionally excluded from persistence and recalculated from coordinates on every load. |
 
+| Name | Feature | Description | Owner |
+|---|---|---|---|
+| Local Storage Strategy | ParkingStats | Implemented a 3-layer local storage architecture providing instant access, persistence across sessions, and offline fallback. Layer 1 is an in-memory LRU Cache (android.util.LruCache, max 3 entries, TTL 1 hour) that serves stats in microseconds on repeat opens within the same session without any disk or network access. Layer 2 is DataStore (Jetpack), which persists metadata (last sync timestamp and cached user email) across app restarts, allowing the app to validate cache freshness without reading the full JSON file. Layer 3 is a local JSON file (parking_stats_backup.json) stored in context.filesDir that serializes the full ComputedStats object and serves as the offline fallback when the LRU is cold after an app restart. On each load, the app checks the layers in order — LRU → DataStore + JSON → Firestore — ensuring the fastest available data source is always used first. | Juan |
+
 ---
 
 # Multi-Threading Strategies
@@ -297,6 +311,9 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 | Background Processing Isolation | Heavy computations are isolated from the main thread to maintain smooth UI rendering and responsiveness. |
 | Parallel Coroutines with Mixed Dispatchers (Nearby Parking) | Inside `fetchFromFirestoreWithParallelCoroutines()`, two `async` blocks run concurrently within a `coroutineScope`: `parkingJob` on `Dispatchers.IO` fetches documents from Firestore, while `distanceJob` on `Dispatchers.Default` performs CPU-bound Haversine distance calculations via `android.location.Location.distanceBetween`. Both results are combined with `await()` before sorting and returning. SharedPreferences writes are also dispatched on `Dispatchers.IO` to avoid blocking the main thread. |
 
+| Name | Feature | Description | Owner |
+|---|---|---|---|
+| Multithreading Strategy | ParkingStats | Implemented a 3-coroutine nested architecture using Kotlin Coroutines within the MVVM pattern. The Main coroutine acts as the orchestrator launched via viewModelScope.launch, coordinating all data flow and UI updates. An IO coroutine (async(Dispatchers.IO)) handles the Firestore network call to fetch vehicleRecords, keeping network operations off the Main thread. A Default coroutine (async(Dispatchers.Default)) handles all CPU-intensive computations including grouping records by day, counting sessions per floor, calculating averages, and building the avgDurationByDay map. A second IO coroutine persists results to DataStore and the JSON backup file after computation. This separation ensures the Main thread is never blocked, preventing ANR errors and keeping the UI responsive throughout the data loading lifecycle. | Juan |
 
 ---
 # Features implemented for Sprint 4
