@@ -2921,7 +2921,24 @@ subscript(key: Key) -> Value? {
 
 1. Juan David: I commited aproximately 2.959 lines of code, distributed in commits 7454a99, 8b1b6e2, f935c8f and 74a692e in order to implement two features “ParkingStats” and “CostBreakdown” with its corresponding strategies, implementing Caching Strategies for both of them, Eventual connectivity strategies in both of them, Multithreading strategy in ParkingStats feature and Local storage strategy in ParkingStats feature too. My intention is getting the maximum quantity of points that the rubric criteria mentions. 
  
-2. Santiago: 
+2. Santiago: I committed approximately 1,078 lines of code distributed across 
+three commits — be4501c (#53), cad1496 (#56), and dc37755 (#58) — in order to 
+implement the NearbyParking feature and its corresponding micro-optimizations. 
+Commit be4501c (859 lines) introduced the full feature: NearbyParking data model, 
+repository with parallel coroutines on Dispatchers.IO and Dispatchers.Default, 
+LruCache with TTL, SharedPreferences persistence, NearbyParkingViewModel with 
+NetworkMonitor integration, and NearbyParkingScreen with its full Compose UI 
+including the DataSourceBanner, AvailabilityBadge, and Google Maps navigation 
+intent. Commit cad1496 (192 lines) fixed connectivity handling and the offline 
+banner behavior in the NearbyParking feature, refining the eventual connectivity 
+strategy. Commit dc37755 (27 lines) applied three micro-optimizations: wrapping 
+Regex instances in remember {} in RegisterScreen to eliminate recomposition 
+allocations (validated with profiler: 15 → 0 kotlin.text.Regex allocations), 
+moving FloatArray(1) outside the loop in withDistances(), and replacing forEach 
+with an indexed loop in saveToSharedPreferences(). Through this I implemented a 
+New View, Multi-threading, Caching, Local Storage, and Eventual Connectivity 
+strategies, covering all rubric criteria for Sprint 4.
+
 3. Lex: I committed approximately 435 lines of code in commit 33a583d in order to implement a configurable parking spot threshold alert and an offline availability feature. These features involved storing the threshold in user preferences, caching an ArrayMap with the spots information, and managing a disconnected state that notifies the user of lost connection while still showing the remaining spots. Through this, I implemented several strategies to meet the rubric criteria: a New View, Caching, Local Storage, Multithreading, and a Connectivity Scenario.
 
 ***
