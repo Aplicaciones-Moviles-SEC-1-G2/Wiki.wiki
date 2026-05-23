@@ -3,7 +3,9 @@
 ### Ethics video link: https://youtu.be/To40AlgFemI
 ### IOS repo : https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking.git
 ### Android repo: https://github.com/Aplicaciones-Moviles-SEC-1-G2/kotlin-sd-smart-parking.git
+---
 ### Diego Specific Contributions: https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Sprint-4-%E2%80%90-Diego-Benavides
+### [Juanes Specific Contributions](url)
 ---
 
 # Value Proposition 
