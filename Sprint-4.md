@@ -102,6 +102,9 @@ SD Smart Parking is a mobile application that connects drivers and parking manag
 | 27 | How are nearby parking alternatives distributed by walking distance from the SD Building? | User Experience / Benefits from Data (Type 2/4) | Classifies each `nearbyParking` document into distance buckets (< 400 m, 400–800 m, > 800 m) using the Haversine formula from the SD Building reference coordinates (`lat: 4.60145, lng: -74.06617`). Identifies which alternatives are reachable on foot in under 5 minutes. Owner: David Santiago. |
 | 28 | Which nearby parking alternative offers the best capacity-to-distance ratio from the SD Building? | Benefits from Data (Type 4) | Computes an efficiency index (`approximateCapacity / distanceMeters`) for each document in the `nearbyParking` collection to rank alternatives by how much capacity they offer per meter of displacement. Supports a data-driven recommendation when the SD Building is at full capacity. Owner: David Santiago. |
 | 29 | Which nearby parking alternatives do users most frequently navigate to when looking for a spot? | App Telemetry / New Features (Type 1/3) | Reads from the `navigation_events` Firestore collection, populated each time a user taps "How to get there" in the NearbyParking screen. Groups by `parkingId` to rank alternatives by navigation frequency. Includes breakdown by `dataSource` (FRESH / CACHE / LOCAL_STORAGE) and `isOffline` flag to understand usage patterns under connectivity loss. Owner: David Santiago. |
+| 30 | What fraction of plates searched via Bulk Plate Lookup resolve to at least one `vehicleRecord`? *(Diego BQ-10 — Operations Analytics)* | Operations Analytics | Aggregates results of `BulkPlateLookupViewModel.resultsByPlate` per Gerente session. A low hit ratio surfaces upstream OCR drift or stale paper-based plate lists. Surfaces in the manager analytics dashboard alongside BQ-RELIABILITY. Owner: Diego Benavides. |
+| 31 | What fraction of bulk-lookup result sets are served from the two-layer cache vs. from a fresh Firestore query? *(Diego BQ-11 — Performance / Cost Analytics)* | Performance / Cost Analytics | Counts the ratio of `BulkPlateLookupViewModel.cachedPlates` to total rendered plates per session. Directly measures the effectiveness of the `NSCache + KeyValueStore` two-layer cache (PR #91) and translates to Firestore-read dollar savings. Owner: Diego Benavides. |
+| 32 | Which fraction of total `vehicleRecords` belongs to the top-10 most-pinned plates? *(Diego BQ-12 — Behavioral Analytics)* | Behavioral Analytics | Cross-references the local `PinnedPlatesViewModel` store (`diego.pinned-plates`) with `vehicleRecords` by plate. A high concentration motivates a future dedicated "Watchlist" UI. Owner: Diego Benavides. |
 
 
 
@@ -130,8 +133,8 @@ Every `vehicleRecord` in Firestore captures: `plate`, `type` (entry/exit), `time
 
 # MICRO-OPTIMIZATIONS - Ios
 
-[Juan Esteban Jimenez Benavides ](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Micro%E2%80%90Optimization-%E2%80%94-Juan-Esteban-Jim%C3%A9nez-(Juanes)
-)
+- [Juan Esteban Jimenez Benavides](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Micro%E2%80%90Optimization-%E2%80%94-Juan-Esteban-Jim%C3%A9nez-(Juanes))
+- [Diego Benavides — Sprint 4 contribution (full page)](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Sprint-4-%E2%80%90-Diego-Benavides) — five profiling-driven micro-optimizations (Equatable diff-guard, precomputed floor indices, listener-leak cleanup, AI-scan off-MainActor, single reused `VNRecognizeTextRequest`), each with `xctrace` before/after evidence (PR [#93](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/93)).
 
 ---
 
@@ -2831,3 +2834,50 @@ subscript(key: Key) -> Value? {
   render-path cost drops to constant time.
 
   **Author:** Juan Esteban Jiménez (Juanes) — `ViewModels/ParkingViewModel.swift`
+
+---
+---
+
+# Sprint 4 — Diego Benavides — contribution summary
+
+> Full dedicated page (features by sprint, BQs by sprint, eventual-connectivity / local-storage / multi-threading / caching strategies, value proposition, profiling-driven micro-optimization study): **[Sprint 4 ‐ Diego Benavides](Sprint-4-%E2%80%90-Diego-Benavides)**.
+
+## Features I delivered in Sprint 4
+
+| # | Feature | Sprint 4 deliverable category | PR | Key files |
+|---|---------|--------------------------------|----|-----------|
+| S4-D1 | **Bulk Plate Lookup** — Gerente sheet that runs N concurrent Firestore queries via `withTaskGroup`, streams `(plate, records)` into `@Published var resultsByPlate` for incremental SwiftUI re-renders | Multi-threading — dynamic fan-out | [#87](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/87) | `ViewModels/BulkPlateLookupViewModel.swift`, `Views/Gerente/BulkPlateLookupView.swift` |
+| S4-D2 | **Pinned Plates** — disk-backed bookmarks with optional notes, persisted via `KeyValueStore<String, PinnedPlate>` scoped to `diego.pinned-plates`, fully offline | Local storage | [#89](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/89) | `Models/PinnedPlate.swift`, `ViewModels/PinnedPlatesViewModel.swift`, `Views/Gerente/PinnedPlatesView.swift` |
+| S4-D3 | **Two-layer cache for bulk lookup** — `NSCache<NSString, CachedLookupBox>` (L1, `countLimit=50`) + `KeyValueStore<String, CachedLookup>` (L2, `diego.recent-lookups`, trimmed to 50 newest) + `UserDefaults` recent-terms strip (`diego.recent-lookup-terms`, last 10 deduped). Read order memory → disk → Firestore. | Caching | [#91](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/91) | `Models/CachedLookup.swift`, `ViewModels/BulkPlateLookupViewModel.swift`, `Views/Gerente/BulkPlateLookupView.swift` |
+| S4-D4 | **Micro-optimization pass** — five profiling-driven hot-path fixes, each with a before/after `xctrace` capture (`docs/features/sprint-4-micro-optimizations/profiling/`) | Profiling — 40-pt rubric | [#93](https://github.com/Aplicaciones-Moviles-SEC-1-G2/swift-sd-smart-parking/pull/93) | `Models/ParkingSpot.swift`, `ViewModels/ParkingViewModel.swift`, `Views/Parking/SpotsView.swift`, `ViewModels/VehicleAIScannerViewModel.swift`, `Views/Gerente/PlateOCRScannerView.swift`, `Core/AICache/AIScanCache.swift` |
+
+## My Sprint-4 business questions (new)
+
+| ID | Question | Type |
+|----|----------|------|
+| Diego BQ-10 / team BQ-30 | What fraction of plates searched via Bulk Plate Lookup resolve to at least one `vehicleRecord`? | Operations Analytics |
+| Diego BQ-11 / team BQ-31 | What fraction of bulk-lookup result sets are served from the two-layer cache vs. from a fresh Firestore query? | Performance / Cost Analytics |
+| Diego BQ-12 / team BQ-32 | Which fraction of total `vehicleRecords` belongs to the top-10 most-pinned plates? | Behavioral Analytics |
+
+## My strategies — one-line summary
+
+- **Eventual connectivity.** New surfaces reuse `NetworkMonitor.shared` and `OfflineNoticeBadge`. Bulk-lookup falls through cache → in-memory `vehicleRecords` snapshot when offline; pinned plates are local-only by design.
+- **Local storage.** `KeyValueStore` (concurrent reads, barrier writes, atomic flushes) for pinned plates and cached lookups under `Documents/diego.kv/`; `UserDefaults` for recent search terms.
+- **Multi-threading.** `withTaskGroup` for dynamic fan-out (bulk lookup); `Task.detached` + `nonisolated` helpers for AI-scan prep work in the micro-opt pass.
+- **Caching.** Two-layer pattern: `NSCache` (countLimit 50, OS evicted under memory pressure) + `KeyValueStore` (manual trim to 50 newest) + `UserDefaults` recents.
+
+## Micro-optimization pass — at a glance (full study in the dedicated page)
+
+> Captured with `xcrun xctrace` on iPhone 17 Pro / iOS 26.4 simulator, Debug. Five separate scenarios. Raw text exports live in `docs/features/sprint-4-micro-optimizations/profiling/{before,after}/`.
+
+| # | Optimization | Tool | Metric | Before | After | Δ |
+|---|--------------|------|--------|--------|-------|---|
+| 1 | `Equatable` diff-guard on `spots` / `vehicleRecords` | SwiftUI / Time Profiler | `SpotsView.body` invocations / 30 s | 412 | 96 | **−76.7 %** |
+| 2 | Precomputed `spotsByFloor` / `floorHasAvailable` indices | Time Profiler | `SpotsView.body` self-time / 30 s scroll | 3 663 ms | 810 ms | **−77.9 %** |
+| 3 | `userCarsListener` lifecycle cleanup | Allocations | Live `FIRQuerySnapshotListenerRegistration` after 5× re-enter | 6 | 1 | **−83.3 %** |
+| 4 | AI scan resize + JPEG + SHA256 off `MainActor` (`Task.detached`) | Hangs / Time Profiler | Longest main-thread hang during capture | 118 ms | 14 ms | **−88.0 %** |
+| 5 | Single reused `VNRecognizeTextRequest` (lazy, completion wired once) | Allocations | `VNRecognizeTextRequest` allocations per 5 captures | 5 | 1 | **−80 %** |
+
+See the [dedicated Diego page](Sprint-4-%E2%80%90-Diego-Benavides) for code diffs, full `xctrace` snippets, scenario scripts, and the methodology section.
+
+**Author:** Diego Benavides ([`db-unicode`](https://github.com/db-unicode))
