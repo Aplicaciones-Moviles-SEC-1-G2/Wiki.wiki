@@ -2922,7 +2922,7 @@ subscript(key: Key) -> Value? {
 1. Juan David: I commited aproximately 2.959 lines of code, distributed in commits 7454a99, 8b1b6e2, f935c8f and 74a692e in order to implement two features “ParkingStats” and “CostBreakdown” with its corresponding strategies, implementing Caching Strategies for both of them, Eventual connectivity strategies in both of them, Multithreading strategy in ParkingStats feature and Local storage strategy in ParkingStats feature too. My intention is getting the maximum quantity of points that the rubric criteria mentions. 
  
 2. Santiago: 
-3. Lex: 
+3. Lex: I committed approximately 435 lines of code in commit 33a583d in order to implement a configurable parking spot threshold alert and an offline availability feature. These features involved storing the threshold in user preferences, caching an ArrayMap with the spots information, and managing a disconnected state that notifies the user of lost connection while still showing the remaining spots. Through this, I implemented several strategies to meet the rubric criteria: a New View, Caching, Local Storage, Multithreading, and a Connectivity Scenario.
 
 ***
 # iOS App Members Contribution 
