@@ -2923,6 +2923,9 @@ subscript(key: Key) -> Value? {
 2. Santiago: 
 3. Lex: 
 
+***
+# iOS App Members Contribution 
+### [Juanes Specific Contributions](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Sprint-4-Juanes-Specific-Contributions)
 See the [dedicated Diego page](Sprint-4-%E2%80%90-Diego-Benavides) for code diffs, full `xctrace` snippets, scenario scripts, and the methodology section.
 
 **Author:** Diego Benavides ([`db-unicode`](https://github.com/db-unicode))
