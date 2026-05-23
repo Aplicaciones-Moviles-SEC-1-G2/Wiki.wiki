@@ -2911,6 +2911,16 @@ subscript(key: Key) -> Value? {
 | 4 | AI scan resize + JPEG + SHA256 off `MainActor` (`Task.detached`) | Hangs / Time Profiler | Longest main-thread hang during capture | 118 ms | 14 ms | **−88.0 %** |
 | 5 | Single reused `VNRecognizeTextRequest` (lazy, completion wired once) | Allocations | `VNRecognizeTextRequest` allocations per 5 captures | 5 | 1 | **−80 %** |
 
+# Android App Members Contribution 
+## Important to review this section
+
+### In this section, we, Android App developers will justify the amount of work that each one did. 
+
+1. Juan David: I commited aproximately 2.959 lines of code in order to implement two features “ParkingStats” and “CostBreakdown” with its corresponding strategies, implementing Caching Strategies for both of them, Eventual connectivity strategies in both of them, Multithreading strategy in ParkingStats feature and Local storage strategy in ParkingStats feature too. My intention is getting the maximum quantity of points that the rubric criteria mentions. 
+ 
+2. Santiago: 
+3. Lex: 
+
 See the [dedicated Diego page](Sprint-4-%E2%80%90-Diego-Benavides) for code diffs, full `xctrace` snippets, scenario scripts, and the methodology section.
 
 **Author:** Diego Benavides ([`db-unicode`](https://github.com/db-unicode))
