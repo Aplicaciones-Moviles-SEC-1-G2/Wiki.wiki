@@ -86,6 +86,17 @@ SD Smart Parking is a mobile application that connects drivers and parking manag
 | 14 | Of drivers who set a `preferredFloor`, what fraction actually park on that floor? | Personalization Analytics | Joins user preferences with parking entry records to validate recommendation accuracy in `ParkingViewModel`. |
 | 15 | Are `hitDailyCap` overstays clustered in peak hours? | Behavioral Analytics | Groups overstays by demand level (`peak`, `valley`, `normal`) and measures cap concentration trends. |
 
+Android BQs 
+
+| ID | Question | How | Owner |
+|----|----------|-----|-------|
+| BQ-PLATES | Which vehicle plates visit the parking most frequently, and what is their average parking duration? | Query the `vehicle_records` collection using the `plate` and `durationHours` attributes. Group records by plate, count total visits per plate, and calculate the average `durationHours` per plate. Filter only `type = "exit"` records to ensure duration data is valid. Visualize in a dashboard as a ranked bar chart showing top 10 most frequent plates alongside their average stay duration. | Juan |
+| BQ-OCCUPANCY | What is the average parking occupancy percentage for each hour of the day? | Query the `parking_occupancy_history` collection using the `hour` and `occupancyPercentage` attributes. Group all records by hour and calculate the average `occupancyPercentage` for each hour. Visualize in a dashboard as a bar chart showing the average occupancy percentage per hour of the day. | Juan |
+| BQ-DURATION | What is the average parking duration per floor? | Query the `vehicle_records` collection filtering only `type = "exit"` records, using the `floor` and `durationHours` attributes. Group records by floor and calculate the average `durationHours` per floor. Visualize in a dashboard as a bar chart showing the average parking duration for each floor. | Juan |
+| BQ-USERS | What percentage of registered users have at least one entry record in the parking lot? | Query the `vehicle_records` collection filtering only `type = "entry"` records, using the `ownerEmail` attribute to count unique users who have visited the parking. Cross-reference with the total number of users in the `users` collection. Visualize in a dashboard as a donut chart showing the percentage of users who have used the parking versus those who have never visited. | Juan |
+| BQ-SCREENS | Which are the most visited and used screens? | Query the `screen_view` event in Firebase Analytics. Group by the `firebase_screen` parameter to count total views per screen. Sort by frequency in descending order. Visualize in a dashboard as a bar chart showing the most active parts of the application. | David Santiago |
+| BQ-LPR-CONFIDENCE | What is the mean confidence of the LPR System? | Query the `lpr_recognition` events or logs in Firestore/Analytics. Use the `confidence_score` attribute to calculate the global average. Visualize in a dashboard as a gauge chart to monitor the overall accuracy of the license plate recognition system. | David Santiago |
+
 **Business Questions in Sprint 4**
 | ID | Business Question | Type | Rationale / Sprint 4 Comment |
 |----|-------------------|------|-------------------------------|
