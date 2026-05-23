@@ -86,8 +86,7 @@ SD Smart Parking is a mobile application that connects drivers and parking manag
 | 14 | Of drivers who set a `preferredFloor`, what fraction actually park on that floor? | Personalization Analytics | Joins user preferences with parking entry records to validate recommendation accuracy in `ParkingViewModel`. |
 | 15 | Are `hitDailyCap` overstays clustered in peak hours? | Behavioral Analytics | Groups overstays by demand level (`peak`, `valley`, `normal`) and measures cap concentration trends. |
 
-Android BQs 
-
+**Business Questions in Sprint 3 - Android**
 | ID | Question | How | Owner |
 |----|----------|-----|-------|
 | BQ-PLATES | Which vehicle plates visit the parking most frequently, and what is their average parking duration? | Query the `vehicle_records` collection using the `plate` and `durationHours` attributes. Group records by plate, count total visits per plate, and calculate the average `durationHours` per plate. Filter only `type = "exit"` records to ensure duration data is valid. Visualize in a dashboard as a ranked bar chart showing top 10 most frequent plates alongside their average stay duration. | Juan |
