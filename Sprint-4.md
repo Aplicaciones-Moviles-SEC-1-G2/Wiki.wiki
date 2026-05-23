@@ -5,7 +5,7 @@
 ### Android repo: https://github.com/Aplicaciones-Moviles-SEC-1-G2/kotlin-sd-smart-parking.git
 ---
 ### Diego Specific Contributions: https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Sprint-4-%E2%80%90-Diego-Benavides
-### [Juanes Specific Contributions](url)
+### [Juanes Specific Contributions](https://github.com/Aplicaciones-Moviles-SEC-1-G2/Wiki/wiki/Sprint-4-Juanes-Specific-Contributions)
 ---
 
 # Value Proposition 
